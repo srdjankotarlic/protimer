@@ -4,10 +4,10 @@ Preview release for output-resolution diagnostics and safer display/window handl
 
 ## Download
 
-- [macOS Apple Silicon — DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.4/ProTimer-2.5.0-streamdeck.4-arm64.dmg)
-- [Windows x64 — Setup (recommended)](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.4/ProTimer-Setup-2.5.0-streamdeck.4.exe)
-- [Windows x64 — portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.4/ProTimer-2.5.0-streamdeck.4-portable.exe)
-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.4/ProTimer-2.5.0-streamdeck.4-SHA256SUMS.txt)
+- [macOS Apple Silicon — DMG](https://srdjankotarlic.github.io/protimer/download/)
+- [Windows x64 — Setup (recommended)](https://srdjankotarlic.github.io/protimer/download/)
+- [Windows x64 — portable](https://srdjankotarlic.github.io/protimer/download/)
+- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/)
 
 Download an installer, not GitHub's automatic source-code archive. The current downloads are not Apple-notarized or Windows Authenticode-signed. See [first-launch guidance](https://github.com/srdjankotarlic/protimer/blob/v2.5.0-streamdeck.4/README.md#download-and-install).
 

@@ -4,11 +4,11 @@ Arrange the audience screen freely and control both timers from matching section
 
 ## Download
 
-- [Windows x64 Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.2/ProTimer-Setup-2.5.2.exe)
-- [macOS Apple Silicon DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.2/ProTimer-2.5.2-arm64.dmg)
-- [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.2/ProTimer-2.5.2-portable.exe)
-- [Native Stream Deck plugin](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.2/com.srdjankotarlic.protimer.streamDeckPlugin)
-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.2/ProTimer-2.5.2-SHA256SUMS.txt)
+- [Windows x64 Setup](https://srdjankotarlic.github.io/protimer/download/)
+- [macOS Apple Silicon DMG](https://srdjankotarlic.github.io/protimer/download/)
+- [Windows portable](https://srdjankotarlic.github.io/protimer/download/)
+- [Native Stream Deck plugin](https://srdjankotarlic.github.io/protimer/download/)
+- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/)
 
 The optional Stream Deck plugin and editable XL profile are included in both desktop installers. Open Control → Stream Deck to install the plugin, confirm in Elgato, pair and activate the profile. Stream Deck 7.6+ is required. The app is free and open source. Builds are unsigned.
 

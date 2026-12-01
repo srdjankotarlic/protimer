@@ -4,9 +4,9 @@ The main ProTimer release for Windows and macOS, including native Stream Deck co
 
 ## Download one installer
 
-- **Windows 10/11 x64:** [Setup — recommended](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0/ProTimer-Setup-2.5.0.exe).
-- **Mac Apple Silicon:** [DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0/ProTimer-2.5.0-arm64.dmg).
-- Optional [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0/ProTimer-2.5.0-portable.exe), [Stream Deck plugin only](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0/com.srdjankotarlic.protimer.streamDeckPlugin), and [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0/ProTimer-2.5.0-SHA256SUMS.txt).
+- **Windows 10/11 x64:** [Setup — recommended](https://srdjankotarlic.github.io/protimer/download/).
+- **Mac Apple Silicon:** [DMG](https://srdjankotarlic.github.io/protimer/download/).
+- Optional [Windows portable](https://srdjankotarlic.github.io/protimer/download/), [Stream Deck plugin only](https://srdjankotarlic.github.io/protimer/download/), and [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
 
 The plugin is already included in both ProTimer installers. GitHub's Source code archives are not application installers. Builds are unsigned: confirm the download source before approving OS security prompts.
 

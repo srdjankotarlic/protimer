@@ -4,10 +4,10 @@ Precise output sizing, independently positioned digits, two timers on one screen
 
 ## Download
 
-- **[Windows Setup — recommended](https://github.com/srdjankotarlic/protimer/releases/download/v2.2.0/ProTimer-Setup-2.2.0.exe)** — Windows 10/11 x64.
-- **[macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.2.0/ProTimer-2.2.0-arm64.dmg)** — Apple Silicon, M1 or newer.
-- [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.2.0/ProTimer-2.2.0-portable.exe) — no installation.
-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.2.0/ProTimer-2.2.0-SHA256SUMS.txt).
+- **[Windows Setup — recommended](https://srdjankotarlic.github.io/protimer/download/)** — Windows 10/11 x64.
+- **[macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** — Apple Silicon, M1 or newer.
+- [Windows portable](https://srdjankotarlic.github.io/protimer/download/) — no installation.
+- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
 
 The automatic Source code archives are not installers. These builds are not Apple-notarized or Windows Authenticode-signed. Only proceed past a first-launch security warning after confirming the file came from this repository.
 

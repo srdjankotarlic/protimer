@@ -6,10 +6,10 @@ Still free and open source. No account, subscription or watermark.
 
 ## Download
 
-- **[Windows Setup — recommended](https://github.com/srdjankotarlic/protimer/releases/download/v2.4.1/ProTimer-Setup-2.4.1.exe)** — Windows 10/11 x64.
-- **[macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.4.1/ProTimer-2.4.1-arm64.dmg)** — Apple Silicon, M1 or newer.
-- [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.4.1/ProTimer-2.4.1-portable.exe) — no installation.
-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.4.1/ProTimer-2.4.1-SHA256SUMS.txt).
+- **[Windows Setup — recommended](https://srdjankotarlic.github.io/protimer/download/)** — Windows 10/11 x64.
+- **[macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** — Apple Silicon, M1 or newer.
+- [Windows portable](https://srdjankotarlic.github.io/protimer/download/) — no installation.
+- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
 
 The automatic Source code archives are not installers. Builds are not Apple-notarized or Windows Authenticode-signed; verify their source before proceeding past a first-launch warning.
 

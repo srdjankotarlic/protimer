@@ -18,4 +18,4 @@ The release workflow checks both packaged desktop builds. Native output renderin
 - **Stream Deck XL.** Klikni **Instaliraj plugin i poveži**, potvrdi u Elgato aplikaciji i zatim ručno aktiviraj XL profil.
 - **Deset fontova cifara.** U meniju **Boje → Font cifara** su dosadašnji font, Piksel, Sajber i još sedam stilova.
 
-[Windows x64 Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.6.0/ProTimer-Setup-2.6.0.exe) · [macOS Apple Silicon](https://github.com/srdjankotarlic/protimer/releases/download/v2.6.0/ProTimer-2.6.0-arm64.dmg) · [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.6.0/ProTimer-2.6.0-portable.exe) · [SHA-256](https://github.com/srdjankotarlic/protimer/releases/download/v2.6.0/ProTimer-2.6.0-SHA256SUMS.txt)
+[Windows x64 Setup](https://srdjankotarlic.github.io/protimer/download/) · [macOS Apple Silicon](https://srdjankotarlic.github.io/protimer/download/) · [Windows portable](https://srdjankotarlic.github.io/protimer/download/) · [SHA-256](https://srdjankotarlic.github.io/protimer/download/)

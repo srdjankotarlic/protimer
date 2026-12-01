@@ -8,10 +8,10 @@ Download exactly one recommended installer:
 
 | Your computer | Download |
 |---|---|
-| Apple Silicon Mac (M1 or newer) | [ProTimer-2.0.0-arm64.dmg](https://github.com/srdjankotarlic/protimer/releases/download/v2.0.0/ProTimer-2.0.0-arm64.dmg) |
-| Windows 10/11 x64 | [ProTimer-Setup-2.0.0.exe](https://github.com/srdjankotarlic/protimer/releases/download/v2.0.0/ProTimer-Setup-2.0.0.exe) |
+| Apple Silicon Mac (M1 or newer) | [ProTimer-2.0.0-arm64.dmg](https://srdjankotarlic.github.io/protimer/download/) |
+| Windows 10/11 x64 | [ProTimer-Setup-2.0.0.exe](https://srdjankotarlic.github.io/protimer/download/) |
 
-The [portable Windows EXE](https://github.com/srdjankotarlic/protimer/releases/download/v2.0.0/ProTimer-2.0.0-portable.exe) is an advanced no-install option. Most Windows users should choose Setup.
+The [portable Windows EXE](https://srdjankotarlic.github.io/protimer/download/) is an advanced no-install option. Most Windows users should choose Setup.
 
 Do not download GitHub's automatic **Source code** ZIP or TAR.GZ files, YAML files or blockmaps to install ProTimer. They are source archives or automatic-updater metadata, not user installers.
 

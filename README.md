@@ -5,17 +5,17 @@
 <h1 align="center">ProTimer</h1>
 
 <p align="center">
-  <strong>A free stage timer and speaker countdown for live events, conferences, presentations and OBS.</strong><br>
+  <strong>An open-source stage timer and speaker countdown for live events, conferences, presentations and OBS.</strong><br>
   Send a clear timer to a projector, confidence monitor, browser source or phone from one local app.
 </p>
 
-<p align="center"><strong>Latest release: ProTimer 2.8.2 — free, open source, no account and no watermark.</strong></p>
+<p align="center"><strong>Latest release: ProTimer 2.8.2 — open source, no subscription and no watermark. See the download page for current installer access.</strong></p>
 
 **Stream Deck is included in 2.8.2.** Colorful LCD controls, separate ACTIVE/SET readouts and one-touch commands, including **T1 LIVE −/+10, −/+5 and −/+1 minute**. Both desktop installers include the native Elgato plugin and a genuine editable **XL Full 32 profile**. No Node, terminal or Companion required; Elgato Stream Deck 7.6+ is required. [Simple setup guide](docs/STREAM-DECK.md).
 
 <p align="center">
   <a href="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://github.com/srdjankotarlic/protimer/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/srdjankotarlic/protimer?label=stable"></a>
+  <a href="https://github.com/srdjankotarlic/protimer/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/stable-2.8.2-228b3c"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-2f81f7"></a>
   <img alt="macOS Apple Silicon" src="https://img.shields.io/badge/macOS-Apple%20Silicon-111827">
   <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-2563eb">
@@ -41,20 +41,24 @@
   <a href="CHANGELOG.md"><strong>Changelog</strong></a>
 </p>
 
-![ProTimer — free stage timer for live events, OBS, phones and rundowns](docs/og-banner.jpg)
+![ProTimer Control for live events, OBS, phones and rundowns](docs/screenshot-control.png)
 
 ## Download and install
+
+**[Get official installers](https://srdjankotarlic.github.io/protimer/download/).** The download page shows the current access terms for Windows x64, Apple Silicon Mac and the native Stream Deck XL plugin. When the paid download offer is active, a small one-time contribution supports development, testing and maintenance. Pay through the named tier with a personal GitHub account, then accept the automated read-only invitation. Processing is not instantaneous. Keep your installers; the app has no subscription or activation code. MIT source code remains free to build, use and share.
+
+**Existing installations:** older in-app updaters cannot sign into private downloads. If your installer is delivered through a GitHub invitation, download Setup/DMG manually after accepting it, then upgrade your existing installation. Public downloads do not require a sponsorship. Package-manager installation is unavailable while private invitation delivery is active; use the official installer instead.
 
 > **Download one recommended installer for your computer.** GitHub's automatic `Source code` ZIP and TAR.GZ files are for developers and will not install ProTimer.
 
 | Your computer | Recommended download | Install |
 |---|---|---|
-| Apple Silicon Mac (M1 or newer) | **[Download the macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg)** | Open the DMG and drag **ProTimer** to Applications. |
-| Windows 10/11 x64 | **[Download the Windows installer](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe)** | Run Setup and follow the installer. |
+| Apple Silicon Mac (M1 or newer) | **[Download the macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** | Open the DMG and drag **ProTimer** to Applications. |
+| Windows 10/11 x64 | **[Download the Windows installer](https://srdjankotarlic.github.io/protimer/download/)** | Run Setup and follow the installer. |
 
-Need a Windows build that does not install? Use the [portable EXE](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-portable.exe). Most Windows users should choose Setup.
+Need a Windows build that does not install? Use the [portable EXE](https://srdjankotarlic.github.io/protimer/download/). Most Windows users should choose Setup.
 
-Every installer is built by the public release workflow. You can verify a download with the [ProTimer 2.8.2 SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-SHA256SUMS.txt).
+The installers are unchanged files from the verified v2.8.2 build. You can verify a download with the [ProTimer 2.8.2 SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
 
 <details>
 <summary><strong>First-launch security warning</strong></summary>
@@ -92,7 +96,7 @@ The current downloads are not Apple-notarized or Windows Authenticode-signed.
 
 ### Stream Deck setup on another computer
 
-Install the same recommended ProTimer download, then **Control → Stream Deck → Install plugin & connect**. Confirm Elgato's installation, wait for connection, select XL and **Activate ProTimer profile**. The plugin/profile comes with ProTimer; no development tools are needed. For plugin-only installation use the [native Stream Deck package](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/com.srdjankotarlic.protimer.streamDeckPlugin). [English guide](docs/STREAM-DECK.md) · [Srpski](docs/STREAM-DECK.sr.md).
+Install the same recommended ProTimer download, then **Control → Stream Deck → Install plugin & connect**. Confirm Elgato's installation, wait for connection, select XL and **Activate ProTimer profile**. The plugin/profile comes with ProTimer; no development tools are needed. For plugin-only installation use the [native Stream Deck package](https://srdjankotarlic.github.io/protimer/download/). [English guide](docs/STREAM-DECK.md) · [Srpski](docs/STREAM-DECK.sr.md).
 
 Customized layouts and existing settings are preserved. Only untouched starter layouts receive the new T1 LIVE row automatically. To opt in on a customized board, use **Edit layout → Restore defaults → Apply**, or configure individual keys deliberately.
 

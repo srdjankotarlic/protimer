@@ -23,6 +23,10 @@ const guideFiles = fs.existsSync(guideDir)
   : [];
 const focusedPages = [
   {
+    file: 'docs/download/index.html',
+    canonical: 'https://srdjankotarlic.github.io/protimer/download/'
+  },
+  {
     file: 'docs/index.html',
     canonical: 'https://srdjankotarlic.github.io/protimer/',
     releaseBadge: true,
@@ -77,6 +81,12 @@ for (const file of publicFiles) {
 const publicText = publicFiles
   .map((file) => fs.readFileSync(path.join(root, file), 'utf8'))
   .join('\n');
+
+const downloadPage = fs.readFileSync(path.join(root, 'docs/download/index.html'), 'utf8');
+if (!downloadPage.includes('sponsorships?tier_id=690013') || !downloadPage.includes('$1 once') ||
+    !downloadPage.includes('personal GitHub account') || !downloadPage.includes('MIT source code')) {
+  fail('installer download page must explain the exact one-time tier, account requirement and MIT source');
+}
 
 const proTimerReleaseDownloads =
   /github\.com\/srdjankotarlic\/protimer\/releases\/download\/v([^/]+)/g;

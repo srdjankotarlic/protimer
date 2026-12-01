@@ -5,7 +5,7 @@
   "config": {
     "stableVersion": "2.8.2"
   },
-  "description": "Free stage timer and speaker countdown for live events, conferences and OBS",
+  "description": "Open-source stage timer and speaker countdown for live events, conferences and OBS",
   "main": "main.js",
   "author": "Srdjan Kotarlic",
   "license": "MIT",

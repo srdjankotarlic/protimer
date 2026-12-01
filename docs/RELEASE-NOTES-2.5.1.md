@@ -4,9 +4,9 @@
 
 ## Download
 
-- **Windows x64:** [Setup — recommended](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.1/ProTimer-Setup-2.5.1.exe).
-- **Mac Apple Silicon:** [DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.1/ProTimer-2.5.1-arm64.dmg).
-- Optional [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.1/ProTimer-2.5.1-portable.exe), [native Stream Deck plugin](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.1/com.srdjankotarlic.protimer.streamDeckPlugin), and [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.1/ProTimer-2.5.1-SHA256SUMS.txt).
+- **Windows x64:** [Setup — recommended](https://srdjankotarlic.github.io/protimer/download/).
+- **Mac Apple Silicon:** [DMG](https://srdjankotarlic.github.io/protimer/download/).
+- Optional [Windows portable](https://srdjankotarlic.github.io/protimer/download/), [native Stream Deck plugin](https://srdjankotarlic.github.io/protimer/download/), and [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
 
 The plugin and genuine editable XL profile are already included in both installers. Install Elgato Stream Deck 7.6+ first if using the controller. No Node, terminal, separate server or Companion required. Builds are unsigned: verify the source before approving OS installation prompts. GitHub's Source code archives are not installers.
 
