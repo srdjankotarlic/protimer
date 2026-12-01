@@ -25,7 +25,7 @@ Za Stream Deck: instaliraj ProTimer 2.8.2 → **Control → Stream Deck → Inst
 
 **[Zvanične instalacije](https://srdjankotarlic.github.io/protimer/download/).** Na stranici su aktuelni uslovi za Windows x64, Mac Apple Silicon i Stream Deck XL plugin. Kada je aktivna ponuda uz uplatu, simboličan jednokratni iznos podržava razvoj, testiranje i održavanje. Plati sa ličnog GitHub naloga i prihvati automatsku pozivnicu. Obrada može potrajati. Sačuvaj instalacije; program nema pretplatu ni aktivacionu šifru. Izvorni kod ostaje besplatan pod MIT licencom.
 
-**Ako već imaš ProTimer:** stariji updater ne može da se prijavi na privatni repo. Ako preuzimaš putem pozivnice, posle prihvatanja ručno preuzmi Setup/DMG i nadogradi postojeću aplikaciju. Za javne instalacije nije potrebna uplata.
+**Ako već imaš ProTimer:** stariji updater ne može da se prijavi na privatni repo. Ako preuzimaš putem pozivnice, posle prihvatanja ručno preuzmi Setup/DMG i nadogradi postojeću aplikaciju. Za javne instalacije nije potrebna uplata. Dok je aktivna isporuka putem privatnih pozivnica, umesto package managera koristi zvanični instalacioni fajl.
 
 Izaberi samo jedan instalacioni fajl. GitHubovi automatski **Source code** ZIP i TAR.GZ fajlovi nisu aplikacija.
 

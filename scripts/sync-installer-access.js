@@ -25,7 +25,9 @@ async function run({apply=false,pagesOnly=false,fetchImpl=fetch}={}){
   const state=await api('graphql',{method:'POST',body:{query:`{
     user(login:"srdjankotarlic"){sponsorsListing{tiers(first:100){nodes{id isOneTime monthlyPriceInDollars}}}}
   }`}});
-  if(publishedTier(state)){console.log('Official installer offer is active. No changes.');return;}
+  const active=publishedTier(state);
+  if(process.env.GITHUB_OUTPUT)await writeFile(process.env.GITHUB_OUTPUT,`offer_active=${active}\n`,{flag:'a'});
+  if(active){console.log('Official installer offer is active. No changes.');return;}
   if(!apply){console.log('Offer is closed. Dry run only; public files and releases unchanged.');return;}
   if(process.env.GITHUB_REPOSITORY!==repository||process.env.GITHUB_REF!=='refs/heads/main')
     throw new Error('Access restoration is restricted to the official main branch');

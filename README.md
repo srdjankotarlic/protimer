@@ -47,7 +47,7 @@
 
 **[Get official installers](https://srdjankotarlic.github.io/protimer/download/).** The download page shows the current access terms for Windows x64, Apple Silicon Mac and the native Stream Deck XL plugin. When the paid download offer is active, a small one-time contribution supports development, testing and maintenance. Pay through the named tier with a personal GitHub account, then accept the automated read-only invitation. Processing is not instantaneous. Keep your installers; the app has no subscription or activation code. MIT source code remains free to build, use and share.
 
-**Existing installations:** older in-app updaters cannot sign into private downloads. If your installer is delivered through a GitHub invitation, download Setup/DMG manually after accepting it, then upgrade your existing installation. Public downloads do not require a sponsorship.
+**Existing installations:** older in-app updaters cannot sign into private downloads. If your installer is delivered through a GitHub invitation, download Setup/DMG manually after accepting it, then upgrade your existing installation. Public downloads do not require a sponsorship. Package-manager installation is unavailable while private invitation delivery is active; use the official installer instead.
 
 > **Download one recommended installer for your computer.** GitHub's automatic `Source code` ZIP and TAR.GZ files are for developers and will not install ProTimer.
 
