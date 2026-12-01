@@ -1,0 +1,52 @@
+name: Installer access
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+    inputs:
+      apply:
+        type: boolean
+        default: false
+        description: Restore original public downloads if the named installer offer has closed
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: installer-access
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 24
+      - run: node --test test/installer-access.test.js
+      - name: Synchronize public download access with the active offer
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APPLY: ${{ github.event_name == 'schedule' || inputs.apply }}
+        run: |
+          if [ "$APPLY" = true ]; then node scripts/sync-installer-access.js --apply; else node scripts/sync-installer-access.js; fi
+      - name: Save restored download instructions
+        run: |
+          if ! git diff --quiet; then
+            git config user.name github-actions[bot]
+            git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+            git add README.md README.sr.md docs package.json scripts/check-public-docs.js .github/installer-access/restored.json
+            git commit -m 'Restore public installer downloads after the offer closes'
+            git push origin HEAD:main
+          fi
+      - name: Deploy restored pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git log -1 --format=%s | grep -q '^Restore public installer downloads after the offer closes$'; then
+            gh workflow run pages.yml --ref main
+            gh api --method PUT repos/srdjankotarlic/protimer/actions/workflows/installer-access.yml/disable
+          fi

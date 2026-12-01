@@ -4,11 +4,11 @@ Fix Timer 2 visibility and choose how BLACKOUT handles your background. Thanks t
 
 ## Download
 
-- [Windows x64 Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.3/ProTimer-Setup-2.5.3.exe)
-- [macOS Apple Silicon DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.3/ProTimer-2.5.3-arm64.dmg)
-- [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.3/ProTimer-2.5.3-portable.exe)
-- [Native Stream Deck plugin](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.3/com.srdjankotarlic.protimer.streamDeckPlugin)
-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.3/ProTimer-2.5.3-SHA256SUMS.txt)
+- [Windows x64 Setup](https://srdjankotarlic.github.io/protimer/download/)
+- [macOS Apple Silicon DMG](https://srdjankotarlic.github.io/protimer/download/)
+- [Windows portable](https://srdjankotarlic.github.io/protimer/download/)
+- [Native Stream Deck plugin](https://srdjankotarlic.github.io/protimer/download/)
+- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/)
 
 Both desktop installers include the native Stream Deck plugin and editable XL profile. Stream Deck 7.6+ is required for the optional integration. Builds are unsigned.
 

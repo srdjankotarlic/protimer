@@ -4,11 +4,11 @@ Native Stream Deck preview: clearer LCD graphics, one-touch controls and a separ
 
 ## Download
 
-- [macOS Apple Silicon — DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.11/ProTimer-2.5.0-streamdeck.11-arm64.dmg)
-- [Windows x64 — Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.11/ProTimer-Setup-2.5.0-streamdeck.11.exe)
-- [Windows x64 — portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.11/ProTimer-2.5.0-streamdeck.11-portable.exe)
-- [Elgato Stream Deck plugin — Windows/macOS](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.11/com.srdjankotarlic.protimer.streamDeckPlugin)
-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.11/ProTimer-2.5.0-streamdeck.11-SHA256SUMS.txt)
+- [macOS Apple Silicon — DMG](https://srdjankotarlic.github.io/protimer/download/)
+- [Windows x64 — Setup](https://srdjankotarlic.github.io/protimer/download/)
+- [Windows x64 — portable](https://srdjankotarlic.github.io/protimer/download/)
+- [Elgato Stream Deck plugin — Windows/macOS](https://srdjankotarlic.github.io/protimer/download/)
+- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/)
 
 The plugin is already inside the desktop installer. Open **Control → Stream Deck → Install / update plugin**, confirm in Elgato, then **Set up integration**. Choose your XL and **ProTimer XL · Full 32**, then **Activate profile**; confirm Elgato's first profile-install prompt. No Node installation, terminal, IP entry or separate server. Keep Elgato Stream Deck 7.6+ running. ProTimer supports Windows 10+ x64 and macOS 13+ Apple Silicon. Downloads are not notarized/Authenticode-signed; only use files from this repository.
 

@@ -1,0 +1,834 @@
+diff --git a/README.md b/README.md
+index 9e25eae..99c277a 100644
+--- a/README.md
++++ b/README.md
+@@ -5,17 +5,17 @@
+ <h1 align="center">ProTimer</h1>
+ 
+ <p align="center">
+-  <strong>A free stage timer and speaker countdown for live events, conferences, presentations and OBS.</strong><br>
++  <strong>An open-source stage timer and speaker countdown for live events, conferences, presentations and OBS.</strong><br>
+   Send a clear timer to a projector, confidence monitor, browser source or phone from one local app.
+ </p>
+ 
+-<p align="center"><strong>Latest release: ProTimer 2.8.2 — free, open source, no account and no watermark.</strong></p>
++<p align="center"><strong>Latest release: ProTimer 2.8.2 — open source, no subscription and no watermark. Official installers are $1 once.</strong></p>
+ 
+ **Stream Deck is included in 2.8.2.** Colorful LCD controls, separate ACTIVE/SET readouts and one-touch commands, including **T1 LIVE −/+10, −/+5 and −/+1 minute**. Both desktop installers include the native Elgato plugin and a genuine editable **XL Full 32 profile**. No Node, terminal or Companion required; Elgato Stream Deck 7.6+ is required. [Simple setup guide](docs/STREAM-DECK.md).
+ 
+ <p align="center">
+   <a href="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml/badge.svg"></a>
+-  <a href="https://github.com/srdjankotarlic/protimer/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/srdjankotarlic/protimer?label=stable"></a>
++  <a href="https://github.com/srdjankotarlic/protimer/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/stable-2.8.2-228b3c"></a>
+   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-2f81f7"></a>
+   <img alt="macOS Apple Silicon" src="https://img.shields.io/badge/macOS-Apple%20Silicon-111827">
+   <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-2563eb">
+@@ -41,20 +41,24 @@
+   <a href="CHANGELOG.md"><strong>Changelog</strong></a>
+ </p>
+ 
+-![ProTimer — free stage timer for live events, OBS, phones and rundowns](docs/og-banner.jpg)
++![ProTimer Control for live events, OBS, phones and rundowns](docs/screenshot-control.png)
+ 
+ ## Download and install
+ 
++**[Get official installers — $1 once](https://srdjankotarlic.github.io/protimer/download/).** A small contribution supports development, testing and maintenance. Includes Windows x64, Apple Silicon Mac and the native Stream Deck XL plugin. Pay with a personal GitHub account, then accept the automated read-only download invitation. Processing is not instantaneous. Keep your installers; the app has no subscription or activation code. MIT source code remains free to build, use and share.
++
++**Existing installations:** official installers are now delivered through GitHub Sponsors. Older in-app updaters cannot sign into the private download repository. Download Setup/DMG manually after accepting your invitation, then upgrade your existing installation.
++
+ > **Download one recommended installer for your computer.** GitHub's automatic `Source code` ZIP and TAR.GZ files are for developers and will not install ProTimer.
+ 
+ | Your computer | Recommended download | Install |
+ |---|---|---|
+-| Apple Silicon Mac (M1 or newer) | **[Download the macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg)** | Open the DMG and drag **ProTimer** to Applications. |
+-| Windows 10/11 x64 | **[Download the Windows installer](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe)** | Run Setup and follow the installer. |
++| Apple Silicon Mac (M1 or newer) | **[Download the macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** | Open the DMG and drag **ProTimer** to Applications. |
++| Windows 10/11 x64 | **[Download the Windows installer](https://srdjankotarlic.github.io/protimer/download/)** | Run Setup and follow the installer. |
+ 
+-Need a Windows build that does not install? Use the [portable EXE](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-portable.exe). Most Windows users should choose Setup.
++Need a Windows build that does not install? Use the [portable EXE](https://srdjankotarlic.github.io/protimer/download/). Most Windows users should choose Setup.
+ 
+-Every installer is built by the public release workflow. You can verify a download with the [ProTimer 2.8.2 SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-SHA256SUMS.txt).
++The installers are unchanged files from the verified v2.8.2 build. You can verify a download with the [ProTimer 2.8.2 SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
+ 
+ <details>
+ <summary><strong>First-launch security warning</strong></summary>
+@@ -92,7 +96,7 @@ The current downloads are not Apple-notarized or Windows Authenticode-signed.
+ 
+ ### Stream Deck setup on another computer
+ 
+-Install the same recommended ProTimer download, then **Control → Stream Deck → Install plugin & connect**. Confirm Elgato's installation, wait for connection, select XL and **Activate ProTimer profile**. The plugin/profile comes with ProTimer; no development tools are needed. For plugin-only installation use the [native Stream Deck package](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/com.srdjankotarlic.protimer.streamDeckPlugin). [English guide](docs/STREAM-DECK.md) · [Srpski](docs/STREAM-DECK.sr.md).
++Install the same recommended ProTimer download, then **Control → Stream Deck → Install plugin & connect**. Confirm Elgato's installation, wait for connection, select XL and **Activate ProTimer profile**. The plugin/profile comes with ProTimer; no development tools are needed. For plugin-only installation use the [native Stream Deck package](https://srdjankotarlic.github.io/protimer/download/). [English guide](docs/STREAM-DECK.md) · [Srpski](docs/STREAM-DECK.sr.md).
+ 
+ Customized layouts and existing settings are preserved. Only untouched starter layouts receive the new T1 LIVE row automatically. To opt in on a customized board, use **Edit layout → Restore defaults → Apply**, or configure individual keys deliberately.
+ 
+diff --git a/README.sr.md b/README.sr.md
+index 4da5c89..bba565c 100644
+--- a/README.sr.md
++++ b/README.sr.md
+@@ -4,7 +4,7 @@
+ 
+ <h1 align="center">ProTimer</h1>
+ 
+-<p align="center"><strong>Besplatan stage timer za događaje uživo, konferencije, prezentacije i OBS.</strong><br>Nema naloga, pretplate, vodenog žiga ni vremenskog ograničenja.</p>
++<p align="center"><strong>Stage timer otvorenog koda za događaje uživo, konferencije, prezentacije i OBS.</strong><br>Zvanične instalacije su $1 jednokratno. Program radi bez pretplate, vodenog žiga i vremenskog ograničenja.</p>
+ 
+ **Glavna verzija je ProTimer 2.8.2 — Stream Deck je uključen.** Obojena LCD dugmad, odvojeni ACTIVE/SET prikazi i komande na jedan dodir, uključujući **T1 LIVE −/+10, −/+5 i −/+1 minut**. Native Elgato plugin i pravi, izmenljiv **XL Full 32 profil** dolaze uz Mac i Windows instalaciju. Potreban je Stream Deck 7.6+, ali ne Node, terminal niti Companion. [Novosti](docs/RELEASE-NOTES-2.8.2.md#srpski) · [Uputstvo](docs/STREAM-DECK.sr.md).
+ 
+@@ -19,20 +19,24 @@ Za Stream Deck: instaliraj ProTimer 2.8.2 → **Control → Stream Deck → Inst
+   <a href="#pokretanje-za-60-sekundi"><strong>Brzi početak</strong></a>
+ </p>
+ 
+-![ProTimer — besplatan stage timer za događaje uživo, OBS, telefone i rundown](docs/og-banner.jpg)
++![ProTimer kontrola za događaje uživo, OBS, telefone i rundown](docs/screenshot-control.png)
+ 
+ ## Preuzimanje
+ 
++**[Zvanične instalacije — $1 jednokratno](https://srdjankotarlic.github.io/protimer/download/).** Simboličan iznos podržava razvoj, testiranje i održavanje. Uključeni su Windows x64, Mac Apple Silicon i Stream Deck XL plugin. Plati sa ličnog GitHub naloga i prihvati automatsku pozivnicu za preuzimanje. Obrada može potrajati. Sačuvaj instalacije; program nema pretplatu ni aktivacionu šifru. Izvorni kod ostaje besplatan pod MIT licencom.
++
++**Ako već imaš ProTimer:** stariji updater ne može da se prijavi na privatni repo. Posle prihvatanja pozivnice ručno preuzmi Setup/DMG i nadogradi postojeću aplikaciju.
++
+ Izaberi samo jedan instalacioni fajl. GitHubovi automatski **Source code** ZIP i TAR.GZ fajlovi nisu aplikacija.
+ 
+ | Računar | Preporučeni fajl |
+ |---|---|
+-| Apple Silicon Mac (M1 ili noviji) | **[Preuzmi macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg)** |
+-| Windows 10/11 x64 | **[Preuzmi Windows Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe)** |
++| Apple Silicon Mac (M1 ili noviji) | **[Preuzmi macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** |
++| Windows 10/11 x64 | **[Preuzmi Windows Setup](https://srdjankotarlic.github.io/protimer/download/)** |
+ 
+-Za Windows bez instalacije postoji i [portable EXE](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-portable.exe). Za većinu korisnika je bolji Setup.
++Za Windows bez instalacije postoji i [portable EXE](https://srdjankotarlic.github.io/protimer/download/). Za većinu korisnika je bolji Setup.
+ 
+-Svaki instalacioni fajl možeš da proveriš pomoću [ProTimer 2.8.2 SHA-256 checksum liste](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-SHA256SUMS.txt).
++Svaki instalacioni fajl možeš da proveriš pomoću [ProTimer 2.8.2 SHA-256 checksum liste](https://srdjankotarlic.github.io/protimer/download/).
+ 
+ > Aplikacija još nije digitalno potpisana. Na Windowsu izaberi **More info → Run anyway** samo za fajl preuzet sa ovog repozitorijuma. Na macOS-u, ako je blokirana, otvori **System Settings → Privacy & Security → Open Anyway**.
+ 
+@@ -59,7 +63,7 @@ Svaki instalacioni fajl možeš da proveriš pomoću [ProTimer 2.8.2 SHA-256 che
+ - **LIVE T1 / T1+T2 / T2 i BLACK ON/OFF:** stvarno slanje na ekran i vraćanje slike, bez resetovanja tajmera.
+ - **Opcije za oba tajmera:** uključi/isključi treptanje crvenog, prirodno zvonce na nuli i minus posle nule. Dodata je i provera veličine izlaza i odsecanja cifara.
+ 
+-Prilagođeni i sačuvani rasporedi ostaju. Samo netaknut početni raspored automatski dobija novi LIVE red. Na drugom računaru instaliraj istu 2.8.2 verziju i otvori instalaciju plugina iz Kontrole. [Plugin zasebno](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/com.srdjankotarlic.protimer.streamDeckPlugin).
++Prilagođeni i sačuvani rasporedi ostaju. Samo netaknut početni raspored automatski dobija novi LIVE red. Na drugom računaru instaliraj istu 2.8.2 verziju i otvori instalaciju plugina iz Kontrole. [Plugin zasebno](https://srdjankotarlic.github.io/protimer/download/).
+ 
+ ### Zadržano iz verzije 2.4.1
+ 
+diff --git a/docs/RELEASE-NOTES-2.0.0.md b/docs/RELEASE-NOTES-2.0.0.md
+index 9b357f0..847c1be 100644
+--- a/docs/RELEASE-NOTES-2.0.0.md
++++ b/docs/RELEASE-NOTES-2.0.0.md
+@@ -8,10 +8,10 @@ Download exactly one recommended installer:
+ 
+ | Your computer | Download |
+ |---|---|
+-| Apple Silicon Mac (M1 or newer) | [ProTimer-2.0.0-arm64.dmg](https://github.com/srdjankotarlic/protimer/releases/download/v2.0.0/ProTimer-2.0.0-arm64.dmg) |
+-| Windows 10/11 x64 | [ProTimer-Setup-2.0.0.exe](https://github.com/srdjankotarlic/protimer/releases/download/v2.0.0/ProTimer-Setup-2.0.0.exe) |
++| Apple Silicon Mac (M1 or newer) | [ProTimer-2.0.0-arm64.dmg](https://srdjankotarlic.github.io/protimer/download/) |
++| Windows 10/11 x64 | [ProTimer-Setup-2.0.0.exe](https://srdjankotarlic.github.io/protimer/download/) |
+ 
+-The [portable Windows EXE](https://github.com/srdjankotarlic/protimer/releases/download/v2.0.0/ProTimer-2.0.0-portable.exe) is an advanced no-install option. Most Windows users should choose Setup.
++The [portable Windows EXE](https://srdjankotarlic.github.io/protimer/download/) is an advanced no-install option. Most Windows users should choose Setup.
+ 
+ Do not download GitHub's automatic **Source code** ZIP or TAR.GZ files, YAML files or blockmaps to install ProTimer. They are source archives or automatic-updater metadata, not user installers.
+ 
+diff --git a/docs/RELEASE-NOTES-2.1.0.md b/docs/RELEASE-NOTES-2.1.0.md
+index 7931350..7c16ead 100644
+--- a/docs/RELEASE-NOTES-2.1.0.md
++++ b/docs/RELEASE-NOTES-2.1.0.md
+@@ -6,12 +6,12 @@ This release makes the operator view clearer and the audience output safer to us
+ 
+ | Computer | Recommended file | Direct download |
+ |---|---|---|
+-| Apple Silicon Mac (M1 or newer) | `ProTimer-2.1.0-arm64.dmg` | [Download macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.1.0/ProTimer-2.1.0-arm64.dmg) |
+-| Windows 10/11 x64 | `ProTimer-Setup-2.1.0.exe` | [Download Windows Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.1.0/ProTimer-Setup-2.1.0.exe) |
++| Apple Silicon Mac (M1 or newer) | `ProTimer-2.1.0-arm64.dmg` | [Download macOS DMG](https://srdjankotarlic.github.io/protimer/download/) |
++| Windows 10/11 x64 | `ProTimer-Setup-2.1.0.exe` | [Download Windows Setup](https://srdjankotarlic.github.io/protimer/download/) |
+ 
+-Need Windows without installation? Use the [portable Windows EXE](https://github.com/srdjankotarlic/protimer/releases/download/v2.1.0/ProTimer-2.1.0-portable.exe). Most Windows users should choose **Setup**. GitHub's automatic **Source code** ZIP and TAR.GZ files are for developers and do not install ProTimer.
++Need Windows without installation? Use the [portable Windows EXE](https://srdjankotarlic.github.io/protimer/download/). Most Windows users should choose **Setup**. GitHub's automatic **Source code** ZIP and TAR.GZ files are for developers and do not install ProTimer.
+ 
+-Verify any download with the [ProTimer 2.1.0 SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.1.0/ProTimer-2.1.0-SHA256SUMS.txt).
++Verify any download with the [ProTimer 2.1.0 SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
+ 
+ The builds are not code-signed yet. On Windows, SmartScreen may show **Unknown publisher**; continue only if the file came from this release. On macOS, if Gatekeeper blocks the app, use **System Settings → Privacy & Security → Open Anyway** after confirming the DMG came from this repository.
+ 
+diff --git a/docs/RELEASE-NOTES-2.2.0.md b/docs/RELEASE-NOTES-2.2.0.md
+index 6341ce6..f3ffcff 100644
+--- a/docs/RELEASE-NOTES-2.2.0.md
++++ b/docs/RELEASE-NOTES-2.2.0.md
+@@ -4,10 +4,10 @@ Precise output sizing, independently positioned digits, two timers on one screen
+ 
+ ## Download
+ 
+-- **[Windows Setup — recommended](https://github.com/srdjankotarlic/protimer/releases/download/v2.2.0/ProTimer-Setup-2.2.0.exe)** — Windows 10/11 x64.
+-- **[macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.2.0/ProTimer-2.2.0-arm64.dmg)** — Apple Silicon, M1 or newer.
+-- [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.2.0/ProTimer-2.2.0-portable.exe) — no installation.
+-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.2.0/ProTimer-2.2.0-SHA256SUMS.txt).
++- **[Windows Setup — recommended](https://srdjankotarlic.github.io/protimer/download/)** — Windows 10/11 x64.
++- **[macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** — Apple Silicon, M1 or newer.
++- [Windows portable](https://srdjankotarlic.github.io/protimer/download/) — no installation.
++- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
+ 
+ The automatic Source code archives are not installers. These builds are not Apple-notarized or Windows Authenticode-signed. Only proceed past a first-launch security warning after confirming the file came from this repository.
+ 
+diff --git a/docs/RELEASE-NOTES-2.2.1.md b/docs/RELEASE-NOTES-2.2.1.md
+index 2abd70d..2b02cda 100644
+--- a/docs/RELEASE-NOTES-2.2.1.md
++++ b/docs/RELEASE-NOTES-2.2.1.md
+@@ -6,10 +6,10 @@ Still free and open source, with no account, subscription or watermark.
+ 
+ ## Download
+ 
+-- **[Windows Setup — recommended](https://github.com/srdjankotarlic/protimer/releases/download/v2.2.1/ProTimer-Setup-2.2.1.exe)** — Windows 10/11 x64.
+-- **[macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.2.1/ProTimer-2.2.1-arm64.dmg)** — Apple Silicon, M1 or newer.
+-- [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.2.1/ProTimer-2.2.1-portable.exe) — no installation.
+-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.2.1/ProTimer-2.2.1-SHA256SUMS.txt).
++- **[Windows Setup — recommended](https://srdjankotarlic.github.io/protimer/download/)** — Windows 10/11 x64.
++- **[macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** — Apple Silicon, M1 or newer.
++- [Windows portable](https://srdjankotarlic.github.io/protimer/download/) — no installation.
++- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
+ 
+ The automatic Source code archives are not installers. These builds are not Apple-notarized or Windows Authenticode-signed. Only proceed past a first-launch security warning after confirming the file came from this repository.
+ 
+diff --git a/docs/RELEASE-NOTES-2.3.0.md b/docs/RELEASE-NOTES-2.3.0.md
+index 6aeda99..abcc722 100644
+--- a/docs/RELEASE-NOTES-2.3.0.md
++++ b/docs/RELEASE-NOTES-2.3.0.md
+@@ -6,10 +6,10 @@ Still free and open source. No account, subscription or watermark.
+ 
+ ## Download
+ 
+-- **[Windows Setup — recommended](https://github.com/srdjankotarlic/protimer/releases/download/v2.3.0/ProTimer-Setup-2.3.0.exe)** — Windows 10/11 x64.
+-- **[macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.3.0/ProTimer-2.3.0-arm64.dmg)** — Apple Silicon, M1 or newer.
+-- [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.3.0/ProTimer-2.3.0-portable.exe) — no installation.
+-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.3.0/ProTimer-2.3.0-SHA256SUMS.txt).
++- **[Windows Setup — recommended](https://srdjankotarlic.github.io/protimer/download/)** — Windows 10/11 x64.
++- **[macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** — Apple Silicon, M1 or newer.
++- [Windows portable](https://srdjankotarlic.github.io/protimer/download/) — no installation.
++- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
+ 
+ The automatic Source code archives are not installers. Builds are not Apple-notarized or Windows Authenticode-signed; verify their source before proceeding past a first-launch warning.
+ 
+diff --git a/docs/RELEASE-NOTES-2.4.0.md b/docs/RELEASE-NOTES-2.4.0.md
+index e860264..c17c9fa 100644
+--- a/docs/RELEASE-NOTES-2.4.0.md
++++ b/docs/RELEASE-NOTES-2.4.0.md
+@@ -6,10 +6,10 @@ Still free and open source. No account, subscription or watermark.
+ 
+ ## Download
+ 
+-- **[Windows Setup — recommended](https://github.com/srdjankotarlic/protimer/releases/download/v2.4.0/ProTimer-Setup-2.4.0.exe)** — Windows 10/11 x64.
+-- **[macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.4.0/ProTimer-2.4.0-arm64.dmg)** — Apple Silicon, M1 or newer.
+-- [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.4.0/ProTimer-2.4.0-portable.exe) — no installation.
+-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.4.0/ProTimer-2.4.0-SHA256SUMS.txt).
++- **[Windows Setup — recommended](https://srdjankotarlic.github.io/protimer/download/)** — Windows 10/11 x64.
++- **[macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** — Apple Silicon, M1 or newer.
++- [Windows portable](https://srdjankotarlic.github.io/protimer/download/) — no installation.
++- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
+ 
+ The automatic Source code archives are not installers. Builds are not Apple-notarized or Windows Authenticode-signed; verify their source before proceeding past a first-launch warning.
+ 
+diff --git a/docs/RELEASE-NOTES-2.4.1.md b/docs/RELEASE-NOTES-2.4.1.md
+index 2c9fc7d..78a20db 100644
+--- a/docs/RELEASE-NOTES-2.4.1.md
++++ b/docs/RELEASE-NOTES-2.4.1.md
+@@ -6,10 +6,10 @@ Still free and open source. No account, subscription or watermark.
+ 
+ ## Download
+ 
+-- **[Windows Setup — recommended](https://github.com/srdjankotarlic/protimer/releases/download/v2.4.1/ProTimer-Setup-2.4.1.exe)** — Windows 10/11 x64.
+-- **[macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.4.1/ProTimer-2.4.1-arm64.dmg)** — Apple Silicon, M1 or newer.
+-- [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.4.1/ProTimer-2.4.1-portable.exe) — no installation.
+-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.4.1/ProTimer-2.4.1-SHA256SUMS.txt).
++- **[Windows Setup — recommended](https://srdjankotarlic.github.io/protimer/download/)** — Windows 10/11 x64.
++- **[macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** — Apple Silicon, M1 or newer.
++- [Windows portable](https://srdjankotarlic.github.io/protimer/download/) — no installation.
++- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
+ 
+ The automatic Source code archives are not installers. Builds are not Apple-notarized or Windows Authenticode-signed; verify their source before proceeding past a first-launch warning.
+ 
+diff --git a/docs/RELEASE-NOTES-2.5.0-streamdeck.11.md b/docs/RELEASE-NOTES-2.5.0-streamdeck.11.md
+index 17909eb..767fb08 100644
+--- a/docs/RELEASE-NOTES-2.5.0-streamdeck.11.md
++++ b/docs/RELEASE-NOTES-2.5.0-streamdeck.11.md
+@@ -4,11 +4,11 @@ Native Stream Deck preview: clearer LCD graphics, one-touch controls and a separ
+ 
+ ## Download
+ 
+-- [macOS Apple Silicon — DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.11/ProTimer-2.5.0-streamdeck.11-arm64.dmg)
+-- [Windows x64 — Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.11/ProTimer-Setup-2.5.0-streamdeck.11.exe)
+-- [Windows x64 — portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.11/ProTimer-2.5.0-streamdeck.11-portable.exe)
+-- [Elgato Stream Deck plugin — Windows/macOS](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.11/com.srdjankotarlic.protimer.streamDeckPlugin)
+-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.11/ProTimer-2.5.0-streamdeck.11-SHA256SUMS.txt)
++- [macOS Apple Silicon — DMG](https://srdjankotarlic.github.io/protimer/download/)
++- [Windows x64 — Setup](https://srdjankotarlic.github.io/protimer/download/)
++- [Windows x64 — portable](https://srdjankotarlic.github.io/protimer/download/)
++- [Elgato Stream Deck plugin — Windows/macOS](https://srdjankotarlic.github.io/protimer/download/)
++- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/)
+ 
+ The plugin is already inside the desktop installer. Open **Control → Stream Deck → Install / update plugin**, confirm in Elgato, then **Set up integration**. Choose your XL and **ProTimer XL · Full 32**, then **Activate profile**; confirm Elgato's first profile-install prompt. No Node installation, terminal, IP entry or separate server. Keep Elgato Stream Deck 7.6+ running. ProTimer supports Windows 10+ x64 and macOS 13+ Apple Silicon. Downloads are not notarized/Authenticode-signed; only use files from this repository.
+ 
+diff --git a/docs/RELEASE-NOTES-2.5.0-streamdeck.4.md b/docs/RELEASE-NOTES-2.5.0-streamdeck.4.md
+index 40c16e2..1bd9cd6 100644
+--- a/docs/RELEASE-NOTES-2.5.0-streamdeck.4.md
++++ b/docs/RELEASE-NOTES-2.5.0-streamdeck.4.md
+@@ -4,10 +4,10 @@ Preview release for output-resolution diagnostics and safer display/window handl
+ 
+ ## Download
+ 
+-- [macOS Apple Silicon — DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.4/ProTimer-2.5.0-streamdeck.4-arm64.dmg)
+-- [Windows x64 — Setup (recommended)](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.4/ProTimer-Setup-2.5.0-streamdeck.4.exe)
+-- [Windows x64 — portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.4/ProTimer-2.5.0-streamdeck.4-portable.exe)
+-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0-streamdeck.4/ProTimer-2.5.0-streamdeck.4-SHA256SUMS.txt)
++- [macOS Apple Silicon — DMG](https://srdjankotarlic.github.io/protimer/download/)
++- [Windows x64 — Setup (recommended)](https://srdjankotarlic.github.io/protimer/download/)
++- [Windows x64 — portable](https://srdjankotarlic.github.io/protimer/download/)
++- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/)
+ 
+ Download an installer, not GitHub's automatic source-code archive. The current downloads are not Apple-notarized or Windows Authenticode-signed. See [first-launch guidance](https://github.com/srdjankotarlic/protimer/blob/v2.5.0-streamdeck.4/README.md#download-and-install).
+ 
+diff --git a/docs/RELEASE-NOTES-2.5.0.md b/docs/RELEASE-NOTES-2.5.0.md
+index 7febe08..e7f4490 100644
+--- a/docs/RELEASE-NOTES-2.5.0.md
++++ b/docs/RELEASE-NOTES-2.5.0.md
+@@ -4,9 +4,9 @@ The main ProTimer release for Windows and macOS, including native Stream Deck co
+ 
+ ## Download one installer
+ 
+-- **Windows 10/11 x64:** [Setup — recommended](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0/ProTimer-Setup-2.5.0.exe).
+-- **Mac Apple Silicon:** [DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0/ProTimer-2.5.0-arm64.dmg).
+-- Optional [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0/ProTimer-2.5.0-portable.exe), [Stream Deck plugin only](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0/com.srdjankotarlic.protimer.streamDeckPlugin), and [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.0/ProTimer-2.5.0-SHA256SUMS.txt).
++- **Windows 10/11 x64:** [Setup — recommended](https://srdjankotarlic.github.io/protimer/download/).
++- **Mac Apple Silicon:** [DMG](https://srdjankotarlic.github.io/protimer/download/).
++- Optional [Windows portable](https://srdjankotarlic.github.io/protimer/download/), [Stream Deck plugin only](https://srdjankotarlic.github.io/protimer/download/), and [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
+ 
+ The plugin is already included in both ProTimer installers. GitHub's Source code archives are not application installers. Builds are unsigned: confirm the download source before approving OS security prompts.
+ 
+diff --git a/docs/RELEASE-NOTES-2.5.1.md b/docs/RELEASE-NOTES-2.5.1.md
+index 586ea41..c90639e 100644
+--- a/docs/RELEASE-NOTES-2.5.1.md
++++ b/docs/RELEASE-NOTES-2.5.1.md
+@@ -4,9 +4,9 @@
+ 
+ ## Download
+ 
+-- **Windows x64:** [Setup — recommended](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.1/ProTimer-Setup-2.5.1.exe).
+-- **Mac Apple Silicon:** [DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.1/ProTimer-2.5.1-arm64.dmg).
+-- Optional [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.1/ProTimer-2.5.1-portable.exe), [native Stream Deck plugin](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.1/com.srdjankotarlic.protimer.streamDeckPlugin), and [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.1/ProTimer-2.5.1-SHA256SUMS.txt).
++- **Windows x64:** [Setup — recommended](https://srdjankotarlic.github.io/protimer/download/).
++- **Mac Apple Silicon:** [DMG](https://srdjankotarlic.github.io/protimer/download/).
++- Optional [Windows portable](https://srdjankotarlic.github.io/protimer/download/), [native Stream Deck plugin](https://srdjankotarlic.github.io/protimer/download/), and [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
+ 
+ The plugin and genuine editable XL profile are already included in both installers. Install Elgato Stream Deck 7.6+ first if using the controller. No Node, terminal, separate server or Companion required. Builds are unsigned: verify the source before approving OS installation prompts. GitHub's Source code archives are not installers.
+ 
+diff --git a/docs/RELEASE-NOTES-2.5.2.md b/docs/RELEASE-NOTES-2.5.2.md
+index 12de883..e14c539 100644
+--- a/docs/RELEASE-NOTES-2.5.2.md
++++ b/docs/RELEASE-NOTES-2.5.2.md
+@@ -4,11 +4,11 @@ Arrange the audience screen freely and control both timers from matching section
+ 
+ ## Download
+ 
+-- [Windows x64 Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.2/ProTimer-Setup-2.5.2.exe)
+-- [macOS Apple Silicon DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.2/ProTimer-2.5.2-arm64.dmg)
+-- [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.2/ProTimer-2.5.2-portable.exe)
+-- [Native Stream Deck plugin](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.2/com.srdjankotarlic.protimer.streamDeckPlugin)
+-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.2/ProTimer-2.5.2-SHA256SUMS.txt)
++- [Windows x64 Setup](https://srdjankotarlic.github.io/protimer/download/)
++- [macOS Apple Silicon DMG](https://srdjankotarlic.github.io/protimer/download/)
++- [Windows portable](https://srdjankotarlic.github.io/protimer/download/)
++- [Native Stream Deck plugin](https://srdjankotarlic.github.io/protimer/download/)
++- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/)
+ 
+ The optional Stream Deck plugin and editable XL profile are included in both desktop installers. Open Control → Stream Deck to install the plugin, confirm in Elgato, pair and activate the profile. Stream Deck 7.6+ is required. The app is free and open source. Builds are unsigned.
+ 
+diff --git a/docs/RELEASE-NOTES-2.5.3.md b/docs/RELEASE-NOTES-2.5.3.md
+index a0234e3..b6b378c 100644
+--- a/docs/RELEASE-NOTES-2.5.3.md
++++ b/docs/RELEASE-NOTES-2.5.3.md
+@@ -4,11 +4,11 @@ Fix Timer 2 visibility and choose how BLACKOUT handles your background. Thanks t
+ 
+ ## Download
+ 
+-- [Windows x64 Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.3/ProTimer-Setup-2.5.3.exe)
+-- [macOS Apple Silicon DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.3/ProTimer-2.5.3-arm64.dmg)
+-- [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.3/ProTimer-2.5.3-portable.exe)
+-- [Native Stream Deck plugin](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.3/com.srdjankotarlic.protimer.streamDeckPlugin)
+-- [SHA-256 checksums](https://github.com/srdjankotarlic/protimer/releases/download/v2.5.3/ProTimer-2.5.3-SHA256SUMS.txt)
++- [Windows x64 Setup](https://srdjankotarlic.github.io/protimer/download/)
++- [macOS Apple Silicon DMG](https://srdjankotarlic.github.io/protimer/download/)
++- [Windows portable](https://srdjankotarlic.github.io/protimer/download/)
++- [Native Stream Deck plugin](https://srdjankotarlic.github.io/protimer/download/)
++- [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/)
+ 
+ Both desktop installers include the native Stream Deck plugin and editable XL profile. Stream Deck 7.6+ is required for the optional integration. Builds are unsigned.
+ 
+diff --git a/docs/RELEASE-NOTES-2.6.0.md b/docs/RELEASE-NOTES-2.6.0.md
+index 2aa5e6d..24b4202 100644
+--- a/docs/RELEASE-NOTES-2.6.0.md
++++ b/docs/RELEASE-NOTES-2.6.0.md
+@@ -18,4 +18,4 @@ The release workflow checks both packaged desktop builds. Native output renderin
+ - **Stream Deck XL.** Klikni **Instaliraj plugin i poveži**, potvrdi u Elgato aplikaciji i zatim ručno aktiviraj XL profil.
+ - **Deset fontova cifara.** U meniju **Boje → Font cifara** su dosadašnji font, Piksel, Sajber i još sedam stilova.
+ 
+-[Windows x64 Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.6.0/ProTimer-Setup-2.6.0.exe) · [macOS Apple Silicon](https://github.com/srdjankotarlic/protimer/releases/download/v2.6.0/ProTimer-2.6.0-arm64.dmg) · [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.6.0/ProTimer-2.6.0-portable.exe) · [SHA-256](https://github.com/srdjankotarlic/protimer/releases/download/v2.6.0/ProTimer-2.6.0-SHA256SUMS.txt)
++[Windows x64 Setup](https://srdjankotarlic.github.io/protimer/download/) · [macOS Apple Silicon](https://srdjankotarlic.github.io/protimer/download/) · [Windows portable](https://srdjankotarlic.github.io/protimer/download/) · [SHA-256](https://srdjankotarlic.github.io/protimer/download/)
+diff --git a/docs/companion-stage-timer/index.html b/docs/companion-stage-timer/index.html
+index 651bf0d..f7a3517 100644
+--- a/docs/companion-stage-timer/index.html
++++ b/docs/companion-stage-timer/index.html
+@@ -49,6 +49,7 @@
+ </script>
+ </head>
+ <body>
++<aside aria-label="Installer pricing" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="https://srdjankotarlic.github.io/protimer/download/">Official Windows + Mac installers and Stream Deck plugin · $1 once</a> · Supports development. MIT source stays free.</aside>
+ <a class="skip-link" href="#main-content">Skip to content</a>
+ <header>
+   <nav class="wrap nav" aria-label="Primary navigation">
+@@ -162,7 +163,7 @@
+       <h2>Complete the stage setup</h2>
+       <p class="section-lead">Connect the operator controls to a clear output for the audience.</p>
+       <div class="grid-2 next-guides">
+-        <a href="../free-stage-timer/"><h3>Download the free stage timer</h3><p>Install ProTimer on Windows or Apple Silicon Mac and create the first countdown.</p><span>Open the free timer guide →</span></a>
++        <a href="../free-stage-timer/"><h3>Get the stage timer</h3><p>Install ProTimer on Windows or Apple Silicon Mac and create the first countdown.</p><span>Open the free timer guide →</span></a>
+         <a href="../obs-stage-timer/"><h3>Add the timer to OBS</h3><p>Use the separate view-only page as a transparent Browser Source over the program scene.</p><span>Open the OBS guide →</span></a>
+       </div>
+       <div class="cta"><a class="button primary" href="../#download">Download ProTimer 2.3</a></div>
+@@ -173,7 +174,7 @@
+ <footer>
+   <div class="wrap">
+     <p><a href="../">ProTimer home</a> · <a href="../free-stage-timer/">Free stage timer</a> · <a href="../obs-stage-timer/">OBS guide</a> · <a href="https://github.com/srdjankotarlic/companion-module-protimer">Module source</a></p>
+-    <p>Free and open source under the MIT license. © 2026 Srdjan Kotarlic.</p>
++    <p>Source code is free under MIT. Official installers are $1 once. © 2026 Srdjan Kotarlic.</p>
+   </div>
+ </footer>
+ </body>
+diff --git a/docs/free-stage-timer/index.html b/docs/free-stage-timer/index.html
+index 1d80fb7..e9206d1 100644
+--- a/docs/free-stage-timer/index.html
++++ b/docs/free-stage-timer/index.html
+@@ -4,7 +4,7 @@
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Free Stage Timer for Mac &amp; Windows | ProTimer</title>
+-<meta name="description" content="Download a genuinely free stage timer for Windows or Apple Silicon Mac. ProTimer adds a clear speaker countdown, audience screen, rundown and phone viewing without an account or watermark.">
++<meta name="description" content="Build ProTimer from free MIT source or get official Windows and Apple Silicon Mac installers for $1 once. ProTimer adds a clear speaker countdown, audience screen, rundown and phone viewing without an app subscription or watermark.">
+ <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/">
+ <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+ <meta name="theme-color" content="#0a0c10">
+@@ -17,7 +17,7 @@
+ <meta property="og:image:alt" content="ProTimer free stage timer for live events">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Free Stage Timer for Mac and Windows | ProTimer">
+-<meta name="twitter:description" content="A free, open-source speaker countdown with a clean audience screen, rundown and phone viewing.">
++<meta name="twitter:description" content="A open-source speaker countdown with a clean audience screen, rundown and phone viewing.">
+ <meta name="twitter:image" content="https://srdjankotarlic.github.io/protimer/og-banner.jpg">
+ <link rel="icon" type="image/png" sizes="192x192" href="../favicon.png">
+ <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+@@ -50,6 +50,7 @@
+ </script>
+ </head>
+ <body>
++<aside aria-label="Installer pricing" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="https://srdjankotarlic.github.io/protimer/download/">Official Windows + Mac installers and Stream Deck plugin · $1 once</a> · Supports development. MIT source stays free.</aside>
+ <a class="skip-link" href="#main-content">Skip to content</a>
+ <header>
+   <nav class="wrap nav" aria-label="Primary navigation">
+@@ -58,7 +59,7 @@
+       <a href="../obs-stage-timer/">OBS guide</a>
+       <a href="../companion-stage-timer/">Companion guide</a>
+       <a href="https://github.com/srdjankotarlic/protimer">GitHub</a>
+-      <a class="button primary" href="../#download">Download free</a>
++      <a class="button primary" href="../#download">Get installers · $1</a>
+     </div>
+   </nav>
+ </header>
+@@ -66,11 +67,11 @@
+ <main id="main-content">
+   <div class="wrap hero">
+     <span class="eyebrow">Free · open source · no account</span>
+-    <h1>A <strong>free stage timer</strong> built for live events</h1>
++    <h1>A stage timer with <strong>free MIT source</strong></h1>
+     <p class="lead">ProTimer puts a large, readable speaker countdown on a projector or confidence monitor while the operator keeps full control from a separate window.</p>
+     <div class="cta">
+-      <a class="button primary" href="https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe">Download for Windows</a>
+-      <a class="button primary" href="https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg">Download for Apple Silicon Mac</a>
++      <a class="button primary" href="https://srdjankotarlic.github.io/protimer/download/">Download for Windows</a>
++      <a class="button primary" href="https://srdjankotarlic.github.io/protimer/download/">Download for Apple Silicon Mac</a>
+     </div>
+     <ul class="proof" aria-label="ProTimer product facts"><li>MIT licensed</li><li>No subscription</li><li>No watermark</li><li>Works on your local network</li></ul>
+     <img class="hero-shot" src="../screenshot-control.png" width="1120" height="968" alt="ProTimer operator control with centred timer preview, controls and rundown">
+@@ -78,7 +79,7 @@
+ 
+   <section id="included">
+     <div class="wrap">
+-      <h2>What “free” includes</h2>
++      <h2>Free source, supported installers</h2>
+       <p class="section-lead">This is the full ProTimer application, not a trial or a limited web demo.</p>
+       <div class="grid-3">
+         <article class="card"><h3>Clear audience output</h3><p>A frameless, resizable timer window for a projector, confidence monitor or second display, with fullscreen controlled safely by the operator.</p></article>
+@@ -134,7 +135,7 @@
+     <div class="wrap faq">
+       <h2>Free stage timer FAQ</h2>
+       <p class="section-lead">The practical questions before downloading.</p>
+-      <details open><summary>Is ProTimer really free for live events?</summary><p>Yes. ProTimer is released under the MIT license and has no account, subscription, watermark or time limit.</p></details>
++      <details open><summary>Is ProTimer really free for live events?</summary><p>The source is free under MIT. Official installers are $1 once through GitHub Sponsors and require a personal GitHub account for delivery. The app has no subscription, watermark or time limit.</p></details>
+       <details><summary>Does it need internet access?</summary><p>No for the normal timer, audience output, OBS Browser Source and LAN phone views. The optional Share Online feature uses a third-party tunnel and is marked beta.</p></details>
+       <details><summary>Can I use it as a speaker timer?</summary><p>Yes. The audience screen is designed as a confidence timer, with warning colors, overtime, NOW/NEXT and optional messages for the speaker.</p></details>
+       <details><summary>Can the audience follow on phones?</summary><p>Yes. Display a view-only Timer or Backstage QR on the output. Remote-control links are kept separate and are never offered as audience QR codes.</p></details>
+@@ -157,7 +158,7 @@
+ <footer>
+   <div class="wrap">
+     <p><a href="../">ProTimer home</a> · <a href="../obs-stage-timer/">OBS guide</a> · <a href="../companion-stage-timer/">Companion guide</a> · <a href="https://github.com/srdjankotarlic/protimer">GitHub</a></p>
+-    <p>Free and open source under the MIT license. © 2026 Srdjan Kotarlic.</p>
++    <p>Source code is free under MIT. Official installers are $1 once. © 2026 Srdjan Kotarlic.</p>
+   </div>
+ </footer>
+ </body>
+diff --git a/docs/guides/bitfocus-companion-stage-timer.html b/docs/guides/bitfocus-companion-stage-timer.html
+index c8d561e..e0b024b 100644
+--- a/docs/guides/bitfocus-companion-stage-timer.html
++++ b/docs/guides/bitfocus-companion-stage-timer.html
+@@ -10,6 +10,7 @@
+   <link rel="stylesheet" href="guide.css" />
+ </head>
+ <body>
++<aside aria-label="Installer pricing" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="https://srdjankotarlic.github.io/protimer/download/">Official Windows + Mac installers and Stream Deck plugin · $1 once</a> · Supports development. MIT source stays free.</aside>
+ <header class="site-header"><div class="wrap"><img src="../favicon.png" alt="" /><a class="brand" href="../">ProTimer</a><nav><a href="./">Guides</a><a href="../#features">Features</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a></nav></div></header>
+ <main><article class="wrap">
+   <div class="eyebrow">Stream Deck and show control</div>
+diff --git a/docs/guides/conference-stage-timer-setup.html b/docs/guides/conference-stage-timer-setup.html
+index 0cbde8e..262dd88 100644
+--- a/docs/guides/conference-stage-timer-setup.html
++++ b/docs/guides/conference-stage-timer-setup.html
+@@ -10,6 +10,7 @@
+   <link rel="stylesheet" href="guide.css" />
+ </head>
+ <body>
++<aside aria-label="Installer pricing" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="https://srdjankotarlic.github.io/protimer/download/">Official Windows + Mac installers and Stream Deck plugin · $1 once</a> · Supports development. MIT source stays free.</aside>
+ <header class="site-header"><div class="wrap"><img src="../favicon.png" alt="" /><a class="brand" href="../">ProTimer</a><nav><a href="./">Guides</a><a href="../#features">Features</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a></nav></div></header>
+ <main><article class="wrap">
+   <div class="eyebrow">Conference workflow</div>
+diff --git a/docs/guides/index.html b/docs/guides/index.html
+index 1bbdec7..1512971 100644
+--- a/docs/guides/index.html
++++ b/docs/guides/index.html
+@@ -10,6 +10,7 @@
+   <link rel="stylesheet" href="guide.css" />
+ </head>
+ <body>
++<aside aria-label="Installer pricing" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="https://srdjankotarlic.github.io/protimer/download/">Official Windows + Mac installers and Stream Deck plugin · $1 once</a> · Supports development. MIT source stays free.</aside>
+ <header class="site-header"><div class="wrap"><img src="../favicon.png" alt="" /><a class="brand" href="../">ProTimer</a><nav><a href="../#start">Quick start</a><a href="../#download">Download</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a></nav></div></header>
+ <main><div class="wrap">
+   <div class="eyebrow">Practical guides</div>
+diff --git a/docs/guides/obs-countdown-timer-phone-remote.html b/docs/guides/obs-countdown-timer-phone-remote.html
+index b229f96..db5dbee 100644
+--- a/docs/guides/obs-countdown-timer-phone-remote.html
++++ b/docs/guides/obs-countdown-timer-phone-remote.html
+@@ -10,6 +10,7 @@
+   <link rel="stylesheet" href="guide.css" />
+ </head>
+ <body>
++<aside aria-label="Installer pricing" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="https://srdjankotarlic.github.io/protimer/download/">Official Windows + Mac installers and Stream Deck plugin · $1 once</a> · Supports development. MIT source stays free.</aside>
+ <header class="site-header"><div class="wrap"><img src="../favicon.png" alt="" /><a class="brand" href="../">ProTimer</a><nav><a href="./">Guides</a><a href="../#download">Download</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a></nav></div></header>
+ <main><article class="wrap">
+   <div class="eyebrow">OBS and phone workflow</div>
+diff --git a/docs/guides/warning-colors-overtime-speaker-messages.html b/docs/guides/warning-colors-overtime-speaker-messages.html
+index 6096196..b1375c7 100644
+--- a/docs/guides/warning-colors-overtime-speaker-messages.html
++++ b/docs/guides/warning-colors-overtime-speaker-messages.html
+@@ -10,6 +10,7 @@
+   <link rel="stylesheet" href="guide.css" />
+ </head>
+ <body>
++<aside aria-label="Installer pricing" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="https://srdjankotarlic.github.io/protimer/download/">Official Windows + Mac installers and Stream Deck plugin · $1 once</a> · Supports development. MIT source stays free.</aside>
+ <header class="site-header"><div class="wrap"><img src="../favicon.png" alt="" /><a class="brand" href="../">ProTimer</a><nav><a href="./">Guides</a><a href="../#download">Download</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a></nav></div></header>
+ <main><article class="wrap">
+   <div class="eyebrow">Speaker communication</div>
+diff --git a/docs/index.html b/docs/index.html
+index 1967c60..f5e54b6 100644
+--- a/docs/index.html
++++ b/docs/index.html
+@@ -7,7 +7,7 @@
+ 
+ <!-- ===== SEO ===== -->
+ <title>ProTimer Stage Timer App for Live Events | Mac &amp; Windows</title>
+-<meta name="description" content="Download ProTimer for Mac or Windows: a free, open-source stage timer app with audience output, OBS overlay, phone viewing and a simple rundown.">
++<meta name="description" content="Download ProTimer for Mac or Windows: a open-source stage timer app with audience output, OBS overlay, phone viewing and a simple rundown.">
+ <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/">
+ <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/">
+ <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/">
+@@ -23,7 +23,7 @@
+ <meta property="og:site_name" content="ProTimer">
+ <meta property="og:locale" content="en_US">
+ <meta property="og:title" content="ProTimer Stage Timer App for Live Events">
+-<meta property="og:description" content="One free app for speaker countdowns, projectors, confidence monitors, OBS, phones and event rundowns on Mac and Windows.">
++<meta property="og:description" content="One app for speaker countdowns, projectors, confidence monitors, OBS, phones and event rundowns on Mac and Windows.">
+ <meta property="og:url" content="https://srdjankotarlic.github.io/protimer/">
+ <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/og-banner.jpg">
+ <meta property="og:image:secure_url" content="https://srdjankotarlic.github.io/protimer/og-banner.jpg">
+@@ -33,7 +33,7 @@
+ <meta property="og:image:alt" content="ProTimer stage timer and live event rundown">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="ProTimer Stage Timer App for Live Events">
+-<meta name="twitter:description" content="A free speaker countdown, audience screen, OBS overlay, phone viewer and simple rundown for Mac and Windows.">
++<meta name="twitter:description" content="An open-source speaker countdown, audience screen, OBS overlay, phone viewer and simple rundown for Mac and Windows.">
+ <meta name="twitter:image" content="https://srdjankotarlic.github.io/protimer/og-banner.jpg">
+ 
+ <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+@@ -49,7 +49,7 @@
+       "@id": "https://srdjankotarlic.github.io/protimer/#webpage",
+       "url": "https://srdjankotarlic.github.io/protimer/",
+       "name": "ProTimer Stage Timer App for Live Events | Mac and Windows",
+-      "description": "Download ProTimer for Mac or Windows: a free, open-source stage timer app with audience output, OBS overlay, phone viewing and a simple rundown.",
++      "description": "Download ProTimer for Mac or Windows: a open-source stage timer app with audience output, OBS overlay, phone viewing and a simple rundown.",
+       "inLanguage": "en",
+       "dateModified": "2026-09-12",
+       "primaryImageOfPage": { "@id": "https://srdjankotarlic.github.io/protimer/#primaryimage" },
+@@ -98,16 +98,16 @@
+       "applicationSubCategory": "Stage timer",
+       "operatingSystem": "Windows 10, Windows 11, macOS (Apple Silicon)",
+       "softwareVersion": "2.8.2",
+-      "description": "Free, open-source stage timer and speaker countdown for live events, OBS, projectors and phones.",
++      "description": "Open-source stage timer and speaker countdown for live events, OBS, projectors and phones.",
+       "downloadUrl": [
+-        "https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe",
+-        "https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg"
++        "https://srdjankotarlic.github.io/protimer/download/",
++        "https://srdjankotarlic.github.io/protimer/download/"
+       ],
+       "license": "https://github.com/srdjankotarlic/protimer/blob/main/LICENSE",
+       "author": { "@id": "https://srdjankotarlic.github.io/protimer/#author" },
+       "offers": {
+         "@type": "Offer",
+-        "price": "0",
++        "price": "1",
+         "priceCurrency": "USD"
+       }
+     }
+@@ -282,6 +282,7 @@
+ </style>
+ </head>
+ <body id="top">
++<aside aria-label="Installer pricing" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="https://srdjankotarlic.github.io/protimer/download/">Official Windows + Mac installers and Stream Deck plugin · $1 once</a> · Supports development. MIT source stays free.</aside>
+ 
+ <a class="skip-link" href="#main-content">Skip to content</a>
+ 
+@@ -308,7 +309,7 @@
+         <a href="https://github.com/srdjankotarlic/protimer">GitHub</a>
+       </div>
+     </details>
+-    <a class="btn primary" href="#download"><span class="download-label-full">Download free</span><span class="download-label-short">Download</span></a>
++    <a class="btn primary" href="#download"><span class="download-label-full">Get installers · $1</span><span class="download-label-short">Download</span></a>
+   </nav>
+ </header>
+ 
+@@ -316,12 +317,12 @@
+   <div class="wrap hero">
+     <div class="version-pill">PROTIMER 2.8.2 · LATEST RELEASE</div>
+     <h1><b>ProTimer</b> stage timer for live events and OBS</h1>
+-    <p class="sub">One free app for a clear speaker countdown, audience output, OBS overlay, phone viewing and a simple run of show.</p>
++    <p class="sub">One app for a clear speaker countdown, audience output, OBS overlay, phone viewing and a simple run of show.</p>
+     <div class="cta">
+-      <a class="btn primary" href="https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe">Windows Setup · recommended</a>
+-      <a class="btn primary" href="https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg">macOS DMG · Apple Silicon</a>
++      <a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">Windows Setup · recommended</a>
++      <a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">macOS DMG · Apple Silicon</a>
+     </div>
+-    <small>Free and open source · no account · no watermark · English and Serbian</small>
++    <small>Official installers $1 once · personal GitHub account · no subscription · no watermark</small>
+     <small><a href="#first-launch">First-launch help for unsigned builds</a></small>
+     <small><a href="https://alternativeto.net/software/protimer/about/">Find ProTimer on AlternativeTo</a></small>
+     <div class="shot"><video id="demo" src="demo.mp4" poster="screenshot-output.png" width="1280" height="720" aria-label="ProTimer stage screen counting down and turning yellow then red, with a NOW / NEXT bar" muted loop playsinline controls preload="metadata"></video></div>
+@@ -367,7 +368,7 @@
+         <article class="card"><div class="ic">Rundown</div><h3>Rundown &amp; backstage view</h3><p>A run of show with NOW / NEXT, planned times and an over/under “are we on time?” indicator.</p></article>
+       </div>
+       <ul class="trust-strip" aria-label="ProTimer trust points">
+-        <li><strong>Completely free</strong></li><li>Open source</li><li>No account</li><li>No watermark</li><li>English + Serbian</li><li>Low latency</li>
++        <li><strong>MIT source</strong></li><li>Open source</li><li>No subscription</li><li>No watermark</li><li>English + Serbian</li><li>Low latency</li>
+       </ul>
+     </div>
+   </section>
+@@ -442,12 +443,12 @@
+   <section id="faq" class="faq">
+     <div class="wrap">
+       <h2>FAQ</h2>
+-      <p class="lead">Free stage timer, OBS overlay, phone remote — the common questions.</p>
+-      <details open><summary>Is ProTimer free?</summary><p>Yes — completely free and open-source under the MIT license. No sign-up, no subscription, no time limit.</p></details>
++      <p class="lead">Installation, OBS, phone remote and pricing — common questions.</p>
++      <details open><summary>Is ProTimer free?</summary><p>The source code remains free under MIT. Official Windows and Mac installers, including Stream Deck, cost $1 once through GitHub Sponsors. Use a personal GitHub account. The installed app has no subscription or time limit.</p></details>
+       <details><summary>Does it work with OBS?</summary><p>Yes. ProTimer serves a web page you add as an OBS <strong>Browser Source</strong>. Turn on the transparent background and you get a clean countdown overlay over your scene. You can also route it to NDI through OBS.</p></details>
+       <details><summary>Which file should I download?</summary><p>Apple Silicon Mac users need the DMG. Windows 10/11 x64 users should choose the Setup EXE. Do not download GitHub's Source code ZIP or TAR.GZ files unless you are building the app yourself.</p></details>
+       <details><summary>Can I control it from my phone?</summary><p>Yes. ProTimer gives you a remote URL for any phone or tablet on the same Wi-Fi, plus a QR code so others can pull up the timer on their own screens.</p></details>
+-      <details><summary>Is it an alternative to StageTimer, Ontime or CueTimer?</summary><p>It’s a free, open-source stage timer that covers the core countdown, OBS overlay and phone-remote use case — a lightweight, no-account alternative for live events, conferences, churches, theatres and streams.</p></details>
++      <details><summary>Is it an alternative to StageTimer, Ontime or CueTimer?</summary><p>It’s a open-source stage timer that covers the core countdown, OBS overlay and phone-remote use case — a lightweight, no-account alternative for live events, conferences, churches, theatres and streams.</p></details>
+       <details><summary>Does it work with a Stream Deck?</summary><p>Yes. Bitfocus Companion’s built-in Generic HTTP module handles core actions such as Start, Reset, GO and ±time with no plugin. The dedicated ProTimer module adds presets, variables, and live feedback; install it in Companion 4 with Modules → Import module package.</p></details>
+       <details><summary>Can people watch from outside the venue Wi-Fi?</summary><p>Yes. Share Online creates a temporary public HTTPS viewer link. It is a beta third-party tunnel, so LAN remains recommended for show-critical use. Anyone with the link can access the timer and backstage rundown, including cue notes, so do not include sensitive information.</p></details>
+     </div>
+@@ -455,23 +456,23 @@
+ 
+   <section id="download">
+     <div class="wrap">
+-      <h2>Download ProTimer for free</h2>
+-      <p class="lead">Choose one installer. No account, subscription or watermark.</p>
++      <h2>Get ProTimer · $1 once</h2>
++      <p class="lead">One $1 payment includes Windows, Mac and Stream Deck. Pay with a personal GitHub account, accept the repository invitation and choose your installer. No app subscription or activation code.</p>
+       <div class="download-grid">
+         <article class="download-card">
+           <h3>Windows <span class="recommended">RECOMMENDED FOR WINDOWS</span></h3>
+           <p>For Windows 10 or 11 x64. Run Setup and follow the installer prompts.</p>
+           <span class="file-name">ProTimer-Setup-2.8.2.exe</span>
+-          <a class="btn primary" href="https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe">Download Windows Setup</a>
++          <a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">Download Windows Setup</a>
+         </article>
+         <article class="download-card">
+           <h3>macOS</h3>
+           <p>For Apple Silicon Macs with an M1 chip or newer. Open the DMG and drag ProTimer to Applications.</p>
+           <span class="file-name">ProTimer-2.8.2-arm64.dmg</span>
+-          <a class="btn primary" href="https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg">Download macOS DMG</a>
++          <a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">Download macOS DMG</a>
+         </article>
+       </div>
+-      <p class="download-note">Need a no-install Windows build? Use the <a href="https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-portable.exe">portable EXE</a>. GitHub's Source code archives, YAML files and blockmaps are not installers. <a href="https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-SHA256SUMS.txt">Verify SHA-256 checksums</a>.</p>
++      <p class="download-note">Need a no-install Windows build? Use the <a href="https://srdjankotarlic.github.io/protimer/download/">portable EXE</a>. GitHub's Source code archives, YAML files and blockmaps are not installers. <a href="https://srdjankotarlic.github.io/protimer/download/">Verify SHA-256 checksums</a>.</p>
+       <div class="security-note" id="first-launch"><strong>Unsigned builds:</strong> Windows may show SmartScreen; choose <strong>More info → Run anyway</strong>. macOS may require <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>. Only continue when the filename and download source match this page.</div>
+       <div class="dl-row"><a class="btn" href="https://github.com/srdjankotarlic/protimer">View source on GitHub</a></div>
+     </div>
+@@ -491,7 +492,7 @@
+     <a href="https://github.com/srdjankotarlic/protimer/blob/main/README.sr.md" lang="sr">Srpski</a> ·
+     <a href="https://github.com/srdjankotarlic/protimer/blob/main/SUPPORT.md">Support</a> ·
+     <a href="https://github.com/srdjankotarlic/protimer/blob/main/LICENSE">MIT License</a><br><br>
+-    ProTimer — a free, open-source stage timer / countdown timer for live production, OBS and live events. © 2026<br>
++    ProTimer — a open-source stage timer / countdown timer for live production, OBS and live events. © 2026<br>
+     Also useful for live events: <a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/">PPTBridge SK - PowerPoint and PDF sources for OBS</a>.
+   </div>
+ </footer>
+diff --git a/docs/obs-stage-timer/index.html b/docs/obs-stage-timer/index.html
+index 4e25745..74c8a83 100644
+--- a/docs/obs-stage-timer/index.html
++++ b/docs/obs-stage-timer/index.html
+@@ -63,6 +63,7 @@
+ </script>
+ </head>
+ <body>
++<aside aria-label="Installer pricing" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="https://srdjankotarlic.github.io/protimer/download/">Official Windows + Mac installers and Stream Deck plugin · $1 once</a> · Supports development. MIT source stays free.</aside>
+ <a class="skip-link" href="#main-content">Skip to content</a>
+ <header>
+   <nav class="wrap nav" aria-label="Primary navigation">
+@@ -71,7 +72,7 @@
+       <a href="../free-stage-timer/">Free timer guide</a>
+       <a href="../companion-stage-timer/">Companion guide</a>
+       <a href="https://github.com/srdjankotarlic/protimer">GitHub</a>
+-      <a class="button primary" href="../#download">Download free</a>
++      <a class="button primary" href="../#download">Get installers · $1</a>
+     </div>
+   </nav>
+ </header>
+@@ -82,7 +83,7 @@
+     <h1>Add a <strong>stage timer to OBS</strong></h1>
+     <p class="lead">ProTimer sends a clean, view-only countdown to OBS while Start, Reset, GO, messages and the rundown stay in the separate operator control window.</p>
+     <div class="cta">
+-      <a class="button primary" href="../#download">Download ProTimer free</a>
++      <a class="button primary" href="../#download">Get ProTimer · $1 once</a>
+       <a class="button" href="#setup">See the OBS setup</a>
+     </div>
+     <ul class="proof" aria-label="OBS integration facts"><li>Browser Source</li><li>Transparent background</li><li>Warning colors</li><li>NDI through OBS</li></ul>
+@@ -146,7 +147,7 @@
+     <div class="wrap faq">
+       <h2>OBS stage timer FAQ</h2>
+       <p class="section-lead">Answers for common production setups.</p>
+-      <details open><summary>Is the OBS timer free?</summary><p>Yes. ProTimer is free and open source, and the Browser Source output has no watermark, account or subscription.</p></details>
++      <details open><summary>Is the OBS timer free?</summary><p>The source remains free under MIT; official desktop installers are $1 once. Browser Source output has no additional fee, watermark or subscription.</p></details>
+       <details><summary>Can OBS and ProTimer run on different computers?</summary><p>Yes, when both computers can reach the local Timer URL. Use a stable production LAN and test the address before the show.</p></details>
+       <details><summary>Can I show only the digits?</summary><p>Use the transparent background for an overlay and leave optional NOW/NEXT and text elements off. Resize and position the Browser Source inside OBS.</p></details>
+       <details><summary>Why is the Browser Source blank?</summary><p>Confirm ProTimer is open, paste the current Timer URL again, verify both computers are on the same reachable network and refresh the OBS Browser Source.</p></details>
+@@ -169,7 +170,7 @@
+ <footer>
+   <div class="wrap">
+     <p><a href="../">ProTimer home</a> · <a href="../free-stage-timer/">Free stage timer</a> · <a href="../companion-stage-timer/">Companion guide</a> · <a href="https://github.com/srdjankotarlic/protimer">GitHub</a></p>
+-    <p>Free and open source under the MIT license. © 2026 Srdjan Kotarlic.</p>
++    <p>Source code is free under MIT. Official installers are $1 once. © 2026 Srdjan Kotarlic.</p>
+   </div>
+ </footer>
+ </body>
+diff --git a/docs/press/index.html b/docs/press/index.html
+index 68f1b0f..5068e2c 100644
+--- a/docs/press/index.html
++++ b/docs/press/index.html
+@@ -50,6 +50,7 @@
+ </script>
+ </head>
+ <body>
++<aside aria-label="Installer pricing" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="https://srdjankotarlic.github.io/protimer/download/">Official Windows + Mac installers and Stream Deck plugin · $1 once</a> · Supports development. MIT source stays free.</aside>
+ <a class="skip-link" href="#main-content">Skip to content</a>
+ <header>
+   <nav class="wrap nav" aria-label="Primary navigation">
+@@ -57,7 +58,7 @@
+     <div class="nav-links">
+       <a href="../guides/">Guides</a>
+       <a href="https://github.com/srdjankotarlic/protimer">GitHub</a>
+-      <a class="button primary" href="../#download">Download free</a>
++      <a class="button primary" href="../#download">Get installers · $1</a>
+     </div>
+   </nav>
+ </header>
+@@ -77,7 +78,7 @@
+   <section id="summary">
+     <div class="wrap">
+       <h2>One-sentence description</h2>
+-      <p class="section-lead">ProTimer is a free, open-source stage timer for Windows and Apple Silicon Mac that sends a speaker countdown, rundown and view-only output to projectors, OBS and phones.</p>
++      <p class="section-lead">ProTimer is a open-source stage timer for Windows and Apple Silicon Mac that sends a speaker countdown, rundown and view-only output to projectors, OBS and phones.</p>
+       <div class="grid-3">
+         <article class="card"><h3>Price and licence</h3><p>Free under the MIT licence, with no account, subscription, watermark or time limit.</p></article>
+         <article class="card"><h3>Audience</h3><p>Live-event technicians, stage managers, conference producers, churches, theatres, presenters and stream operators.</p></article>
+diff --git a/docs/sitemap.xml b/docs/sitemap.xml
+index 5591327..05a9dd2 100644
+--- a/docs/sitemap.xml
++++ b/docs/sitemap.xml
+@@ -81,4 +81,5 @@
+       <image:caption>ProTimer press image for the free stage timer</image:caption>
+     </image:image>
+   </url>
++  <url><loc>https://srdjankotarlic.github.io/protimer/download/</loc><lastmod>2026-12-01</lastmod></url>
+ </urlset>
+diff --git a/package.json b/package.json
+index 3a062d3..41ff34a 100644
+--- a/package.json
++++ b/package.json
+@@ -5,7 +5,7 @@
+   "config": {
+     "stableVersion": "2.8.2"
+   },
+-  "description": "Free stage timer and speaker countdown for live events, conferences and OBS",
++  "description": "Open-source stage timer and speaker countdown for live events, conferences and OBS",
+   "main": "main.js",
+   "author": "Srdjan Kotarlic",
+   "license": "MIT",
+diff --git a/scripts/check-public-docs.js b/scripts/check-public-docs.js
+index 097efbc..b889b9f 100644
+--- a/scripts/check-public-docs.js
++++ b/scripts/check-public-docs.js
+@@ -22,6 +22,10 @@ const guideFiles = fs.existsSync(guideDir)
+   ? fs.readdirSync(guideDir).filter((file) => file.endsWith('.html')).map((file) => `docs/guides/${file}`)
+   : [];
+ const focusedPages = [
++  {
++    file: 'docs/download/index.html',
++    canonical: 'https://srdjankotarlic.github.io/protimer/download/'
++  },
+   {
+     file: 'docs/index.html',
+     canonical: 'https://srdjankotarlic.github.io/protimer/',
+@@ -78,6 +82,12 @@ const publicText = publicFiles
+   .map((file) => fs.readFileSync(path.join(root, file), 'utf8'))
+   .join('\n');
+ 
++const downloadPage = fs.readFileSync(path.join(root, 'docs/download/index.html'), 'utf8');
++if (!downloadPage.includes('sponsorships?tier_id=690013') || !downloadPage.includes('$1 once') ||
++    !downloadPage.includes('personal GitHub account') || !downloadPage.includes('MIT source code')) {
++  fail('installer download page must explain the exact one-time tier, account requirement and MIT source');
++}
++
+ const proTimerReleaseDownloads =
+   /github\.com\/srdjankotarlic\/protimer\/releases\/download\/v([^/]+)/g;
+ for (const match of publicText.matchAll(proTimerReleaseDownloads)) {
