@@ -1820,18 +1820,26 @@ app.whenReady().then(() => {
 
         // Backstage sa 100 cue-ova ne sme ponovo da gradi rundown dok samo tajmer teče.
         let backstagePerfOK=false,backstagePerfStr='?';
-        const perfWin=new BrowserWindow({width:390,height:844,show:false,webPreferences:{contextIsolation:true}});
+        // Smoke-only fixture: hidden CI windows must not throttle the live clock being measured.
+        const perfWin=new BrowserWindow({width:390,height:844,show:false,webPreferences:{contextIsolation:true,backgroundThrottling:false}});
         try{
           await controlWin.webContents.executeJavaScript(`(function(){
             cues=Array.from({length:100},(_,i)=>({name:'Cue '+(i+1),durationMs:60000,note:'N '+i,color:i%2?'#4493f8':''}));
-            currentCue=20; S.showStart='10:00'; autoNext=false; setDuration(3000); startPause(); renderCues();
+            currentCue=20; S.showStart='10:00'; autoNext=false; setDuration(30000,false,true); renderCues();
           })()`);
           await perfWin.loadURL(`http://127.0.0.1:${serverPort}/backstage`);
-          await new Promise(r=>setTimeout(r,500));
+          const readyDeadline=Date.now()+5000;
+          while(!await perfWin.webContents.executeJavaScript(`!!(S&&S.running&&S.durationMs===30000&&document.querySelectorAll('#sched .ev').length===100)`)){
+            if(Date.now()>=readyDeadline)throw new Error('Backstage performance fixture did not receive its running clock');
+            await new Promise(r=>setTimeout(r,50));
+          }
           await perfWin.webContents.executeJavaScript(`window.__schedMutations=0;window.__timerBefore=document.getElementById('nowTimer').textContent;
             window.__schedObserver=new MutationObserver(m=>window.__schedMutations+=m.length);
             window.__schedObserver.observe(document.getElementById('sched'),{subtree:true,childList:true,characterData:true,attributes:true});`);
-          await new Promise(r=>setTimeout(r,1300));
+          const sampleDeadline=Date.now()+3500;
+          do{
+            await new Promise(r=>setTimeout(r,100));
+          }while(Date.now()<sampleDeadline&&!await perfWin.webContents.executeJavaScript(`window.__timerBefore!==document.getElementById('nowTimer').textContent`));
           backstagePerfStr=await perfWin.webContents.executeJavaScript(`JSON.stringify({mutations:window.__schedMutations,count:document.querySelectorAll('#sched .ev').length,before:window.__timerBefore,after:document.getElementById('nowTimer').textContent})`);
           const value=JSON.parse(backstagePerfStr);
           backstagePerfOK=value.mutations===0&&value.count===100&&value.before!==value.after;
