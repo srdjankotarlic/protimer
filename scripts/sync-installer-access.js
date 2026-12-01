@@ -3,12 +3,23 @@ const {readFile,writeFile}=require('node:fs/promises');
 const {execFileSync}=require('node:child_process');
 
 const repository='srdjankotarlic/protimer';
-const tierId='ST_kwDOCGY93s4ACodd';
-function publishedTier(data){
-  if(data?.errors?.length||!Array.isArray(data?.data?.user?.sponsorsListing?.tiers?.nodes))
+function publicOffer(html){
+  if(typeof html!=='string'||html.length>4*1024*1024||!html.includes('srdjankotarlic')||
+    !html.includes('Select a tier')||!html.includes('Choose a custom amount'))
     throw new Error('Cannot confirm public sponsorship status');
-  return data.data.user.sponsorsListing.tiers.nodes.some(t=>
-    t?.id===tierId&&t.isOneTime===true&&t.monthlyPriceInDollars===1);
+  // The anonymous official tier card links to login with this exact checkout destination.
+  // A repository GITHUB_TOKEN cannot query personal Sponsors data through GraphQL.
+  const link=/(?:tier_id=690013(?:[&"']|&amp;)|tier_id%3[Dd]690013(?:%26|["']))/.test(html);
+  const description=html.includes('ProTimer desktop download');
+  if(link!==description)throw new Error('Public sponsorship page format changed');
+  return link;
+}
+async function readPublicOffer(fetchImpl=fetch){
+  const response=await fetchImpl('https://github.com/sponsors/srdjankotarlic?frequency=one-time',{
+    redirect:'error',signal:AbortSignal.timeout(30000),headers:{'User-Agent':'ProTimer-Installer-Access'}
+  });
+  if(!response.ok)throw new Error(`Public sponsorship check failed (${response.status})`);
+  return publicOffer(await response.text());
 }
 async function run({apply=false,pagesOnly=false,fetchImpl=fetch}={}){
   if(!process.env.GH_TOKEN)throw new Error('Missing workflow token');
@@ -22,10 +33,7 @@ async function run({apply=false,pagesOnly=false,fetchImpl=fetch}={}){
     if(!response.ok)throw new Error(`GitHub access sync failed (${response.status})`);
     return response.status===204?null:response.json();
   }
-  const state=await api('graphql',{method:'POST',body:{query:`{
-    user(login:"srdjankotarlic"){sponsorsListing{tiers(first:100){nodes{id isOneTime monthlyPriceInDollars}}}}
-  }`}});
-  const active=publishedTier(state);
+  const active=await readPublicOffer(fetchImpl);
   if(process.env.GITHUB_OUTPUT)await writeFile(process.env.GITHUB_OUTPUT,`offer_active=${active}\n`,{flag:'a'});
   if(active){console.log('Official installer offer is active. No changes.');return;}
   if(!apply){console.log('Offer is closed. Dry run only; public files and releases unchanged.');return;}
@@ -53,4 +61,4 @@ async function run({apply=false,pagesOnly=false,fetchImpl=fetch}={}){
 if(require.main===module)run({apply:process.argv.includes('--apply'),pagesOnly:process.argv.includes('--pages-only')}).catch(error=>{
   console.error(error.message);process.exitCode=1;
 });
-module.exports={publishedTier};
+module.exports={publicOffer,readPublicOffer};
