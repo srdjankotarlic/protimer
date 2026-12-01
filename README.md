@@ -9,7 +9,7 @@
   Send a clear timer to a projector, confidence monitor, browser source or phone from one local app.
 </p>
 
-<p align="center"><strong>Latest release: ProTimer 2.8.2 — open source, no subscription and no watermark. Official installers are $1 once.</strong></p>
+<p align="center"><strong>Latest release: ProTimer 2.8.2 — open source, no subscription and no watermark. See the download page for current installer access.</strong></p>
 
 **Stream Deck is included in 2.8.2.** Colorful LCD controls, separate ACTIVE/SET readouts and one-touch commands, including **T1 LIVE −/+10, −/+5 and −/+1 minute**. Both desktop installers include the native Elgato plugin and a genuine editable **XL Full 32 profile**. No Node, terminal or Companion required; Elgato Stream Deck 7.6+ is required. [Simple setup guide](docs/STREAM-DECK.md).
 
@@ -45,9 +45,9 @@
 
 ## Download and install
 
-**[Get official installers — $1 once](https://srdjankotarlic.github.io/protimer/download/).** A small contribution supports development, testing and maintenance. Includes Windows x64, Apple Silicon Mac and the native Stream Deck XL plugin. Pay with a personal GitHub account, then accept the automated read-only download invitation. Processing is not instantaneous. Keep your installers; the app has no subscription or activation code. MIT source code remains free to build, use and share.
+**[Get official installers](https://srdjankotarlic.github.io/protimer/download/).** The download page shows the current access terms for Windows x64, Apple Silicon Mac and the native Stream Deck XL plugin. When the paid download offer is active, a small one-time contribution supports development, testing and maintenance. Pay through the named tier with a personal GitHub account, then accept the automated read-only invitation. Processing is not instantaneous. Keep your installers; the app has no subscription or activation code. MIT source code remains free to build, use and share.
 
-**Existing installations:** official installers are now delivered through GitHub Sponsors. Older in-app updaters cannot sign into the private download repository. Download Setup/DMG manually after accepting your invitation, then upgrade your existing installation.
+**Existing installations:** older in-app updaters cannot sign into private downloads. If your installer is delivered through a GitHub invitation, download Setup/DMG manually after accepting it, then upgrade your existing installation. Public downloads do not require a sponsorship.
 
 > **Download one recommended installer for your computer.** GitHub's automatic `Source code` ZIP and TAR.GZ files are for developers and will not install ProTimer.
 

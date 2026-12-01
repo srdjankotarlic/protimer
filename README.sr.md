@@ -4,7 +4,7 @@
 
 <h1 align="center">ProTimer</h1>
 
-<p align="center"><strong>Stage timer otvorenog koda za događaje uživo, konferencije, prezentacije i OBS.</strong><br>Zvanične instalacije su $1 jednokratno. Program radi bez pretplate, vodenog žiga i vremenskog ograničenja.</p>
+<p align="center"><strong>Stage timer otvorenog koda za događaje uživo, konferencije, prezentacije i OBS.</strong><br>Uslovi za zvanične instalacije nalaze se na stranici za preuzimanje. Program radi bez pretplate, vodenog žiga i vremenskog ograničenja.</p>
 
 **Glavna verzija je ProTimer 2.8.2 — Stream Deck je uključen.** Obojena LCD dugmad, odvojeni ACTIVE/SET prikazi i komande na jedan dodir, uključujući **T1 LIVE −/+10, −/+5 i −/+1 minut**. Native Elgato plugin i pravi, izmenljiv **XL Full 32 profil** dolaze uz Mac i Windows instalaciju. Potreban je Stream Deck 7.6+, ali ne Node, terminal niti Companion. [Novosti](docs/RELEASE-NOTES-2.8.2.md#srpski) · [Uputstvo](docs/STREAM-DECK.sr.md).
 
@@ -23,9 +23,9 @@ Za Stream Deck: instaliraj ProTimer 2.8.2 → **Control → Stream Deck → Inst
 
 ## Preuzimanje
 
-**[Zvanične instalacije — $1 jednokratno](https://srdjankotarlic.github.io/protimer/download/).** Simboličan iznos podržava razvoj, testiranje i održavanje. Uključeni su Windows x64, Mac Apple Silicon i Stream Deck XL plugin. Plati sa ličnog GitHub naloga i prihvati automatsku pozivnicu za preuzimanje. Obrada može potrajati. Sačuvaj instalacije; program nema pretplatu ni aktivacionu šifru. Izvorni kod ostaje besplatan pod MIT licencom.
+**[Zvanične instalacije](https://srdjankotarlic.github.io/protimer/download/).** Na stranici su aktuelni uslovi za Windows x64, Mac Apple Silicon i Stream Deck XL plugin. Kada je aktivna ponuda uz uplatu, simboličan jednokratni iznos podržava razvoj, testiranje i održavanje. Plati sa ličnog GitHub naloga i prihvati automatsku pozivnicu. Obrada može potrajati. Sačuvaj instalacije; program nema pretplatu ni aktivacionu šifru. Izvorni kod ostaje besplatan pod MIT licencom.
 
-**Ako već imaš ProTimer:** stariji updater ne može da se prijavi na privatni repo. Posle prihvatanja pozivnice ručno preuzmi Setup/DMG i nadogradi postojeću aplikaciju.
+**Ako već imaš ProTimer:** stariji updater ne može da se prijavi na privatni repo. Ako preuzimaš putem pozivnice, posle prihvatanja ručno preuzmi Setup/DMG i nadogradi postojeću aplikaciju. Za javne instalacije nije potrebna uplata.
 
 Izaberi samo jedan instalacioni fajl. GitHubovi automatski **Source code** ZIP i TAR.GZ fajlovi nisu aplikacija.
 

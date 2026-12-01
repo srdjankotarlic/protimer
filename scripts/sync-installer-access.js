@@ -10,11 +10,7 @@ function publishedTier(data){
   return data.data.user.sponsorsListing.tiers.nodes.some(t=>
     t?.id===tierId&&t.isOneTime===true&&t.monthlyPriceInDollars===1);
 }
-async function run({apply=false,fetchImpl=fetch}={}){
-  try{
-    await readFile('.github/installer-access/restored.json','utf8');
-    console.log('Original public access was already restored. No changes.');return;
-  }catch(error){if(error.code!=='ENOENT')throw error;}
+async function run({apply=false,pagesOnly=false,fetchImpl=fetch}={}){
   if(!process.env.GH_TOKEN)throw new Error('Missing workflow token');
   async function api(route,{method='GET',body}={}){
     const response=await fetchImpl(`https://api.github.com/${route}`,{
@@ -36,7 +32,7 @@ async function run({apply=false,fetchImpl=fetch}={}){
   // Check the inverse patch before touching any public release. Do not overwrite later edits.
   execFileSync('git',['apply','--reverse','--check','.github/installer-access/pricing.patch']);
   const releases=JSON.parse(await readFile('.github/installer-access/releases.json','utf8'));
-  for(const release of releases){
+  for(const release of pagesOnly?[]:releases){
     const current=await api(`repos/${repository}/releases/${release.id}`);
     if(current.tag_name!==release.tag)throw new Error('Release visibility snapshot no longer matches');
     if(current.draft)await api(`repos/${repository}/releases/${release.id}`,{method:'PATCH',
@@ -49,10 +45,10 @@ async function run({apply=false,fetchImpl=fetch}={}){
     <p><a href="../#download">Download ProTimer for Windows, Mac and Stream Deck</a>.</p>
     <p>Previous supporters can also keep using the private downloads they already received.</p></body></html>`);
   execFileSync('node',['scripts/check-public-docs.js'],{stdio:'inherit'});
-  await writeFile('.github/installer-access/restored.json',JSON.stringify({restored:true})+'\n');
+  if(process.env.GITHUB_OUTPUT)await writeFile(process.env.GITHUB_OUTPUT,'restored=true\n',{flag:'a'});
   console.log('Original public installer access and download instructions restored.');
 }
-if(require.main===module)run({apply:process.argv.includes('--apply')}).catch(error=>{
+if(require.main===module)run({apply:process.argv.includes('--apply'),pagesOnly:process.argv.includes('--pages-only')}).catch(error=>{
   console.error(error.message);process.exitCode=1;
 });
 module.exports={publishedTier};
