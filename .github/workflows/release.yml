@@ -146,6 +146,7 @@ jobs:
           if (Test-Path -LiteralPath $appExe) { throw 'Uninstall left the application executable behind' }
           Write-Output 'WINDOWS_SETUP_REINSTALL_LAUNCH_UNINSTALL_OK'
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        if: vars.PUBLIC_INSTALLERS == 'true'
         with:
           name: installers-${{ matrix.os }}
           path: |
@@ -154,7 +155,7 @@ jobs:
           if-no-files-found: error
           retention-days: 2
       - name: Upload standalone native Stream Deck plugin
-        if: runner.os == 'macOS'
+        if: runner.os == 'macOS' && vars.PUBLIC_INSTALLERS == 'true'
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
           name: installers-streamdeck
@@ -163,7 +164,7 @@ jobs:
           retention-days: 2
 
   publish:
-    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    if: vars.PUBLIC_INSTALLERS == 'true' && github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 10

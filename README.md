@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://github.com/srdjankotarlic/protimer/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/stable-2.8.2-228b3c"></a>
+  <a href="https://srdjankotarlic.github.io/protimer/download/"><img alt="Latest release" src="https://img.shields.io/badge/stable-2.8.2-228b3c"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-2f81f7"></a>
   <img alt="macOS Apple Silicon" src="https://img.shields.io/badge/macOS-Apple%20Silicon-111827">
   <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-2563eb">
@@ -45,9 +45,9 @@
 
 ## Download and install
 
-**[Get official installers](https://srdjankotarlic.github.io/protimer/download/).** The download page shows the current access terms for Windows x64, Apple Silicon Mac and the native Stream Deck XL plugin. When the paid download offer is active, a small one-time contribution supports development, testing and maintenance. Pay through the named tier with a personal GitHub account, then accept the automated read-only invitation. Processing is not instantaneous. Keep your installers; the app has no subscription or activation code. MIT source code remains free to build, use and share.
+**[Get the installers · $1 once](https://srdjankotarlic.github.io/protimer/download/).** One GitHub Sponsors payment includes ProTimer, PPTBridge SK and Kajron Atomic Studio. Use a personal GitHub account and accept the read-only invitation with that account. [Already paid? Open downloads](https://github.com/protimer-downloads/installers). The ProTimer source remains available under MIT.
 
-**Existing installations:** older in-app updaters cannot sign into private downloads. If your installer is delivered through a GitHub invitation, download Setup/DMG manually after accepting it, then upgrade your existing installation. Public downloads do not require a sponsorship. Package-manager installation is unavailable while private invitation delivery is active; use the official installer instead.
+**Existing installations:** older in-app updaters cannot sign into private downloads. If your installer is delivered through a GitHub invitation, download Setup/DMG manually after accepting it, then upgrade your existing installation. Use the official private installer for Windows or macOS.
 
 > **Download one recommended installer for your computer.** GitHub's automatic `Source code` ZIP and TAR.GZ files are for developers and will not install ProTimer.
 

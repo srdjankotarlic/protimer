@@ -18,4 +18,4 @@ ProTimer is a local desktop app with a small built-in web server (default port `
 
 ## Supported versions
 
-The latest release on the [Releases page](https://github.com/srdjankotarlic/protimer/releases/latest) is the supported version.
+The current version on the [official installer page](https://srdjankotarlic.github.io/protimer/download/) is the supported version.
