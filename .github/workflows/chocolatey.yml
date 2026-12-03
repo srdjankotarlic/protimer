@@ -28,7 +28,6 @@ concurrency:
 
 jobs:
   access:
-    if: vars.PUBLIC_INSTALLERS == 'true'
     name: Check public package availability
     runs-on: ubuntu-latest
     outputs:
@@ -42,6 +41,8 @@ jobs:
           node-version: 24
       - id: offer
         name: Read the current installer distribution route
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: node scripts/sync-installer-access.js
   validate:
     needs: access

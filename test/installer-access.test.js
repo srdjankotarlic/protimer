@@ -24,12 +24,15 @@ test('public offer checks transmit no account credentials and reject HTTP failur
   await assert.rejects(readPublicOffer(async()=>new Response('outage',{status:503})),/503/);
 });
 
-test('closing the offer removes the payment link and preserves private downloads',()=>{
+test('closing the offer shows all public installers and preserves buyers’ access',()=>{
   const fs = require('node:fs');
   const page = fs.readFileSync(new URL('../docs/download/index.html', `file://${__filename}`), 'utf8');
   const closed = closeCheckout(page);
   assert.doesNotMatch(closed, /sponsorships\?tier_id=690013/);
-  assert.match(closed, /This installer offer is closed/);
+  assert.match(closed, /Official installers are free to download/);
+  for (const repo of ['protimer', 'pptbridge-sk-obs', 'kajron-atomic-studio']) {
+    assert.ok(closed.includes(`https://github.com/srdjankotarlic/${repo}/releases`));
+  }
   for (const tag of ['v2.8.2', 'pptbridge-v0.5.13-mac-v0.5.10-win', 'kajron-v2.0.1']) {
     assert.ok(closed.includes(`https://github.com/protimer-downloads/installers/releases/tag/${tag}`));
   }
