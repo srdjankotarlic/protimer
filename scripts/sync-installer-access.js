@@ -1,8 +1,6 @@
 'use strict';
 const {readFile,writeFile}=require('node:fs/promises');
-const {execFileSync}=require('node:child_process');
 
-const repository='srdjankotarlic/protimer';
 function publicOffer(html){
   if(typeof html!=='string'||html.length>4*1024*1024||!html.includes('srdjankotarlic')||
     !html.includes('Select a tier')||!html.includes('Choose a custom amount'))
@@ -21,44 +19,70 @@ async function readPublicOffer(fetchImpl=fetch){
   if(!response.ok)throw new Error(`Public sponsorship check failed (${response.status})`);
   return publicOffer(await response.text());
 }
-async function run({apply=false,pagesOnly=false,fetchImpl=fetch}={}){
-  if(!process.env.GH_TOKEN)throw new Error('Missing workflow token');
-  async function api(route,{method='GET',body}={}){
-    const response=await fetchImpl(`https://api.github.com/${route}`,{
-      method,redirect:'error',signal:AbortSignal.timeout(30000),
-      headers:{Authorization:`Bearer ${process.env.GH_TOKEN}`,Accept:'application/vnd.github+json',
-        'Content-Type':'application/json','X-GitHub-Api-Version':'2022-11-28'},
-      body:body?JSON.stringify(body):undefined
+async function publicInstallersReady(fetchImpl=fetch) {
+  const releases = [
+    ['protimer', 'v2.8.2'],
+    ['pptbridge-sk-obs', 'v0.5.13'],
+    ['pptbridge-sk-obs', 'v0.5.10'],
+    ['kajron-atomic-studio', 'v2.0.1'],
+  ];
+  const results = await Promise.all(releases.map(async ([repo, tag]) => {
+    const response = await fetchImpl(`https://api.github.com/repos/srdjankotarlic/${repo}/releases/tags/${tag}`, {
+      redirect:'error', signal:AbortSignal.timeout(30000), headers:{'User-Agent':'ProTimer-Installer-Access'}
     });
-    if(!response.ok)throw new Error(`GitHub access sync failed (${response.status})`);
-    return response.status===204?null:response.json();
-  }
-  const active=await readPublicOffer(fetchImpl);
-  if(process.env.GITHUB_OUTPUT)await writeFile(process.env.GITHUB_OUTPUT,`offer_active=${active}\n`,{flag:'a'});
-  if(active){console.log('Official installer offer is active. No changes.');return;}
-  if(!apply){console.log('Offer is closed. Dry run only; public files and releases unchanged.');return;}
-  if(process.env.GITHUB_REPOSITORY!==repository||process.env.GITHUB_REF!=='refs/heads/main')
-    throw new Error('Access restoration is restricted to the official main branch');
-  // Check the inverse patch before touching any public release. Do not overwrite later edits.
-  execFileSync('git',['apply','--reverse','--check','.github/installer-access/pricing.patch']);
-  const releases=JSON.parse(await readFile('.github/installer-access/releases.json','utf8'));
-  for(const release of pagesOnly?[]:releases){
-    const current=await api(`repos/${repository}/releases/${release.id}`);
-    if(current.tag_name!==release.tag)throw new Error('Release visibility snapshot no longer matches');
-    if(current.draft)await api(`repos/${repository}/releases/${release.id}`,{method:'PATCH',
-      body:{draft:false,prerelease:release.prerelease,make_latest:release.tag==='v2.8.2'?'true':'false'}});
-  }
-  execFileSync('git',['apply','--reverse','.github/installer-access/pricing.patch']);
-  await writeFile('docs/download/index.html',`<!doctype html><html lang="en"><head><meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1"><title>Download ProTimer</title>
-    <meta http-equiv="refresh" content="0;url=../#download"></head><body>
-    <p><a href="../#download">Download ProTimer for Windows, Mac and Stream Deck</a>.</p>
-    <p>Previous supporters can also keep using the private downloads they already received.</p></body></html>`);
-  execFileSync('node',['scripts/check-public-docs.js'],{stdio:'inherit'});
-  if(process.env.GITHUB_OUTPUT)await writeFile(process.env.GITHUB_OUTPUT,'restored=true\n',{flag:'a'});
-  console.log('Original public installer access and download instructions restored.');
+    if (response.status === 404) return false;
+    if (!response.ok) throw new Error(`Public installer check failed for ${repo} ${tag} (${response.status})`);
+    const release = await response.json();
+    return !release.draft && release.assets.length > 0;
+  }));
+  return results.every(Boolean);
 }
-if(require.main===module)run({apply:process.argv.includes('--apply'),pagesOnly:process.argv.includes('--pages-only')}).catch(error=>{
-  console.error(error.message);process.exitCode=1;
-});
-module.exports={publicOffer,readPublicOffer};
+
+function closeCheckout(html, available) {
+  const activeCheckout = /<div id="bundle-checkout">[\s\S]*?<\/div>/g;
+  if ([...html.matchAll(activeCheckout)].length !== 1) {
+    throw new Error('Expected exactly one installer checkout section');
+  }
+  const status = available ? `<p><strong>The paid offer has ended. Official installers are free to download.</strong></p>
+    <ul>
+      <li><a href="https://github.com/srdjankotarlic/protimer/releases/latest">Download ProTimer</a></li>
+      <li><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/releases">Download PPTBridge SK for Windows or Mac</a></li>
+      <li><a href="https://github.com/srdjankotarlic/kajron-atomic-studio/releases/latest">Download Kajron Atomic Studio</a></li>
+    </ul>
+    <p lang="sr">Ponuda od 1 USD je završena. Zvanični instaleri su opet besplatni.</p>` :
+    '<p><strong>The paid offer has ended.</strong> GitHub is restoring the free installers.</p>' +
+    '<p lang="sr">Ponuda je završena. GitHub ponovo objavljuje besplatne instalere.</p>';
+  return html.replace(activeCheckout, `<div id="bundle-checkout">${status}</div>`)
+    .replace('— $1 once</title>', '— official installers</title>')
+    .replace('One $1 GitHub sponsorship gives you access to ProTimer, PPTBridge SK and Kajron Atomic Studio installers for Windows and Apple Silicon Mac.', 'Download the official ProTimer, PPTBridge SK and Kajron Atomic Studio installers for Windows and Apple Silicon Mac.')
+    .replace(' <strong>$1 once.</strong>', '')
+    .replace('The $1 is for the prepared official installers and support for development.', available ? 'Official installers are available through the release links above.' : 'The public release links will appear once the official installers are restored.')
+    .replace('<strong>$1 jednokratno</strong> za ProTimer, PPTBridge SK i Kajron Atomic Studio.', available ? 'Zvanični instaleri za ProTimer, PPTBridge SK i Kajron Atomic Studio dostupni su u javnim izdanjima iznad.' : 'Zvanični instaleri će ponovo biti dostupni besplatno čim ih GitHub objavi.')
+    .replace('Posle uplate prihvati GitHub pozivnicu sa naloga kojim si platio, pa izaberi instalere iz odeljka Already paid?. Obrada može potrajati.', 'Ako si već platio, privatni instaleri su i dalje dostupni u odeljku Already paid?.');
+}
+
+async function run({apply=false,fetchImpl=fetch}={}) {
+  const active = await readPublicOffer(fetchImpl);
+  if (process.env.GITHUB_OUTPUT) {
+    await writeFile(process.env.GITHUB_OUTPUT, `offer_active=${active}\n`, {flag:'a'});
+  }
+  if (active || !apply) {
+    console.log(`Official installer offer is ${active ? 'active' : 'closed'}. No changes.`);
+    return;
+  }
+  const path = 'docs/download/index.html';
+  const available = await publicInstallersReady(fetchImpl);
+  await writeFile(path, closeCheckout(await readFile(path, 'utf8'), available));
+  if (process.env.GITHUB_OUTPUT) {
+    await writeFile(process.env.GITHUB_OUTPUT, `checkout_updated=true\npublic_installers=${available}\n`, {flag:'a'});
+  }
+  console.log(available ? 'Public installer links are visible.' : 'Waiting for the public installer releases.');
+}
+
+if (require.main === module) {
+  run({apply:process.argv.includes('--apply')}).catch(error => {
+    console.error(error.message);
+    process.exitCode = 1;
+  });
+}
+module.exports = {publicOffer, readPublicOffer, closeCheckout, publicInstallersReady};
