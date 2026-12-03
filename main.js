@@ -714,6 +714,15 @@ function initializeUpdater(){
   }
   });
 }
+ipcMain.handle('open-installer-page', async event => {
+  if (!fromControl(event)) return false;
+  try {
+    await shell.openExternal('https://srdjankotarlic.github.io/protimer/download/');
+    return true;
+  } catch {
+    return false;
+  }
+});
 ipcMain.handle('app-update',(event,action)=>fromControl(event)
   ?(updater??=initializeUpdater()).run(action):{ok:false,code:'CONTROL_ONLY'});
 ipcMain.handle('routed-outputs-apply',(event,routes)=>fromControl(event)?routed.apply(routes):{ok:false,code:'CONTROL_ONLY'});

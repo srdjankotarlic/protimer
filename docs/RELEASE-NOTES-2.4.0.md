@@ -2,7 +2,7 @@
 
 **Two timers. Two screens. One familiar Control.** Send Timer 1 to one connected television and Timer 2 to another, without losing your existing setup.
 
-Still free and open source. No account, subscription or watermark.
+Open source under MIT. No account, subscription or watermark.
 
 ## Download
 

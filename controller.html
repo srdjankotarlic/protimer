@@ -966,6 +966,7 @@
   <span class="status-shortcuts" data-i18n-html="shortcuts"></span>
   <div class="status-updates">
     <span id="appCurrentVersion"></span>
+    <button type="button" id="btnGetProTimer" class="ghost" data-i18n="getProTimer" hidden>Nabavi ProTimer</button>
     <button type="button" id="btnCheckUpdates" class="ghost" data-i18n="checkUpdates" hidden>Proveri ažuriranje</button>
   </div>
 </footer>
@@ -979,6 +980,7 @@
   <div class="row">
     <button type="button" id="appUpdateAction" class="primary" hidden></button>
     <button type="button" id="appUpdateCancel" hidden></button>
+    <button type="button" id="appUpdateDownloads" class="ghost" data-i18n="getProTimer" hidden>Nabavi ProTimer</button>
     <button type="button" id="appUpdateRecheck" data-i18n="checkUpdates">Proveri ažuriranje</button>
     <button type="button" id="appUpdateClose" class="ghost" data-i18n="updateClose">Zatvori</button>
   </div>
@@ -1014,6 +1016,7 @@ const api = window.pt || {
 // ---------- JEZIK / LANGUAGE ----------
 const I18N = {
   sr: {
+    getProTimer:'Nabavi ProTimer', installerPageError:'Otvori srdjankotarlic.github.io/protimer/download/ u pregledaču.',
     checkUpdates:'Proveri ažuriranje', updateTitle:'Ažuriranje ProTimera', updateClose:'Zatvori',
     outputSection:'Izlazni prozor i položaj', outputDiagnostics:'Provera izlaza i HDMI',
     gridSection:'Pozicija prozora · Grid', appearanceSection:'Izgled i upozorenja', messageSection:'Poruke i tekst na ekranu',
@@ -1150,6 +1153,7 @@ const I18N = {
     shortcuts:'<kbd>Space</kbd> start/pauza · <kbd>R</kbd> reset · <kbd>N</kbd> sledeći · <kbd>↑↓</kbd> ±1m · <kbd>←→</kbd> ±10s · <kbd>B</kbd> blackout · <kbd>F</kbd> pun ekran · <kbd>M</kbd> poruka · <kbd>C</kbd> obriši poruku'
   },
   en: {
+    getProTimer:'Get ProTimer', installerPageError:'Open srdjankotarlic.github.io/protimer/download/ in your browser.',
     checkUpdates:'Check for updates', updateTitle:'Update ProTimer', updateClose:'Close',
     outputSection:'Output window and placement', outputDiagnostics:'Check output and HDMI',
     gridSection:'Window placement · Grid', appearanceSection:'Appearance and warnings', messageSection:'On-screen messages and text',
@@ -2814,6 +2818,16 @@ document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',
 
 // ---------- START ----------
 window.audienceRouting=createAudienceRouting({host:$('audienceRoutingPanel'),api,language:()=>lang,timerState:()=>S,screenList:()=>lastDisplays});
+if(api.openInstallerPage){
+  for(const id of ['btnGetProTimer','appUpdateDownloads']){
+    const button=$(id);
+    button.hidden=false;
+    button.addEventListener('click',async()=>{
+      const opened=await api.openInstallerPage().catch(()=>false);
+      if(!opened) window.alert(t('installerPageError'));
+    });
+  }
+}
 if(api.appUpdate) window.appUpdateUI=createUpdateUI({api,language:()=>lang});
 load(); refreshDisplays(); send(); updateButtons(); applyLang(); syncCueColors(); setInterval(tickCountdown,50); requestAnimationFrame(render);
 // New explicit commands share the existing authoritative timer objects. In
