@@ -48,4 +48,5 @@ jobs:
       - name: Stop polling after public installers are available
         if: steps.checkout.outputs.public_installers == 'true'
         env:
+          GH_TOKEN: ${{ github.token }}
         run: gh api --method PUT repos/srdjankotarlic/protimer/actions/workflows/installer-access.yml/disable
