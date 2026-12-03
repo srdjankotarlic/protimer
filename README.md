@@ -345,7 +345,7 @@ Issues and pull requests are welcome — bug reports, feature ideas, translation
 
 If you use ProTimer on a show, a ⭐ or a quick note about what worked (or didn't) genuinely helps.
 
-For PowerPoint and PDF presentation playback inside OBS, see [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/), the presentation-source plugin from the same author.
+Present PDFs or PowerPoint decks in OBS with [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/). Give the audience clean slides and the speaker a separate presenter view. [See installer access](https://srdjankotarlic.github.io/protimer/download/).
 
 ---
 
