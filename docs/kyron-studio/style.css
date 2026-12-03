@@ -1,0 +1,13 @@
+:root{color-scheme:dark;background:#101416;color:#f3f4ef;font:17px/1.6 system-ui,sans-serif}
+body{margin:0}
+main{max-width:850px;margin:auto;padding:clamp(24px,7vw,90px)}
+header,nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;padding-bottom:20px;border-bottom:1px solid #3c4641}
+nav a[aria-current=page]{font-weight:700;color:#f3f4ef}
+h1{font-size:clamp(40px,7vw,76px);font-weight:750;letter-spacing:-.045em;line-height:1.04;margin:48px 0 24px;max-width:14ch}
+.lead{font-size:clamp(19px,3vw,24px);max-width:36ch}
+a{color:#c5ff8a;text-underline-offset:4px}
+a:focus-visible{outline:2px solid white;outline-offset:5px}
+.button{display:inline-block;border-radius:8px;background:#c5ff8a;color:#111914;padding:12px 20px;text-decoration:none;font-weight:750}
+section{margin-top:36px;padding-top:12px;border-top:1px solid #3c4641}
+li+li{margin-top:8px}
