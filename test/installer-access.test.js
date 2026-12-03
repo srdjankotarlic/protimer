@@ -51,12 +51,14 @@ test('the free checkout waits for the Windows PPTBridge release as well as Mac',
 
 test('the landing page stops advertising a closed offer in visible and structured copy', () => {
   const page = require('node:fs').readFileSync(require('node:path').join(__dirname, '../docs/index.html'), 'utf8');
-  for (const available of [true, false]) {
-    const closed = closeLandingOffer(page, available);
-    assert.doesNotMatch(closed, /data-active-offer|\$1|One payment/);
-    assert.match(closed, /href="download\/">Get ProTimer<\/a>/);
-    const data = JSON.parse(closed.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
-    const application = data['@graph'].find(item => item['@type'] === 'SoftwareApplication');
-    assert.equal(application.offers?.price, available ? '0' : undefined);
+  for (const markup of [page, page.replace(/\r?\n/g, '\r\n')]) {
+    for (const available of [true, false]) {
+      const closed = closeLandingOffer(markup, available);
+      assert.doesNotMatch(closed, /data-active-offer|\$1|One payment/);
+      assert.match(closed, /href="download\/">Get ProTimer<\/a>/);
+      const data = JSON.parse(closed.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+      const application = data['@graph'].find(item => item['@type'] === 'SoftwareApplication');
+      assert.equal(application.offers?.price, available ? '0' : undefined);
+    }
   }
 });

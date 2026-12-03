@@ -64,7 +64,7 @@ function closeCheckout(html, available) {
 function closeLandingOffer(html, available) {
   return html
     .replace(/<(span|small) data-active-offer>[^<]*<\/\1>/g, '')
-    .replace(/,\n      "offers": \{[^}]+\}/, offer =>
+    .replace(/,\s*"offers": \{[^}]+\}/, offer =>
       available ? offer.replace('"price": "1"', '"price": "0"') : '');
 }
 
