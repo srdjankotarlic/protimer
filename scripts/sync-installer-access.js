@@ -24,7 +24,6 @@ async function publicInstallersReady(fetchImpl=fetch) {
     ['protimer', 'v2.8.2'],
     ['pptbridge-sk-obs', 'v0.5.13'],
     ['pptbridge-sk-obs', 'v0.5.10'],
-    ['kajron-atomic-studio', 'v2.0.1'],
   ];
   const results = await Promise.all(releases.map(async ([repo, tag]) => {
     const response = await fetchImpl(`https://api.github.com/repos/srdjankotarlic/${repo}/releases/tags/${tag}`, {
@@ -43,21 +42,20 @@ function closeCheckout(html, available) {
   if ([...html.matchAll(activeCheckout)].length !== 1) {
     throw new Error('Expected exactly one installer checkout section');
   }
-  const status = available ? `<p><strong>The paid offer has ended. Official installers are free to download.</strong></p>
+  const status = available ? `<p><strong>The paid offer has ended. ProTimer and PPTBridge SK installers are free to download.</strong></p>
     <ul>
       <li><a href="https://github.com/srdjankotarlic/protimer/releases/latest">Download ProTimer</a></li>
       <li><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/releases">Download PPTBridge SK for Windows or Mac</a></li>
-      <li><a href="https://github.com/srdjankotarlic/kajron-atomic-studio/releases/latest">Download Kajron Atomic Studio</a></li>
     </ul>
-    <p lang="sr">Ponuda od 1 USD je završena. Zvanični instaleri su opet besplatni.</p>` :
+    <p lang="sr">Ponuda od 1 USD je završena. Instaleri za ProTimer i PPTBridge SK su opet besplatni.</p>` :
     '<p><strong>The paid offer has ended.</strong> GitHub is restoring the free installers.</p>' +
     '<p lang="sr">Ponuda je završena. GitHub ponovo objavljuje besplatne instalere.</p>';
   return html.replace(activeCheckout, `<div id="bundle-checkout">${status}</div>`)
     .replace('— $1 once</title>', '— official installers</title>')
-    .replace('One $1 GitHub sponsorship gives you access to ProTimer, PPTBridge SK and Kajron Atomic Studio installers for Windows and Apple Silicon Mac.', 'Download the official ProTimer, PPTBridge SK and Kajron Atomic Studio installers for Windows and Apple Silicon Mac.')
+    .replace('One $1 GitHub sponsorship gives you access to ProTimer, PPTBridge SK and Kyron Studio installers for Windows and Apple Silicon Mac.', 'Find ProTimer and PPTBridge SK installers and buy Kyron Studio for Windows or Mac.')
     .replace(' <strong>$1 once.</strong>', '')
     .replace('The $1 is for the prepared official installers and support for development.', available ? 'Official installers are available through the release links above.' : 'The public release links will appear once the official installers are restored.')
-    .replace('<strong>$1 jednokratno</strong> za ProTimer, PPTBridge SK i Kajron Atomic Studio.', available ? 'Zvanični instaleri za ProTimer, PPTBridge SK i Kajron Atomic Studio dostupni su u javnim izdanjima iznad.' : 'Zvanični instaleri će ponovo biti dostupni besplatno čim ih GitHub objavi.')
+    .replace('<strong>$1 jednokratno</strong> za ProTimer, PPTBridge SK i Kyron Studio.', available ? 'Instaleri za ProTimer i PPTBridge SK su dostupni u javnim izdanjima iznad.' : 'Instaleri za ProTimer i PPTBridge SK će ponovo biti dostupni čim ih GitHub objavi.')
     .replace('Posle uplate prihvati GitHub pozivnicu sa naloga kojim si platio, pa izaberi instalere iz odeljka Already paid?. Obrada može potrajati.', 'Ako si već platio, privatni instaleri su i dalje dostupni u odeljku Already paid?.');
 }
 
