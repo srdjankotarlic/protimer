@@ -160,7 +160,7 @@ const sitemap = fs.readFileSync(path.join(root, 'docs/sitemap.xml'), 'utf8');
 for (const page of htmlPages) {
   if (!sitemap.includes(`<loc>${page.canonical}</loc>`)) fail(`sitemap is missing ${page.canonical}`);
 }
-for (const image of ['screenshot-control.png', 'screenshot-output.png', 'screenshot-backstage.png', 'og-banner.jpg']) {
+for (const image of ['screenshot-control.png', 'screenshot-output.png', 'screenshot-backstage.png', 'social/product-hunt-03-every-screen.png']) {
   if (!sitemap.includes(`/protimer/${image}`)) fail(`sitemap is missing ${image}`);
 }
 
