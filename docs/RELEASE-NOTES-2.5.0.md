@@ -1,6 +1,6 @@
 # ProTimer v2.5.0
 
-The main ProTimer release for Windows and macOS, including native Stream Deck control and the latest LIVE time corrections. Free, open source, no account or watermark. Earlier preview builds are superseded by this release.
+The main ProTimer release for Windows and macOS, including native Stream Deck control and the latest LIVE time corrections. Open source under MIT. The installed app has no watermark. Earlier preview builds are superseded by this release.
 
 ## Download one installer
 

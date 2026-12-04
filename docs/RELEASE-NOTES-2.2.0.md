@@ -1,6 +1,6 @@
 # ProTimer v2.2.0
 
-Precise output sizing, independently positioned digits, two timers on one screen and clearer phone control. Still free and open source, with no account, subscription or watermark.
+Precise output sizing, independently positioned digits, two timers on one screen and clearer phone control. Open source under MIT, with no account, subscription or watermark.
 
 ## Download
 

@@ -2,7 +2,7 @@
 
 **Control-only startup for live shows.** Opening ProTimer now opens only Control. No audience timer window is created or sent to a monitor automatically. You choose the display and click **Send to screen** when you are ready.
 
-Still free and open source, with no account, subscription or watermark.
+Open source under MIT, with no account, subscription or watermark.
 
 ## Download
 

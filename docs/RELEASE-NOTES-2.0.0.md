@@ -1,6 +1,6 @@
 # ProTimer v2.0.0
 
-ProTimer is a free stage timer and speaker countdown for live events, conferences, presentations and OBS. It runs locally on macOS and Windows with no account, subscription or watermark.
+ProTimer is a stage timer and speaker countdown for live events, conferences, presentations and OBS. It runs locally on macOS and Windows with no account, subscription or watermark.
 
 ## Download and install
 
