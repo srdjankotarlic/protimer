@@ -52,7 +52,7 @@
     <lastmod>2026-09-20</lastmod>
     <image:image>
       <image:loc>https://srdjankotarlic.github.io/protimer/screenshot-control.png</image:loc>
-      <image:caption>ProTimer free stage timer control for live events</image:caption>
+      <image:caption>ProTimer stage timer control for live events</image:caption>
     </image:image>
   </url>
   <url>
@@ -78,7 +78,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://srdjankotarlic.github.io/protimer/og-banner.jpg</image:loc>
-      <image:caption>ProTimer press image for the free stage timer</image:caption>
+      <image:caption>ProTimer stage timer press image</image:caption>
     </image:image>
   </url>
   <url><loc>https://srdjankotarlic.github.io/protimer/download/</loc><lastmod>2026-12-01</lastmod></url>
