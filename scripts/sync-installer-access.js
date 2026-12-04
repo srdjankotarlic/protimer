@@ -42,15 +42,16 @@ function closeCheckout(html, available) {
   if ([...html.matchAll(activeCheckout)].length !== 1) {
     throw new Error('Expected exactly one installer checkout section');
   }
-  const status = available ? `<p><strong>The paid offer has ended. ProTimer and PPTBridge SK installers are free to download.</strong></p>
+  const status = available ? `<p><strong>The shared installer bundle has ended. ProTimer and PPTBridge SK installers are free to download.</strong></p>
     <ul>
       <li><a href="https://github.com/srdjankotarlic/protimer/releases/latest">Download ProTimer</a></li>
       <li><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/releases">Download PPTBridge SK for Windows or Mac</a></li>
     </ul>
     <p lang="sr">Plaćena ponuda je završena. Instaleri za ProTimer i PPTBridge SK su opet besplatni.</p>` :
-    '<p><strong>The paid offer has ended.</strong> GitHub is restoring the free installers.</p>' +
-    '<p lang="sr">Ponuda je završena. GitHub ponovo objavljuje besplatne instalere.</p>';
+    '<p><strong>The shared installer bundle has ended.</strong> GitHub is restoring the ProTimer and PPTBridge SK installers.</p>' +
+    '<p lang="sr">Ponuda je završena. GitHub ponovo objavljuje instalere za ProTimer i PPTBridge SK.</p>';
   return html.replace(activeCheckout, `<div id="bundle-checkout">${status}</div>`)
+    .replace('<h2>Also in the bundle</h2>', '<h2>Related tools</h2>')
     .replace('— $1 once</title>', '— official installers</title>')
     .replace('One $1 GitHub sponsorship gives you access to ProTimer, PPTBridge SK and Kyron Studio installers for Windows and Apple Silicon Mac.', 'Find ProTimer and PPTBridge SK installers and buy Kyron Studio for Windows or Mac.')
     .replace(' <strong>$1 once.</strong>', '')

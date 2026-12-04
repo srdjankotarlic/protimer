@@ -37,11 +37,12 @@ test('closing the offer shows the two public installers and preserves buyers’ 
     assert.ok(closed.includes(`https://github.com/protimer-downloads/installers/releases/tag/${tag}`));
   }
   assert.doesNotMatch(closed, /srdjankotarlic\/kajron-atomic-studio\/releases/);
-  assert.match(closed, /href="\.\.\/kyron-studio\/">Buy Kyron Studio separately/);
+  assert.match(closed, /href="\.\.\/kyron-studio\/">Buy Kyron Studio/);
   assert.doesNotMatch(closed, /\$1|1 USD|One payment includes/);
+  assert.match(closed, /<h2>Related tools<\/h2>/);
   const restoring = closeCheckout(page, false);
   assert.doesNotMatch(restoring, /sponsorships\?tier_id=690013|href="https:\/\/github.com\/srdjankotarlic\/[^"]+\/releases/);
-  assert.match(restoring, /GitHub is restoring the free installers/);
+  assert.match(restoring, /GitHub is restoring the ProTimer and PPTBridge SK installers/);
   assert.doesNotMatch(restoring, /\$1|1 USD|One payment includes/);
   assert.throws(()=>closeCheckout('<main>Unexpected template</main>'), /exactly one/);
 });
