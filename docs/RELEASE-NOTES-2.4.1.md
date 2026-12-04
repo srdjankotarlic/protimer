@@ -2,7 +2,7 @@
 
 **Two screens, independently positioned.** Give each timer its own Grid, window size and digit layout, with a clear choice of which screen you are editing.
 
-Still free and open source. No account, subscription or watermark.
+Open source under MIT. No account, subscription or watermark.
 
 ## Download
 

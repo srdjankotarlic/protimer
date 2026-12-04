@@ -47,7 +47,7 @@ function closeCheckout(html, available) {
       <li><a href="https://github.com/srdjankotarlic/protimer/releases/latest">Download ProTimer</a></li>
       <li><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/releases">Download PPTBridge SK for Windows or Mac</a></li>
     </ul>
-    <p lang="sr">Ponuda od 1 USD je završena. Instaleri za ProTimer i PPTBridge SK su opet besplatni.</p>` :
+    <p lang="sr">Plaćena ponuda je završena. Instaleri za ProTimer i PPTBridge SK su opet besplatni.</p>` :
     '<p><strong>The paid offer has ended.</strong> GitHub is restoring the free installers.</p>' +
     '<p lang="sr">Ponuda je završena. GitHub ponovo objavljuje besplatne instalere.</p>';
   return html.replace(activeCheckout, `<div id="bundle-checkout">${status}</div>`)
@@ -57,6 +57,13 @@ function closeCheckout(html, available) {
     .replace('The $1 is for the prepared official installers and support for development.', available ? 'Official installers are available through the release links above.' : 'The public release links will appear once the official installers are restored.')
     .replace('<strong>$1 jednokratno</strong> za ProTimer, PPTBridge SK i Kyron Studio.', available ? 'Instaleri za ProTimer i PPTBridge SK su dostupni u javnim izdanjima iznad.' : 'Instaleri za ProTimer i PPTBridge SK će ponovo biti dostupni čim ih GitHub objavi.')
     .replace('Posle uplate prihvati GitHub pozivnicu sa naloga kojim si platio, pa izaberi instalere iz odeljka Already paid?. Obrada može potrajati.', 'Ako si već platio, privatni instaleri su i dalje dostupni u odeljku Already paid?.');
+}
+
+function closeLandingOffer(html, available) {
+  return html
+    .replace(/<(span|small) data-active-offer>[^<]*<\/\1>/g, '')
+    .replace(/,\s*"offers": \{[^}]+\}/, offer =>
+      available ? offer.replace('"price": "1"', '"price": "0"') : '');
 }
 
 async function run({apply=false,fetchImpl=fetch}={}) {
@@ -71,6 +78,8 @@ async function run({apply=false,fetchImpl=fetch}={}) {
   const path = 'docs/download/index.html';
   const available = await publicInstallersReady(fetchImpl);
   await writeFile(path, closeCheckout(await readFile(path, 'utf8'), available));
+  const landingPath = 'docs/index.html';
+  await writeFile(landingPath, closeLandingOffer(await readFile(landingPath, 'utf8'), available));
   if (process.env.GITHUB_OUTPUT) {
     await writeFile(process.env.GITHUB_OUTPUT, `checkout_updated=true\npublic_installers=${available}\n`, {flag:'a'});
   }
@@ -83,4 +92,4 @@ if (require.main === module) {
     process.exitCode = 1;
   });
 }
-module.exports = {publicOffer, readPublicOffer, closeCheckout, publicInstallersReady};
+module.exports = {publicOffer, readPublicOffer, closeCheckout, closeLandingOffer, publicInstallersReady};

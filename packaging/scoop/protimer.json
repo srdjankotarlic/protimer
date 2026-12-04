@@ -1,6 +1,6 @@
 {
   "version": "2.5.3",
-  "description": "Free stage timer for live events, presentations, OBS and production crews",
+  "description": "Stage timer for live events, presentations, OBS and production crews",
   "homepage": "https://srdjankotarlic.github.io/protimer/",
   "license": "MIT",
   "architecture": {

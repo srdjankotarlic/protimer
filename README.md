@@ -9,6 +9,9 @@
   Send a clear timer to a projector, confidence monitor, browser source or phone from one local app.
 </p>
 
+<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Get ProTimer for Windows or Mac</strong></a> · Stream Deck XL included</p>
+<p align="center">Official installers cost <strong>$1 once during the GitHub offer</strong>. <a href="https://srdjankotarlic.github.io/protimer/download/">See current pricing and get the bundle</a>.</p>
+
 <p align="center"><strong>Latest release: ProTimer 2.8.2 — open source, no subscription and no watermark. See the download page for current installer access.</strong></p>
 
 **Stream Deck is included in 2.8.2.** Colorful LCD controls, separate ACTIVE/SET readouts and one-touch commands, including **T1 LIVE −/+10, −/+5 and −/+1 minute**. Both desktop installers include the native Elgato plugin and a genuine editable **XL Full 32 profile**. No Node, terminal or Companion required; Elgato Stream Deck 7.6+ is required. [Simple setup guide](docs/STREAM-DECK.md).
@@ -164,10 +167,10 @@ The **Backstage view** shows NOW, NEXT, the schedule and over/under status on an
 
 ## Setup guides and templates
 
-- [Free stage timer for Mac and Windows](https://srdjankotarlic.github.io/protimer/free-stage-timer/)
+- [Stage timer for Mac and Windows](https://srdjankotarlic.github.io/protimer/free-stage-timer/)
 - [OBS stage timer and transparent countdown overlay](https://srdjankotarlic.github.io/protimer/obs-stage-timer/)
 - [Bitfocus Companion stage timer for Stream Deck](https://srdjankotarlic.github.io/protimer/companion-stage-timer/)
-- [Add a free OBS countdown timer with a phone remote](https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html)
+- [Add an OBS countdown timer with a phone remote](https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html)
 - [Set up a stage timer for conference speakers](https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html)
 - [Control ProTimer with Bitfocus Companion and Stream Deck](https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html)
 - [Configure warning colors, overtime, and speaker messages](https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html)
@@ -343,7 +346,7 @@ Issues and pull requests are welcome — bug reports, feature ideas, translation
 
 If you use ProTimer on a show, a ⭐ or a quick note about what worked (or didn't) genuinely helps.
 
-Present a PDF directly in OBS or run a live PowerPoint deck with [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/). Give your audience clean slides and your presenter a separate view with what comes next. [Get PPTBridge SK in the $1 bundle](https://srdjankotarlic.github.io/protimer/download/) through December 8, 2026 at 12:28 CET.
+Present PDFs or PowerPoint decks in OBS with [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/). Give the audience clean slides and the speaker a separate presenter view. [See installer access](https://srdjankotarlic.github.io/protimer/download/).
 
 ---
 

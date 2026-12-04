@@ -7,7 +7,7 @@
 - [Open the full operator guide](README.md#how-to-use)
 - [Read the latest release notes](docs/RELEASE-NOTES-2.5.1.md)
 
-ProTimer is free and maintained as an open-source project, so support is community-based rather than guaranteed or time-critical.
+ProTimer is an open-source project with community support. Use the official download page for current installer pricing and access.
 
 ## Ask for help or report a bug
 

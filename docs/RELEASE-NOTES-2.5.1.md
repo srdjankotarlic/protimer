@@ -1,6 +1,6 @@
 # ProTimer v2.5.1
 
-**Timer over your presentation — one checkbox.** Free and open source, with all existing native Stream Deck, two-timer, rundown and phone-control features retained.
+**Timer over your presentation — one checkbox.** Open source under MIT, with all existing native Stream Deck, two-timer, rundown and phone-control features retained.
 
 ## Download
 

@@ -10,7 +10,7 @@ Arrange the audience screen freely and control both timers from matching section
 - [Native Stream Deck plugin](https://srdjankotarlic.github.io/protimer/download/)
 - [SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/)
 
-The optional Stream Deck plugin and editable XL profile are included in both desktop installers. Open Control → Stream Deck to install the plugin, confirm in Elgato, pair and activate the profile. Stream Deck 7.6+ is required. The app is free and open source. Builds are unsigned.
+The optional Stream Deck plugin and editable XL profile are included in both desktop installers. Open Control → Stream Deck to install the plugin, confirm in Elgato, pair and activate the profile. Stream Deck 7.6+ is required. Source code is available under MIT. Builds are unsigned.
 
 ## Audience layout
 

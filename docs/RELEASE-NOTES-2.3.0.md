@@ -2,7 +2,7 @@
 
 **The same ProTimer, clearer to operate.** A restrained visual polish keeps the familiar two-column Control layout, while improved rundown and connection panels make everyday show operation easier to follow.
 
-Still free and open source. No account, subscription or watermark.
+Open source under MIT. No account, subscription or watermark.
 
 ## Download
 
