@@ -83,8 +83,9 @@ const publicText = publicFiles
   .join('\n');
 
 const downloadPage = fs.readFileSync(path.join(root, 'docs/download/index.html'), 'utf8');
-if (!downloadPage.includes('sponsorships?tier_id=690013') || !downloadPage.includes('$1 once') ||
-    !downloadPage.includes('personal GitHub account') || !downloadPage.includes('MIT source code')) {
+if (!downloadPage.includes('sponsorships?tier_id=691585') || !downloadPage.includes('$5 once') ||
+    !downloadPage.includes('personal GitHub account') || !downloadPage.includes('MIT source code') ||
+    !downloadPage.includes('protimer-downloads/studio-bundle-installers')) {
   fail('installer download page must explain the exact one-time tier, account requirement and MIT source');
 }
 
