@@ -10,7 +10,7 @@
 </p>
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Get ProTimer for Windows or Mac</strong></a> · Stream Deck XL included</p>
-<p align="center"><a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691585"><strong>Get the Studio bundle for $5 once</strong></a> · Three desktop apps and five Premium Stream Deck plug-ins.</p>
+<p align="center"><a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691588"><strong>Get the ProTimer for $5 once</strong></a> · Official ProTimer installers for Windows and Mac.</p>
 
 <p align="center"><strong>Latest release: ProTimer 2.8.2 — open source, no subscription and no watermark. See the download page for current installer access.</strong></p>
 
@@ -48,7 +48,7 @@
 
 ## Download and install
 
-**[Get the official installers](https://srdjankotarlic.github.io/protimer/download/).** Pay once through GitHub Sponsors and accept the read-only invitation sent after verification. [Open Studio downloads](https://github.com/protimer-downloads/studio-bundle-installers) · [Downloads for earlier buyers](https://github.com/protimer-downloads/installers). ProTimer source code is available under MIT.
+**[Get the official installers](https://srdjankotarlic.github.io/protimer/download/).** Pay once through GitHub Sponsors and accept the read-only invitation sent after verification. [Open Studio downloads](https://github.com/protimer-downloads/protimer-installers) · [Downloads for earlier buyers](https://github.com/protimer-downloads/installers). ProTimer source code is available under MIT.
 
 **Existing installations:** older in-app updaters cannot sign into private downloads. If your installer is delivered through a GitHub invitation, download Setup/DMG manually after accepting it, then upgrade your existing installation. Use the official private installer for Windows or macOS.
 

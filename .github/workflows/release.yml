@@ -209,7 +209,7 @@ jobs:
               "ProTimer-Update-${version}-portable.exe" \
               > "ProTimer-${version}-SHA256SUMS.txt"
           )
-      - name: Publish release atomically
+      - name: Stage paid installers without public publication
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -231,7 +231,7 @@ jobs:
               --title "ProTimer $tag" --notes-file "docs/RELEASE-NOTES-${version}.md" --repo "$GITHUB_REPOSITORY"
           fi
           if [[ "$version" == *-* ]]; then
-            gh release edit "$tag" --draft=false --prerelease --latest=false --repo "$GITHUB_REPOSITORY"
+            gh release edit "$tag" --draft=true --prerelease --latest=false --repo "$GITHUB_REPOSITORY"
           else
-            gh release edit "$tag" --draft=false --prerelease=false --latest --repo "$GITHUB_REPOSITORY"
+            gh release edit "$tag" --draft=true --prerelease=false --latest --repo "$GITHUB_REPOSITORY"
           fi
