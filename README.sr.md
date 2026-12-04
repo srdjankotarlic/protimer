@@ -7,7 +7,7 @@
 <p align="center"><strong>Stage timer otvorenog koda za događaje uživo, konferencije, prezentacije i OBS.</strong><br>Uslovi za zvanične instalacije nalaze se na stranici za preuzimanje. Program radi bez pretplate, vodenog žiga i vremenskog ograničenja.</p>
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Nabavi ProTimer za Windows ili Mac</strong></a> · Uključen Stream Deck XL</p>
-<p align="center"><a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691588"><strong>Nabavi ProTimer za 5 USD jednokratno</strong></a> · Zvanični ProTimer instaleri za Windows i Mac.</p>
+<p align="center"><a href="https://srdjankotarlic.github.io/protimer/"><strong>Nabavi ProTimer za 5 USD jednokratno</strong></a> · Zvanični ProTimer instaleri za Windows i Mac.</p>
 
 **Glavna verzija je ProTimer 2.8.2 — Stream Deck je uključen.** Obojena LCD dugmad, odvojeni ACTIVE/SET prikazi i komande na jedan dodir, uključujući **T1 LIVE −/+10, −/+5 i −/+1 minut**. Native Elgato plugin i pravi, izmenljiv **XL Full 32 profil** dolaze uz Mac i Windows instalaciju. Potreban je Stream Deck 7.6+, ali ne Node, terminal niti Companion. [Novosti](docs/RELEASE-NOTES-2.8.2.md#srpski) · [Uputstvo](docs/STREAM-DECK.sr.md).
 
