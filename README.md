@@ -10,7 +10,7 @@
 </p>
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Get ProTimer for Windows or Mac</strong></a> · Stream Deck XL included</p>
-<p align="center"><a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691588"><strong>Get the ProTimer for $5 once</strong></a> · Official ProTimer installers for Windows and Mac.</p>
+<p align="center"><a href="https://srdjankotarlic.github.io/protimer/"><strong>Get the ProTimer for $5 once</strong></a> · Official ProTimer installers for Windows and Mac.</p>
 
 <p align="center"><strong>Latest release: ProTimer 2.8.2 — open source, no subscription and no watermark. See the download page for current installer access.</strong></p>
 
