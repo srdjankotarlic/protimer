@@ -25,8 +25,13 @@ test('public offer checks transmit no account credentials and reject HTTP failur
 });
 
 test('closing the offer shows the two public installers and preserves buyers’ access',()=>{
-  const fs = require('node:fs');
-  const page = fs.readFileSync(new URL('../docs/download/index.html', `file://${__filename}`), 'utf8');
+  const page = `<title>ProTimer — $1 once</title>
+<div id="bundle-checkout"><p>One payment includes three installers.</p><a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=690013">Buy</a></div>
+<h2>Also in the bundle</h2>
+<a href="../kyron-studio/">Buy Kyron Studio</a>
+<a href="https://github.com/protimer-downloads/installers/releases/tag/v2.8.2">ProTimer</a>
+<a href="https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win">PPTBridge SK</a>
+<a href="https://github.com/protimer-downloads/installers/releases/tag/kyron-v2.0.2">Kyron Studio</a>`;
   const closed = closeCheckout(page, true);
   assert.doesNotMatch(closed, /sponsorships\?tier_id=690013/);
   assert.match(closed, /ProTimer and PPTBridge SK installers are free to download/);
@@ -55,7 +60,11 @@ test('the free checkout waits for the Windows PPTBridge release as well as Mac',
 });
 
 test('the landing page stops advertising a closed offer in visible and structured copy', () => {
-  const page = require('node:fs').readFileSync(require('node:path').join(__dirname, '../docs/index.html'), 'utf8');
+  const page = `<script type="application/ld+json">
+{"@graph":[{"@type":"SoftwareApplication","name":"ProTimer","offers": {"price": "1","priceCurrency":"USD"}}]}
+</script>
+<a href="download/">Get ProTimer<span data-active-offer> · $1 once</span></a>
+<small data-active-offer>One payment also includes PPTBridge SK and Kyron Studio.</small>`;
   for (const markup of [page, page.replace(/\r?\n/g, '\r\n')]) {
     for (const available of [true, false]) {
       const closed = closeLandingOffer(markup, available);

@@ -77,8 +77,13 @@ async function run({apply=false,fetchImpl=fetch}={}) {
     return;
   }
   const path = 'docs/download/index.html';
+  const checkout = await readFile(path, 'utf8');
+  if (!checkout.includes('sponsorships?tier_id=690013')) {
+    console.log('This page uses a different checkout. No changes.');
+    return;
+  }
   const available = await publicInstallersReady(fetchImpl);
-  await writeFile(path, closeCheckout(await readFile(path, 'utf8'), available));
+  await writeFile(path, closeCheckout(checkout, available));
   const landingPath = 'docs/index.html';
   await writeFile(landingPath, closeLandingOffer(await readFile(landingPath, 'utf8'), available));
   if (process.env.GITHUB_OUTPUT) {
