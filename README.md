@@ -5,16 +5,11 @@
 <h1 align="center">ProTimer</h1>
 
 <p align="center">
-  <strong>An open-source stage timer and speaker countdown for live events, conferences, presentations and OBS.</strong><br>
-  Send a clear timer to a projector, confidence monitor, browser source or phone from one local app.
+  <strong>Keep your live show on time from one Control window.</strong><br>
+  A stage timer for AV crews, conference operators and livestream producers.
 </p>
 
-<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Get ProTimer for Windows or Mac</strong></a> · Stream Deck XL included</p>
-<p align="center"><a href="https://srdjankotarlic.github.io/protimer/"><strong>Get the ProTimer for $5 once</strong></a> · Official ProTimer installers for Windows and Mac.</p>
-
-<p align="center"><strong>Latest release: ProTimer 2.8.2 — open source, no subscription and no watermark. See the download page for current installer access.</strong></p>
-
-**Stream Deck is included in 2.8.2.** Colorful LCD controls, separate ACTIVE/SET readouts and one-touch commands, including **T1 LIVE −/+10, −/+5 and −/+1 minute**. Both desktop installers include the native Elgato plugin and a genuine editable **XL Full 32 profile**. No Node, terminal or Companion required; Elgato Stream Deck 7.6+ is required. [Simple setup guide](docs/STREAM-DECK.md).
+<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Buy ProTimer · $5 one-time</strong></a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark</p>
 
 <p align="center">
   <a href="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml/badge.svg"></a>
@@ -46,11 +41,25 @@
 
 ![ProTimer Control for live events, OBS, phones and rundowns](docs/screenshot-control.png)
 
+## Built for the person running the show
+
+- **Give each screen the right timer.** Run up to three countdowns, stopwatches or clocks. Send a single timer or any combination to each connected display.
+- **Handle schedule changes while you're live.** Follow the rundown, add time when a speaker needs it and prepare the next countdown while the current one runs.
+- **Work with your production setup.** Add an OBS browser overlay, put a countdown on a confidence monitor, or control the show with the included Stream Deck XL profile.
+
+## A note from Srdjan
+
+I started ProTimer as an open-source side project and offered the installers as free downloads. As more people started using it, keeping it running well took more of my own time. There's testing on Windows and Mac, investigating bug reports, and working out how new features fit into real shows.
+
+I now charge **$5 once for the official installers**. That helps me keep time aside for maintenance, testing and development. Thanks to everyone who tried the early versions, reported bugs or sent ideas. The source in this repository remains available under the [MIT License](LICENSE).
+
 ## Download and install
 
-**[Get the official installers](https://srdjankotarlic.github.io/protimer/download/).** Pay once through GitHub Sponsors and accept the read-only invitation sent after verification. [Open Studio downloads](https://github.com/protimer-downloads/protimer-installers) · [Downloads for earlier buyers](https://github.com/protimer-downloads/installers). ProTimer source code is available under MIT.
+1. **[Buy ProTimer for $5](https://srdjankotarlic.github.io/protimer/download/)** through GitHub Sponsors using your personal GitHub account.
+2. After payment verification, accept the GitHub invitation with the account you used to pay.
+3. Open [ProTimer downloads](https://github.com/protimer-downloads/protimer-installers) and choose your installer. [Downloads for earlier buyers](https://github.com/protimer-downloads/installers) are available through the original invitation.
 
-**Existing installations:** older in-app updaters cannot sign into private downloads. If your installer is delivered through a GitHub invitation, download Setup/DMG manually after accepting it, then upgrade your existing installation. Use the official private installer for Windows or macOS.
+**Already running ProTimer?** Download the installer manually after accepting the invitation. Run Windows Setup in the existing installation folder or replace the Mac app from the DMG.
 
 > **Download one recommended installer for your computer.** GitHub's automatic `Source code` ZIP and TAR.GZ files are for developers and will not install ProTimer.
 
@@ -59,7 +68,7 @@
 | Apple Silicon Mac (M1 or newer) | **[Download the macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** | Open the DMG and drag **ProTimer** to Applications. |
 | Windows 10/11 x64 | **[Download the Windows installer](https://srdjankotarlic.github.io/protimer/download/)** | Run Setup and follow the installer. |
 
-The Windows Setup includes the Stream Deck XL integration.
+Both installers include the native Elgato plugin and an editable **XL Full 32 profile**. Install from **Control → Stream Deck** with Elgato Stream Deck 7.6 or newer. [Stream Deck setup](docs/STREAM-DECK.md).
 
 The installers are unchanged files from the verified v2.8.2 build. You can verify a download with the [ProTimer 2.8.2 SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
 
