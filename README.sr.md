@@ -4,14 +4,9 @@
 
 <h1 align="center">ProTimer</h1>
 
-<p align="center"><strong>Stage timer otvorenog koda za događaje uživo, konferencije, prezentacije i OBS.</strong><br>Uslovi za zvanične instalacije nalaze se na stranici za preuzimanje. Program radi bez pretplate, vodenog žiga i vremenskog ograničenja.</p>
+<p align="center"><strong>Drži događaj u vremenu iz jednog prozora Kontrole.</strong><br>Tajmer za režiju, konferencije i prenose uživo.</p>
 
-<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Nabavi ProTimer za Windows ili Mac</strong></a> · Uključen Stream Deck XL</p>
-<p align="center"><a href="https://srdjankotarlic.github.io/protimer/"><strong>Nabavi ProTimer za 5 USD jednokratno</strong></a> · Zvanični ProTimer instaleri za Windows i Mac.</p>
-
-**Glavna verzija je ProTimer 2.8.2 — Stream Deck je uključen.** Obojena LCD dugmad, odvojeni ACTIVE/SET prikazi i komande na jedan dodir, uključujući **T1 LIVE −/+10, −/+5 i −/+1 minut**. Native Elgato plugin i pravi, izmenljiv **XL Full 32 profil** dolaze uz Mac i Windows instalaciju. Potreban je Stream Deck 7.6+, ali ne Node, terminal niti Companion. [Novosti](docs/RELEASE-NOTES-2.8.2.md#srpski) · [Uputstvo](docs/STREAM-DECK.sr.md).
-
-Za Stream Deck: instaliraj ProTimer 2.8.2 → **Control → Stream Deck → Instaliraj plugin i poveži** → potvrdi u Elgato aplikaciji → sačekaj vezu. Izaberi XL i **ProTimer XL · Full 32**, pa **Aktiviraj profil**; potvrdi prvi Elgato zahtev za instalaciju profila. Ne moraš ručno postavljati 32 tastera. Svaki naš taster možeš menjati i u Elgato editoru. Svakodnevni rad: T1/T2 → pripremi SET → START SET; zasebni PAUSE, PLAY ACTIVE i BLACK ON/OFF. Detalji i ograničenja su u uputstvu.
+<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Kupi ProTimer · 5 USD jednokratno</strong></a><br>Windows 10/11 x64 · Mac sa Apple Silicon čipom · Uključena integracija za Stream Deck XL<br>Bez pretplate i vodenog žiga</p>
 
 <p align="center">
   <a href="README.md"><strong>English</strong></a> ·
@@ -24,13 +19,25 @@ Za Stream Deck: instaliraj ProTimer 2.8.2 → **Control → Stream Deck → Inst
 
 ![ProTimer kontrola za događaje uživo, OBS, telefone i rundown](docs/screenshot-control.png)
 
+## Šta ti ProTimer olakšava u režiji
+
+- **Svaki ekran dobija pravo vreme.** Pokreni do tri odbrojavanja, štoperice ili sata. Na svaki ekran pošalji jedan tajmer ili kombinaciju koju izabereš.
+- **Reaguj dok program ide.** Prati rundown, dodaj govorniku vreme i pripremi sledeće odbrojavanje dok trenutno još radi.
+- **Poveži ga sa opremom koju koristiš.** Prikaži odbrojavanje na monitoru za govornika ili preko OBS-a i upravljaj njime sa Stream Deck XL-a.
+
+## Zašto sam uveo naplatu
+
+ProTimer sam započeo kao projekat otvorenog koda u slobodno vreme. U početku su instaleri bili besplatni. Kako je više ljudi počelo da koristi program, sve više svog vremena ulažem u testiranje na Windowsu i Macu, proveru prijavljenih grešaka i razvoj funkcija koje pomažu na događajima uživo.
+
+Zato zvanične instalere sada nudim za **5 USD jednokratno**. Ta uplata mi pomaže da nastavim da održavam, testiram i razvijam ProTimer. Hvala svima koji su ga probali, prijavili grešku ili poslali predlog. Izvorni kod u ovom repozitorijumu dostupan je pod [MIT licencom](LICENSE).
+
 ## Preuzimanje
 
-**[Kupi Kyron Studio](https://srdjankotarlic.github.io/protimer/kyron-studio/sr/)** za video-kajrone na Windows i Mac računaru.
+1. **[Kupi ProTimer za 5 USD](https://srdjankotarlic.github.io/protimer/download/)** preko GitHub Sponsors sa ličnog GitHub naloga.
+2. Posle provere uplate prihvati GitHub pozivnicu sa istog naloga.
+3. Otvori [ProTimer instalere](https://github.com/protimer-downloads/protimer-installers) i izaberi fajl za svoj računar. [Preuzimanja za ranije kupce](https://github.com/protimer-downloads/installers) dostupna su preko originalne pozivnice.
 
-**[Zvanične instalacije](https://srdjankotarlic.github.io/protimer/download/).** Na stranici su aktuelni uslovi za Windows x64, Mac Apple Silicon i Stream Deck XL plugin. Kada je aktivna ponuda uz uplatu, simboličan jednokratni iznos podržava razvoj, testiranje i održavanje. Plati sa ličnog GitHub naloga i prihvati pozivnicu za pristup nakon provere uplate. Obrada može potrajati. Sačuvaj instalacije; program nema pretplatu ni aktivacionu šifru. Izvorni kod ostaje besplatan pod MIT licencom.
-
-**Ako već imaš ProTimer:** stariji updater ne može da se prijavi na privatni repo. Ako preuzimaš putem pozivnice, posle prihvatanja ručno preuzmi Setup/DMG i nadogradi postojeću aplikaciju. Za javne instalacije nije potrebna uplata. Dok je aktivna isporuka putem privatnih pozivnica, umesto package managera koristi zvanični instalacioni fajl.
+**Ako već imaš ProTimer:** posle prihvatanja pozivnice preuzmi instalacioni fajl ručno. Na Windowsu pokreni Setup u postojećem folderu, a na Macu zameni aplikaciju iz DMG-a.
 
 Izaberi samo jedan instalacioni fajl. GitHubovi automatski **Source code** ZIP i TAR.GZ fajlovi nisu aplikacija.
 
@@ -39,7 +46,7 @@ Izaberi samo jedan instalacioni fajl. GitHubovi automatski **Source code** ZIP i
 | Apple Silicon Mac (M1 ili noviji) | **[Preuzmi macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** |
 | Windows 10/11 x64 | **[Preuzmi Windows Setup](https://srdjankotarlic.github.io/protimer/download/)** |
 
-Windows Setup uključuje integraciju za Stream Deck XL.
+Oba instalera uključuju Elgato plugin i izmenljiv **XL Full 32 profil**. Instalacija se pokreće iz **Kontrola → Stream Deck** uz Elgato Stream Deck 7.6 ili noviji. [Uputstvo](docs/STREAM-DECK.sr.md).
 
 Svaki instalacioni fajl možeš da proveriš pomoću [ProTimer 2.8.2 SHA-256 checksum liste](https://srdjankotarlic.github.io/protimer/download/).
 
