@@ -6,7 +6,7 @@
 
 <p align="center"><strong>Drži događaj u vremenu iz jednog prozora Kontrole.</strong><br>Tajmer za režiju, konferencije i prenose uživo.</p>
 
-<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Kupi ProTimer · 5 USD jednokratno</strong></a><br>Windows 10/11 x64 · Mac sa Apple Silicon čipom · Uključena integracija za Stream Deck XL<br>Bez pretplate i vodenog žiga</p>
+<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Kupi ProTimer · 1 USD jednokratno</strong></a><br>Windows 10/11 x64 · Mac sa Apple Silicon čipom · Uključena integracija za Stream Deck XL<br>Bez pretplate i vodenog žiga</p>
 
 <p align="center">
   <a href="README.md"><strong>English</strong></a> ·
@@ -29,11 +29,11 @@
 
 ProTimer sam započeo kao projekat otvorenog koda u slobodno vreme. U početku su instaleri bili besplatni. Kako je više ljudi počelo da koristi program, sve više svog vremena ulažem u testiranje na Windowsu i Macu, proveru prijavljenih grešaka i razvoj funkcija koje pomažu na događajima uživo.
 
-Zato zvanične instalere sada nudim za **5 USD jednokratno**. Ta uplata mi pomaže da nastavim da održavam, testiram i razvijam ProTimer. Hvala svima koji su ga probali, prijavili grešku ili poslali predlog. Izvorni kod u ovom repozitorijumu dostupan je pod [MIT licencom](LICENSE).
+Zato zvanične instalere sada nudim za **1 USD jednokratno**. Ta uplata mi pomaže da nastavim da održavam, testiram i razvijam ProTimer. Hvala svima koji su ga probali, prijavili grešku ili poslali predlog. Izvorni kod u ovom repozitorijumu dostupan je pod [MIT licencom](LICENSE).
 
 ## Preuzimanje
 
-1. **[Kupi ProTimer za 5 USD](https://srdjankotarlic.github.io/protimer/download/)** preko GitHub Sponsors sa ličnog GitHub naloga.
+1. **[Kupi ProTimer za 1 USD](https://srdjankotarlic.github.io/protimer/download/)** preko GitHub Sponsors sa ličnog GitHub naloga.
 2. Posle provere uplate prihvati GitHub pozivnicu sa istog naloga.
 3. Otvori [ProTimer instalere](https://github.com/protimer-downloads/protimer-installers) i izaberi fajl za svoj računar. [Preuzimanja za ranije kupce](https://github.com/protimer-downloads/installers) dostupna su preko originalne pozivnice.
 

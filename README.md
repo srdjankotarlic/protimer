@@ -9,7 +9,7 @@
   A stage timer for AV crews, conference operators and livestream producers.
 </p>
 
-<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Buy ProTimer · $5 one-time</strong></a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark</p>
+<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Buy ProTimer · $1 one-time</strong></a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark</p>
 
 <p align="center">
   <a href="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml/badge.svg"></a>
@@ -51,11 +51,11 @@
 
 I started ProTimer as an open-source side project and offered the installers as free downloads. As more people started using it, keeping it running well took more of my own time. There's testing on Windows and Mac, investigating bug reports, and working out how new features fit into real shows.
 
-I now charge **$5 once for the official installers**. That helps me keep time aside for maintenance, testing and development. Thanks to everyone who tried the early versions, reported bugs or sent ideas. The source in this repository remains available under the [MIT License](LICENSE).
+I now charge **$1 once for the official installers**. That helps me keep time aside for maintenance, testing and development. Thanks to everyone who tried the early versions, reported bugs or sent ideas. The source in this repository remains available under the [MIT License](LICENSE).
 
 ## Download and install
 
-1. **[Buy ProTimer for $5](https://srdjankotarlic.github.io/protimer/download/)** through GitHub Sponsors using your personal GitHub account.
+1. **[Buy ProTimer for $1](https://srdjankotarlic.github.io/protimer/download/)** through GitHub Sponsors using your personal GitHub account.
 2. After payment verification, accept the GitHub invitation with the account you used to pay.
 3. Open [ProTimer downloads](https://github.com/protimer-downloads/protimer-installers) and choose your installer. [Downloads for earlier buyers](https://github.com/protimer-downloads/installers) are available through the original invitation.
 
