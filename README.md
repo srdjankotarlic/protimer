@@ -1,15 +1,14 @@
+# ProTimer: stage timer and speaker countdown for live events, OBS and Stream Deck
+
 <p align="center">
   <img src="docs/icon.png" width="112" alt="ProTimer stage timer icon">
 </p>
 
-<h1 align="center">ProTimer</h1>
+**ProTimer is a stage timer app for Windows and Mac. Run up to three countdown timers, stopwatches or clocks and send them to a speaker confidence monitor, a projector, a venue screen or a transparent OBS overlay. Control the show from one window, a Stream Deck XL, Bitfocus Companion, OSC or your phone. It runs locally on your network, with no account and no subscription.**
 
-<p align="center">
-  <strong>Keep your live show on time from one Control window.</strong><br>
-  A stage timer for AV crews, conference operators and livestream producers.
-</p>
+Built for conference operators, church media teams, theatre and event crews, webinar hosts and livestream producers who need speakers to finish on time.
 
-<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Buy ProTimer · $1 one-time</strong></a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark</p>
+<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Get ProTimer · $1 one-time</strong></a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark · Source code under the MIT License</p>
 
 <p align="center">
   <a href="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml/badge.svg"></a>
@@ -24,11 +23,11 @@
   ·
   <a href="https://srdjankotarlic.github.io/protimer/"><strong>Product page</strong></a>
   ·
-  <a href="https://alternativeto.net/software/protimer/about/"><strong>AlternativeTo</strong></a>
-  ·
   <a href="#download-and-install"><strong>Download</strong></a>
   ·
   <a href="#quick-start-60-seconds"><strong>Quick start</strong></a>
+  ·
+  <a href="#frequently-asked-questions"><strong>FAQ</strong></a>
   ·
   <a href="SUPPORT.md"><strong>Support</strong></a>
   ·
@@ -46,6 +45,14 @@
 - **Give each screen the right timer.** Run up to three countdowns, stopwatches or clocks. Send a single timer or any combination to each connected display.
 - **Handle schedule changes while you're live.** Follow the rundown, add time when a speaker needs it and prepare the next countdown while the current one runs.
 - **Work with your production setup.** Add an OBS browser overlay, put a countdown on a confidence monitor, or control the show with the included Stream Deck XL profile.
+
+## A stage timer for every kind of live event
+
+- **Conference speaker timer:** show each presenter a large countdown on a confidence monitor, add or remove minutes while they talk, and send a "Wrap up" message without leaving the control window.
+- **Church service countdown:** run a pre-service countdown on the projector, time each part of the service from a rundown, and key the timer over video on your ATEM or Roland switcher.
+- **OBS countdown overlay:** add the timer to OBS as a transparent Browser Source for livestreams, webinars and recordings. The controls stay off-canvas.
+- **Theatre, awards and corporate shows:** follow the run of show with NOW and NEXT, auto-advance between cues and see whether you will finish early or late.
+- **Stream Deck stage timer:** start, pause and correct timers from a Stream Deck XL with the included native Elgato plugin and profile, or from Bitfocus Companion.
 
 ## A note from Srdjan
 
@@ -97,6 +104,9 @@ The current downloads are not Apple-notarized or Windows Authenticode-signed.
 - **Easier Stream Deck XL setup.** Install the bundled plugin from Control, confirm in Elgato and wait for automatic connection before activating your profile.
 - **Ten digit fonts.** Change the live display from **Appearance and warnings → Digit font**. Includes the classic default, Pixel and Cyber.
 
+<details>
+<summary><strong>Earlier releases and retained features</strong></summary>
+
 ### Stream Deck and timer features retained
 
 - **Native Stream Deck control:** install the bundled plugin from **Control → Stream Deck**, pair and manually activate the XL profile. Each executable key has one function and one tap. No automatic profile takeover.
@@ -142,6 +152,8 @@ The scrollable rundown, duration picker, Colors/Text, Grid, Thresholds, Message,
 See the complete [2.8.2 release notes](docs/RELEASE-NOTES-2.8.2.md).
 
 [How to size the output, position digits, use two timers and connect a phone →](docs/OUTPUT-AND-PHONE-CONTROL.md)
+
+</details>
 
 ## Quick start (60 seconds)
 
@@ -276,6 +288,29 @@ Switch between **SR / EN** with the toggle next to the logo, top-left. The choic
 | `C` | Clear message |
 
 </details>
+
+## Frequently asked questions
+
+### How do I add a countdown timer to OBS?
+Open ProTimer, copy the Timer URL from **Network → OBS · Phone**, and add it to OBS as a **Browser Source**. Turn on **Transparent background** in ProTimer to place the digits over your scene. [OBS stage timer guide](https://srdjankotarlic.github.io/protimer/obs-stage-timer/).
+
+### Can I show the timer on a confidence monitor or projector?
+Yes. Choose a connected display in Control and click **Send to screen**. You can route a different timer to each display, for example Timer 1 to the speaker monitor and Timer 2 to the venue screen.
+
+### Does ProTimer work offline?
+Yes. The timer, outputs, phone remote and OBS overlay run on your local network. Internet is only needed for the optional public share link.
+
+### Can I control the stage timer from a Stream Deck?
+Yes. The installers include a native Elgato Stream Deck plugin and an editable Stream Deck XL profile. Bitfocus Companion, HTTP and OSC control are also available. [Stream Deck setup](docs/STREAM-DECK.md).
+
+### Can speakers see a message from the operator?
+Yes. Type a message such as "5 minutes left" or "Wrap up" in Control or on the phone remote, and it appears under the timer, with an optional flash.
+
+### Which computers does it run on?
+Windows 10/11 x64 and Apple Silicon Macs (M1 or newer). Any phone, tablet or computer on the same network can open the view-only timer, backstage schedule or remote control in a browser.
+
+### Is ProTimer free?
+The source code is free and open under the MIT License, so developers can build it themselves. The ready-to-install Windows and Mac installers cost $1 once, with no subscription and no watermark.
 
 ---
 
