@@ -11,3 +11,7 @@ a:focus-visible{outline:2px solid white;outline-offset:5px}
 .button{display:inline-block;border-radius:8px;background:#c5ff8a;color:#111914;padding:12px 20px;text-decoration:none;font-weight:750}
 section{margin-top:36px;padding-top:12px;border-top:1px solid #3c4641}
 li+li{margin-top:8px}
+
+figure{margin:24px 0}
+figure img,figure video{display:block;max-width:100%;height:auto;border:1px solid #3c4641;border-radius:8px}
+figcaption{color:#b7c3be;font-size:.9rem;margin-top:10px}
