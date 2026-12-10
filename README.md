@@ -6,6 +6,8 @@
 
 **ProTimer is a stage timer app for Windows and Mac. Run up to three countdown timers, stopwatches or clocks and send them to a speaker confidence monitor, a projector, a venue screen or a transparent OBS overlay. Control the show from one window, a Stream Deck XL, Bitfocus Companion, OSC or your phone. It runs locally on your network, with no account and no subscription.**
 
+By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent developer of live-production tools.
+
 Built for conference operators, church media teams, theatre and event crews, webinar hosts and livestream producers who need speakers to finish on time.
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Get ProTimer · $1 one-time</strong></a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark · Source code under the MIT License</p>
