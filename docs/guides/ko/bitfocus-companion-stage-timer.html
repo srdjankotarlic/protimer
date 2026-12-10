@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Companion 4에서 ProTimer 모듈 패키지 가져오기</title>
+  <meta name="description" content="Companion 4에 패키지 ProTimer 모듈을 가져와 안전하게 연결하고, 실시간 피드백이 있는 실용적인 첫 Stream Deck 페이지를 만드세요." />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/guides/ko/bitfocus-companion-stage-timer.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/bitfocus-companion-stage-timer.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/bitfocus-companion-stage-timer.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/guides/fr/bitfocus-companion-stage-timer.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/guides/it/bitfocus-companion-stage-timer.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/guides/pt-br/bitfocus-companion-stage-timer.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/guides/ja/bitfocus-companion-stage-timer.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/guides/ko/bitfocus-companion-stage-timer.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../../favicon.png" alt="" /><a class="brand" href="../../ko/">ProTimer</a><nav><a href="./">가이드</a><a href="../../ko/#features">기능</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>한국어</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../bitfocus-companion-stage-timer.html">English</a><a hreflang="de" lang="de" href="../de/bitfocus-companion-stage-timer.html">Deutsch</a><a hreflang="es" lang="es" href="../es/bitfocus-companion-stage-timer.html">Español</a><a hreflang="fr" lang="fr" href="../fr/bitfocus-companion-stage-timer.html">Français</a><a hreflang="it" lang="it" href="../it/bitfocus-companion-stage-timer.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/bitfocus-companion-stage-timer.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/bitfocus-companion-stage-timer.html">日本語</a><a hreflang="ko" lang="ko" href="bitfocus-companion-stage-timer.html" aria-current="page">한국어</a></div></details><!-- /i18n:switcher -->
+</nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">Stream Deck과 쇼 컨트롤</div>
+  <h1>Companion 4에서 ProTimer 모듈 패키지 가져오기</h1>
+  <p class="lede">전용 ProTimer 모듈은 Companion에 이름 있는 액션, 실시간 상태, 타이머 변수, 시작용 프리셋을 제공합니다. Generic HTTP는 설치 없이 쓰는 유용한 대체 방식으로 남아 있습니다.</p>
+  <div class="meta"><span>Bitfocus Companion</span><span>Stream Deck</span><span>실시간 피드백</span></div>
+  <h2>연결 정보 확인</h2>
+  <ol><li>ProTimer의 <strong>Network - OBS / Phone</strong> 패널을 엽니다.</li><li>API 행에서 컴퓨터 IP, 포트, <code>t=</code> 뒤의 값을 적어 둡니다.</li><li>ProTimer와 Companion을 같은 신뢰할 수 있는 네트워크에 두세요.</li></ol>
+  <div class="callout"><strong>세션 토큰:</strong> 토큰은 ProTimer를 다시 시작할 때마다 바뀝니다. 앱을 다시 시작한 뒤에는 Companion 연결을 갱신하거나 새로 표시된 API URL을 쓰세요.</div>
+  <h2>전용 모듈</h2>
+  <ol><li><a href="https://github.com/srdjankotarlic/companion-module-protimer/releases/download/v1.1.0/protimer-1.1.0.tgz">ProTimer 모듈 패키지를 내려받으세요</a>.</li><li>Companion 4에서 <strong>Modules → Import module package</strong>를 엽니다.</li><li>내려받은 <code>protimer-1.1.0.tgz</code> 파일을 선택하고 ProTimer 연결을 추가한 뒤, ProTimer에 표시된 호스트, 포트, 토큰을 입력합니다.</li></ol>
+  <p>이 패키지 설치는 지금 바로 작동합니다. Bitfocus 공식 저장소는 요청되었고 카탈로그 등록은 대기 중입니다. 진행 상황은 <a href="https://github.com/bitfocus/companion-module-requests/issues/2110">요청 #2110</a>에서 확인하세요. 개발과 검토를 위한 <a href="https://github.com/srdjankotarlic/companion-module-protimer">소스 저장소</a>도 계속 공개되어 있습니다.</p>
+  <p>현재 연동 상태와 Generic HTTP 방식은 <a href="../../companion-stage-timer/ko/">ProTimer Companion 개요</a>를 참고하세요.</p>
+  <p>주요 액션은 Start/Pause, Reset, 다음 큐로 GO, 블랙아웃, 시간 조정, 시간 설정, 모드, 화면 텍스트, 발표자 메시지입니다. 변수와 피드백으로 실시간 타이머와 연결 상태를 볼 수 있습니다.</p>
+  <h2>추천 첫 페이지</h2>
+  <table><thead><tr><th>버튼</th><th>용도</th></tr></thead><tbody>
+    <tr><td>START / PAUSE</td><td>실행 중 초록색 피드백이 표시되는 기본 제어.</td></tr>
+    <tr><td>RESET</td><td>타이머를 설정한 시간으로 되돌립니다.</td></tr>
+    <tr><td>GO</td><td>큐시트의 다음 큐를 불러와 시작합니다.</td></tr>
+    <tr><td>+1 MIN / -1 MIN</td><td>라이브 세션 중 빠른 수정.</td></tr>
+    <tr><td>BLACKOUT</td><td>타이머를 숨기며, 활성 중에는 빨간색 피드백.</td></tr>
+    <tr><td>WRAP UP / CLEAR</td><td>발표자 메시지를 보내고 지웁니다.</td></tr>
+  </tbody></table>
+  <h2>Generic HTTP 대체 방식</h2>
+  <p>Generic HTTP 연결을 추가하고 ProTimer에 표시된 API URL로 GET 요청을 보내세요:</p>
+  <pre><code>http://&lt;protimer-ip&gt;:7878/cmd?type=start&amp;t=&lt;token&gt;
+http://&lt;protimer-ip&gt;:7878/cmd?type=go&amp;t=&lt;token&gt;
+http://&lt;protimer-ip&gt;:7878/cmd?type=adjust&amp;value=-60&amp;t=&lt;token&gt;</code></pre>
+  <h2>페이지 테스트</h2>
+  <ol><li>타이머를 시작하고 시간 변수가 갱신되는지 확인합니다.</li><li>일시 정지하고 실행 중 피드백이 꺼지는지 확인합니다.</li><li>큐가 두 개인 큐시트를 불러와 GO를 누릅니다.</li><li>블랙아웃을 두 번 전환하고 무대 출력과 버튼 피드백을 확인합니다.</li><li>ProTimer를 다시 시작하고 토큰을 갱신한 뒤 연결이 복구되는지 확인합니다.</li></ol>
+  <div class="cta-row"><a class="btn primary" href="https://github.com/srdjankotarlic/companion-module-protimer/releases/download/v1.1.0/protimer-1.1.0.tgz">Companion 모듈 다운로드</a><a class="btn secondary" href="https://srdjankotarlic.github.io/protimer/download/">ProTimer 다운로드</a></div>
+  <div class="next"><strong>무대 화면을 다듬고 있나요?</strong> <a href="warning-colors-overtime-speaker-messages.html">경고 색상, 초과 시간, 메시지 설정</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">모든 ProTimer 가이드</a> | <a href="https://github.com/srdjankotarlic/protimer/issues">문제 신고하기</a></div></footer>
+</body>
+</html>

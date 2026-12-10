@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Warnfarben, Überziehung und Nachrichten an Redner beim Bühnentimer</title>
+  <meta name="description" content="Stelle in ProTimer Warnschwellen, Überziehungsanzeige, Hinweise bei null, Blackout und kurze Nachrichten an Redner für Live-Events ein." />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/guides/de/warning-colors-overtime-speaker-messages.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/guides/fr/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/guides/it/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/guides/pt-br/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/guides/ja/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/guides/ko/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../../favicon.png" alt="" /><a class="brand" href="../../de/">ProTimer</a><nav><a href="./">Anleitungen</a><a href="../../download/">Download</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Deutsch</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../warning-colors-overtime-speaker-messages.html">English</a><a hreflang="de" lang="de" href="warning-colors-overtime-speaker-messages.html" aria-current="page">Deutsch</a><a hreflang="es" lang="es" href="../es/warning-colors-overtime-speaker-messages.html">Español</a><a hreflang="fr" lang="fr" href="../fr/warning-colors-overtime-speaker-messages.html">Français</a><a hreflang="it" lang="it" href="../it/warning-colors-overtime-speaker-messages.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/warning-colors-overtime-speaker-messages.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/warning-colors-overtime-speaker-messages.html">日本語</a><a hreflang="ko" lang="ko" href="../ko/warning-colors-overtime-speaker-messages.html">한국어</a></div></details><!-- /i18n:switcher -->
+</nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">Kommunikation mit Rednern</div>
+  <h1>Warnfarben, Überziehung und Nachrichten an Redner einstellen</h1>
+  <p class="lede">Die Bühnenanzeige soll Dringlichkeit auf einen Blick vermitteln, ohne vom Vortrag abzulenken.</p>
+  <div class="meta"><span>Warnschwellen</span><span>Überziehung</span><span>Nachrichten an Redner</span></div>
+  <h2>Einfache Warnschwellen wählen</h2>
+  <p>Ein praktischer Startpunkt für einen 20-minütigen Vortrag ist Gelb bei 5:00 und Rot bei 2:00. Kürzere Vorträge brauchen entsprechend kürzere Schwellen. In ProTimer wählst du beide Zeiten und Farben oder schaltest die Warnfarben aus.</p>
+  <table><thead><tr><th>Länge des Vortrags</th><th>Gelb</th><th>Rot</th></tr></thead><tbody>
+    <tr><td>5 Minuten</td><td>1:30</td><td>0:30</td></tr>
+    <tr><td>15–20 Minuten</td><td>5:00</td><td>2:00</td></tr>
+    <tr><td>45–60 Minuten</td><td>10:00</td><td>5:00</td></tr>
+  </tbody></table>
+  <p>Das sind Startwerte, keine Regeln. Stimme sie vor dem Event mit Bühnenleitung oder Kunde ab.</p>
+  <h2>Festlegen, was bei null passiert</h2>
+  <ul><li><strong>Überziehung an:</strong> Die Anzeige läuft unter null weiter, damit Redner und Crew die Überziehung sehen.</li><li><strong>Überziehung aus:</strong> Der Countdown bleibt optisch bei null stehen.</li><li><strong>Blinken bei null:</strong> ein stärkeres visuelles Signal; nur nutzen, wenn es zum Saal passt.</li><li><strong>Ton bei null:</strong> gehört auf den Operator-Rechner, nicht auf einen Audioweg, der das Publikum erreicht.</li></ul>
+  <h2>Kurze Nachrichten an Redner nutzen</h2>
+  <p>Nachrichten stehen unter dem Haupttimer – halte sie kurz und eindeutig. Nützliche Beispiele:</p>
+  <pre><code>NOCH 5 MINUTEN
+BITTE ZUM SCHLUSS KOMMEN
+LETZTE FRAGE
+PAUSE
+VIELEN DANK</code></pre>
+  <p>Nutze Bildschirmtext wie <code>PAUSE</code>, wenn du den normalen Timer für das Publikum ersetzen oder ergänzen willst. Für private Hinweise auf dem Confidence-Monitor nutze das Feld für Nachrichten an Redner.</p>
+  <div class="callout"><strong>Den Ton proben:</strong> Redner reagieren besser, wenn sie Farbfolge und Nachrichten kennen, bevor sie auf die Bühne gehen. Nimm die Zeitregeln in das Redner-Briefing auf.</div>
+  <h2>Bedienaktionen eindeutig halten</h2>
+  <ul><li>Lege „Clear Message“ neben die Nachrichten-Buttons.</li><li>Gestalte Blackout optisch unverwechselbar und teste sein aktives Feedback.</li><li>Lege Reset nicht ohne klare Beschriftung oder Schutz neben GO.</li><li>Gib dem Operator Buttons für +1 Minute und -1 Minute für Korrekturen live.</li></ul>
+  <div class="cta-row"><a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">ProTimer herunterladen</a><a class="btn secondary" href="bitfocus-companion-stage-timer.html">Companion-Einrichtung</a></div>
+  <div class="next"><strong>Planst du die ganze Show?</strong> <a href="conference-stage-timer-setup.html">Konferenz-Ablaufplan und Backstage-Ansicht einrichten</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">Alle ProTimer-Anleitungen</a> | <a href="https://github.com/srdjankotarlic/protimer/discussions">Fragen zur Einrichtung</a></div></footer>
+</body>
+</html>

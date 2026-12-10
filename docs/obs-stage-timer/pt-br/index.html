@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timer de palco para OBS e sobreposição transparente | ProTimer</title>
+<meta name="description" content="Adicione um timer de palco ao OBS como fonte de navegador transparente. O ProTimer mantém os controles fora da imagem enquanto o OBS recebe um timer limpo, só de visualização, sobre a sua cena.">
+<link rel="canonical" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/pt-br/">
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/de/">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/es/">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/fr/">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/pt-br/">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/ja/">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/">
+  <!-- /i18n:hreflang -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="theme-color" content="#0a0c10">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ProTimer">
+<meta property="og:title" content="Adicione um timer de palco transparente ao OBS">
+<meta property="og:description" content="Uma contagem regressiva em fonte de navegador para lives e gravações, controlada pela janela do operador do ProTimer.">
+<meta property="og:url" content="https://srdjankotarlic.github.io/protimer/obs-stage-timer/pt-br/">
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:image" content="https://srdjankotarlic.github.io/protimer/screenshot-output.png">
+<meta property="og:image:alt" content="Saída do timer do ProTimer para uma fonte de navegador do OBS">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Timer de palco para OBS e sobreposição transparente">
+<meta name="twitter:description" content="Coloque em quatro passos uma contagem regressiva limpa e só de visualização do ProTimer sobre uma cena do OBS.">
+<meta name="twitter:image" content="https://srdjankotarlic.github.io/protimer/screenshot-output.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../guide.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "@id": "https://srdjankotarlic.github.io/protimer/obs-stage-timer/#howto",
+      "name": "Adicione o ProTimer ao OBS como fonte de navegador",
+      "description": "Conecte o timer só de visualização do ProTimer ao OBS e ative uma sobreposição transparente.",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Abra o painel de rede",
+          "text": "Abra o ProTimer e encontre a Timer URL em Network - OBS / Phone."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Adicione uma fonte de navegador",
+          "text": "No OBS, adicione uma fonte de navegador e cole a Timer URL."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Ative a transparência",
+          "text": "Ative Transparent background no ProTimer quando o timer precisar ficar sobre o vídeo."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Teste a cena",
+          "text": "Inicie, pause, reinicie e mude os estados de aviso enquanto confere a saída de programa final do OBS."
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://srdjankotarlic.github.io/protimer/obs-stage-timer/#webpage",
+      "url": "https://srdjankotarlic.github.io/protimer/obs-stage-timer/",
+      "name": "Timer de palco para OBS e sobreposição transparente | ProTimer",
+      "description": "Guia prático para usar o ProTimer como contagem regressiva transparente e só de visualização em uma fonte de navegador do OBS.",
+      "inLanguage": "pt-BR",
+      "dateModified": "2026-09-12",
+      "mainEntity": {
+        "@id": "https://srdjankotarlic.github.io/protimer/obs-stage-timer/#howto"
+      },
+      "breadcrumb": {
+        "@id": "https://srdjankotarlic.github.io/protimer/obs-stage-timer/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://srdjankotarlic.github.io/protimer/obs-stage-timer/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ProTimer",
+          "item": "https://srdjankotarlic.github.io/protimer/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cronômetro de palco no OBS",
+          "item": "https://srdjankotarlic.github.io/protimer/obs-stage-timer/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.nav-links .i18n-lang{flex-shrink:0}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+<header>
+  <nav class="wrap nav" aria-label="Navegação principal">
+    <a class="brand" href="../../pt-br/" aria-label="Página inicial do ProTimer"><img src="../../favicon.png" alt="" width="31" height="31"><span class="brand-word">PRO<b>TIMER</b></span></a>
+    <div class="nav-links">
+      <a href="../../free-stage-timer/pt-br/">Guia do timer</a>
+      <a href="../../companion-stage-timer/pt-br/">Guia do Companion</a>
+      <a href="https://github.com/srdjankotarlic/protimer">GitHub</a>
+<!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Português (Brasil)</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="./" aria-current="page">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher -->
+      <a class="button primary" href="../../download/">Obter instaladores</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main-content">
+  <div class="wrap hero">
+    <span class="eyebrow">Fonte de navegador do OBS · saída transparente</span>
+    <h1>Adicione um <strong>timer de palco ao OBS</strong></h1>
+    <p class="lead">O ProTimer envia ao OBS uma contagem regressiva limpa e só de visualização, enquanto Start, Reset, GO, mensagens e o roteiro ficam na janela de controle do operador.</p>
+    <div class="cta">
+      <a class="button primary" href="../../download/">Comprar ProTimer</a>
+      <a class="button" href="#setup">Ver a configuração do OBS</a>
+    </div>
+    <ul class="proof" aria-label="A integração com o OBS em resumo"><li>Fonte de navegador</li><li>Fundo transparente</li><li>Cores de aviso</li><li>NDI pelo OBS</li></ul>
+    <img class="hero-shot" src="../../screenshot-output.png" width="1554" height="874" alt="Saída limpa do ProTimer pronta para o OBS">
+  </div>
+
+  <section id="setup">
+    <div class="wrap">
+      <h2>Configuração do OBS em quatro passos</h2>
+      <p class="section-lead">Deixe o ProTimer aberto no computador do show e conecte-se pela mesma rede local.</p>
+      <div class="grid-4">
+        <article class="step"><span class="step-number">1</span><h3>Copie a Timer URL</h3><p>No ProTimer, abra <strong>Network → OBS · Phone</strong> e copie o endereço do timer só de visualização, por exemplo <code>http://192.168.1.50:7878</code>.</p></article>
+        <article class="step"><span class="step-number">2</span><h3>Adicione a fonte de navegador</h3><p>No OBS, adicione uma nova fonte de navegador à cena e cole a URL no campo URL.</p></article>
+        <article class="step"><span class="step-number">3</span><h3>Escolha o visual</h3><p>Ative <strong>Transparent background</strong> no ProTimer para uma sobreposição, ou deixe o fundo sólido para um timer em tela cheia.</p></article>
+        <article class="step"><span class="step-number">4</span><h3>Faça um ensaio</h3><p>Teste os estados branco, amarelo, vermelho e tempo excedido, além de tela preta e texto, olhando a tela de programa final.</p></article>
+      </div>
+      <div class="note"><strong>Mantenha o controle privado:</strong> O OBS precisa da Timer URL, não da Remote URL. A página Timer é só de visualização; o link Remote contém o token de sessão dos comandos do operador.</div>
+    </div>
+  </section>
+
+  <section id="why-browser-source">
+    <div class="wrap detail">
+      <div class="detail-copy">
+        <h2>Uma sobreposição limpa sem captura de tela</h2>
+        <p>A fonte de navegador recebe o estado do timer direto do ProTimer. Bordas de janela, ponteiro do mouse e controles nunca entram na cena do OBS.</p>
+        <ul>
+          <li>Fundo transparente ou sólido a partir da mesma fonte.</li>
+          <li>Dígitos grandes que se adaptam ao tamanho da fonte de navegador.</li>
+          <li>Rótulos NOW/NEXT e mensagens na tela opcionais.</li>
+          <li>Cores de aviso e tempo excedido acompanham o timer ao vivo.</li>
+        </ul>
+      </div>
+      <img src="../../screenshot-control.png" width="1120" height="968" loading="lazy" alt="Controles do ProTimer separados da saída do OBS">
+    </div>
+  </section>
+
+  <section id="reliable">
+    <div class="wrap">
+      <h2>Monte uma configuração confiável</h2>
+      <p class="section-lead">Alguns hábitos de produção evitam a maioria dos problemas com a fonte de navegador.</p>
+      <div class="grid-3">
+        <article class="card"><h3>Use o endereço local</h3><p>Para uma fonte crítica do OBS, use a URL de LAN que o ProTimer mostra. Mantenha o computador do ProTimer e o do OBS em uma rede que você controla.</p></article>
+        <article class="card"><h3>Abra o ProTimer primeiro</h3><p>A página local é servida pelo app de desktop. Se o ProTimer fechar ou o IP mudar, atualize a fonte de navegador com o novo endereço.</p></article>
+        <article class="card"><h3>Ensaie as mudanças de estado</h3><p>Confira fundo transparente, limites de aviso, fontes e layout NOW/NEXT na resolução real da cena antes de abrir as portas.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ndi">
+    <div class="wrap detail reverse">
+      <img src="../../screenshot-backstage.png" width="1280" height="688" loading="lazy" alt="Visão de bastidores do ProTimer que pode ser aberta em outra tela de produção">
+      <div class="detail-copy">
+        <h2>Precisa de NDI ou outra tela?</h2>
+        <p>O ProTimer não envia NDI diretamente. Adicione primeiro a Timer URL ao OBS e depois envie a cena pronta por uma saída NDI, como o plugin DistroAV.</p>
+        <p>A mesma saída web local também abre em um navegador comum em outro computador ou TV, e a Backstage URL mostra à equipe o roteiro NOW/NEXT completo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap faq">
+      <h2>Perguntas frequentes sobre o timer no OBS</h2>
+      <p class="section-lead">Respostas para configurações de produção comuns.</p>
+      <details open><summary>Como consigo o timer para o OBS?</summary><p>Baixe o app de desktop na <a href="../../download/">página oficial de instaladores</a>. Adicione a Timer URL como fonte de navegador no OBS. A sobreposição não tem marca d’água.</p></details>
+      <details><summary>OBS e ProTimer podem rodar em computadores diferentes?</summary><p>Sim, se os dois computadores acessarem a Timer URL local. Use uma LAN de produção estável e teste o endereço antes do show.</p></details>
+      <details><summary>Posso mostrar só os dígitos?</summary><p>Use o fundo transparente para a sobreposição e desative os elementos opcionais NOW/NEXT e texto. Ajuste tamanho e posição da fonte no OBS.</p></details>
+      <details><summary>Por que a fonte de navegador está em branco?</summary><p>Confira se o ProTimer está aberto, cole de novo a Timer URL atual, verifique se os dois computadores estão na mesma rede e atualize a fonte de navegador do OBS.</p></details>
+    </div>
+  </section>
+
+  <section id="next">
+    <div class="wrap">
+      <h2>Mais configurações do ProTimer</h2>
+      <p class="section-lead">Escolha o próximo guia para a sua produção.</p>
+      <div class="grid-2 next-guides">
+        <a href="../../free-stage-timer/pt-br/"><h3>Timer de palco para Mac e Windows</h3><p>Todos os recursos incluídos, as plataformas compatíveis e a configuração em um minuto.</p><span>Abrir o guia do cronômetro →</span></a>
+        <a href="../../guides/pt-br/obs-countdown-timer-phone-remote.html"><h3>Controle o timer do OBS pelo celular</h3><p>Siga passo a passo a fonte de navegador e o controle remoto no celular protegido por token.</p><span>Ver o fluxo com o celular →</span></a>
+      </div>
+      <div class="cta"><a class="button primary" href="../../download/">Baixe os instaladores oficiais</a><a class="button" href="../../companion-stage-timer/pt-br/">Abrir o guia do Companion</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../../pt-br/">Início do ProTimer</a> · <a href="../../free-stage-timer/pt-br/">Timer de palco</a> · <a href="../../companion-stage-timer/pt-br/">Guia do Companion</a> · <a href="https://github.com/srdjankotarlic/protimer">GitHub</a></p>
+    <p>O código-fonte é livre sob licença MIT. Os instaladores oficiais estão na página de download. © 2026 Srdjan Kotarlic.</p>
+  </div>
+</footer>
+</body>
+</html>
