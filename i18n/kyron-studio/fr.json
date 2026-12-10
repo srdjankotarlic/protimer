@@ -27,5 +27,6 @@
   "bd6ebb992a": "Autres outils pour la production en direct",
   "26dab9d9c1": "<a href=\"{{0}}\">PPTBridge SK</a>: diapositives PowerPoint et PDF dans OBS avec mode présentateur.",
   "4febf9cf01": "<a href=\"{{0}}\">ProTimer</a>: minuteur de scène avec écran de retour pour l'orateur et overlay OBS.",
-  "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: pupitre de cues gratuit pour PowerPoint et PDF."
+  "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: pupitre de cues gratuit pour PowerPoint et PDF.",
+  "7ab551270c": "Par <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, développeur indépendant d’outils pour la production live"
 }

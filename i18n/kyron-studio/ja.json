@@ -27,5 +27,6 @@
   "bd6ebb992a": "ライブ制作のためのその他のツール",
   "26dab9d9c1": "<a href=\"{{0}}\">PPTBridge SK</a>: 発表者ビュー付きで PowerPoint と PDF のスライドを OBS に表示。",
   "4febf9cf01": "<a href=\"{{0}}\">ProTimer</a>: スピーカー用コンフィデンスモニターと OBS オーバーレイを備えたステージタイマー。",
-  "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: PowerPoint と PDF のための無料キューデスク。"
+  "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: PowerPoint と PDF のための無料キューデスク。",
+  "7ab551270c": "開発者：<a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>（ライブ制作ツールの個人開発者）"
 }
