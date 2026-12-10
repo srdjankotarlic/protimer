@@ -27,9 +27,74 @@
         "sr": "docs/kyron-studio/sr/index.html"
       },
       "switcher": "nav"
+    },
+    {
+      "id": "free-stage-timer",
+      "source": "docs/free-stage-timer/index.html",
+      "url": "https://srdjankotarlic.github.io/protimer/free-stage-timer/",
+      "switcherAnchor": "      <a class=\"button primary\"",
+      "extraCss": ".nav-links .i18n-lang{flex-shrink:0}"
+    },
+    {
+      "id": "obs-stage-timer",
+      "source": "docs/obs-stage-timer/index.html",
+      "url": "https://srdjankotarlic.github.io/protimer/obs-stage-timer/",
+      "switcherAnchor": "      <a class=\"button primary\"",
+      "extraCss": ".nav-links .i18n-lang{flex-shrink:0}"
+    },
+    {
+      "id": "companion-stage-timer",
+      "source": "docs/companion-stage-timer/index.html",
+      "url": "https://srdjankotarlic.github.io/protimer/companion-stage-timer/",
+      "switcherAnchor": "      <a class=\"button primary\"",
+      "extraCss": ".nav-links .i18n-lang{flex-shrink:0}"
+    },
+    {
+      "id": "guides",
+      "source": "docs/guides/index.html",
+      "url": "https://srdjankotarlic.github.io/protimer/guides/",
+      "switcherAnchor": "</nav></div></header>",
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+    },
+    {
+      "id": "guide-obs-countdown-timer-phone-remote",
+      "source": "docs/guides/obs-countdown-timer-phone-remote.html",
+      "url": "https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html",
+      "switcherAnchor": "</nav></div></header>",
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+    },
+    {
+      "id": "guide-conference-stage-timer-setup",
+      "source": "docs/guides/conference-stage-timer-setup.html",
+      "url": "https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html",
+      "switcherAnchor": "</nav></div></header>",
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+    },
+    {
+      "id": "guide-bitfocus-companion-stage-timer",
+      "source": "docs/guides/bitfocus-companion-stage-timer.html",
+      "url": "https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html",
+      "switcherAnchor": "</nav></div></header>",
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+    },
+    {
+      "id": "guide-warning-colors-overtime-speaker-messages",
+      "source": "docs/guides/warning-colors-overtime-speaker-messages.html",
+      "url": "https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html",
+      "switcherAnchor": "</nav></div></header>",
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
     }
   ],
   "externalLocalized": [
-    "https://srdjankotarlic.github.io/pptbridge-sk-obs/"
+    "https://srdjankotarlic.github.io/pptbridge-sk-obs/",
+    "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/",
+    "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/companion-stream-deck-powerpoint-obs.html",
+    "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html",
+    "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html",
+    "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-obs-without-display-capture.html",
+    "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-presenter-notes-obs.html"
+  ],
+  "skipUnits": [
+    "http://&lt;protimer-ip&gt;:7878/cmd?type=start&amp;t=&lt;token&gt; http://&lt;protimer-ip&gt;:7878/cmd?type=go&amp;t=&lt;token&gt; http://&lt;protimer-ip&gt;:7878/cmd?type=adjust&amp;value=-60&amp;t=&lt;token&gt;"
   ]
 }

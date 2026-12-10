@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Installer un minuteur pour les intervenants d’une conférence</title>
+  <meta name="description" content="Configurez ProTimer pour les intervenants d’une conférence avec écran retour, conducteur, NOW/NEXT, planning coulisses, couleurs d’alerte et accès sur téléphone." />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/guides/fr/conference-stage-timer-setup.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/guides/fr/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/guides/it/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/guides/pt-br/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/guides/ja/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/guides/ko/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../../favicon.png" alt="" /><a class="brand" href="../../fr/">ProTimer</a><nav><a href="./">Guides</a><a href="../../fr/#features">Fonctions</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Français</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../conference-stage-timer-setup.html">English</a><a hreflang="de" lang="de" href="../de/conference-stage-timer-setup.html">Deutsch</a><a hreflang="es" lang="es" href="../es/conference-stage-timer-setup.html">Español</a><a hreflang="fr" lang="fr" href="conference-stage-timer-setup.html" aria-current="page">Français</a><a hreflang="it" lang="it" href="../it/conference-stage-timer-setup.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/conference-stage-timer-setup.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/conference-stage-timer-setup.html">日本語</a><a hreflang="ko" lang="ko" href="../ko/conference-stage-timer-setup.html">한국어</a></div></details><!-- /i18n:switcher -->
+</nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">Workflow conférence</div>
+  <h1>Installer un minuteur pour les intervenants d’une conférence</h1>
+  <p class="lede">Un bon workflow donne à l’intervenant un chiffre clair, à l’opérateur un contrôle rapide et à l’équipe une vue commune de la suite.</p>
+  <div class="meta"><span>Écran retour</span><span>Conducteur</span><span>Vue coulisses</span></div>
+  <img class="shot" src="../../screenshot-backstage.png" alt="Vue coulisses ProTimer avec NOW, NEXT, planning et avance ou retard" width="1280" height="688" />
+  <h2>Préparez la sortie de scène</h2>
+  <ol><li>Branchez tous les écrans avant d’ouvrir ProTimer.</li><li>Choisissez l’écran retour dans Control et utilisez <strong>Send to screen</strong>.</li><li>Réglez les couleurs du fond, des chiffres, du jaune et du rouge selon l’éclairage de la salle et l’écran.</li><li>Choisissez les seuils d’alerte et décidez si le dépassement doit continuer sous zéro.</li></ol>
+  <h2>Créez le conducteur</h2>
+  <p>Chaque cue a quatre champs : nom, durée, note optionnelle et couleur optionnelle. Ajoutez les cues à la main ou collez des lignes depuis Excel/Google Sheets dans cet ordre :</p>
+  <pre><code>Nom de la session    00:20:00    Note pour intervenant / opérateur    #2563EB</code></pre>
+  <p>Réglez l’heure de début prévue pour que chaque ligne reçoive un horaire. Activez NOW/NEXT sur la sortie de scène si cette information aide l’intervenant.</p>
+  <div class="callout"><strong>Fichier d’exemple :</strong> commencez avec le <a href="https://github.com/srdjankotarlic/protimer/blob/main/templates/conference-rundown.csv">CSV de conducteur de conférence</a>. Ouvrez-le dans Excel ou Sheets, modifiez les lignes, copiez-les, cliquez sur une zone vide de la carte conducteur de ProTimer et collez.</div>
+  <h2>Donnez à l’équipe une vue coulisses</h2>
+  <p>Ouvrez la Backstage URL sur l’ordinateur du régisseur, un écran de loge ou un téléphone. Elle affiche le cue actuel, le suivant, le planning complet, le temps restant et si la fin prévue est en avance ou en retard.</p>
+  <h2>Répétez les gestes de l’opérateur</h2>
+  <ul><li><strong>START RUNDOWN</strong> charge et lance toujours le cue un.</li><li><strong>GO</strong> ou la touche <code>N</code> charge et lance le cue suivant.</li><li>Les flèches ajustent le compte à rebours quand Control a le focus.</li><li>Les messages à l’intervenant s’affichent en bas sans remplacer le minuteur.</li><li>L’écran noir masque la sortie quand le temps ne doit pas être visible.</li></ul>
+  <h2>Vérification de cinq minutes avant le spectacle</h2>
+  <ul><li>Vérifiez que Control et Output sont sur les bons écrans.</li><li>Lancez le cue un, GO vers le cue deux, puis Reset.</li><li>Ouvrez Backstage sur l’appareil réel de l’équipe.</li><li>Envoyez un message à l’intervenant puis effacez-le.</li><li>Vérifiez les couleurs d’alerte et le comportement du dépassement.</li><li>Désactivez la veille, les notifications et les mises à jour automatiques.</li></ul>
+  <div class="cta-row"><a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">Télécharger ProTimer</a><a class="btn secondary" href="https://github.com/srdjankotarlic/protimer/blob/main/templates/README.md">Ouvrir tous les modèles</a></div>
+  <div class="next"><strong>Vous ajoutez une surface de contrôle ?</strong> <a href="bitfocus-companion-stage-timer.html">Connecter Bitfocus Companion et Stream Deck</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">Tous les guides ProTimer</a> | <a href="https://github.com/srdjankotarlic/protimer/discussions">Questions d’installation</a></div></footer>
+</body>
+</html>

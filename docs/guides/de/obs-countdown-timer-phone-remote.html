@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Einen OBS-Countdown vom Smartphone steuern | ProTimer-Anleitung</title>
+  <meta name="description" content="Folge diesem ProTimer-Workflow Schritt für Schritt, um eine OBS-Browserquelle hinzuzufügen und ihren Countdown vom Smartphone im selben vertrauenswürdigen Netzwerk zu steuern." />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/guides/de/obs-countdown-timer-phone-remote.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/obs-countdown-timer-phone-remote.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/obs-countdown-timer-phone-remote.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/guides/fr/obs-countdown-timer-phone-remote.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/guides/it/obs-countdown-timer-phone-remote.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/guides/pt-br/obs-countdown-timer-phone-remote.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/guides/ja/obs-countdown-timer-phone-remote.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/guides/ko/obs-countdown-timer-phone-remote.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../../favicon.png" alt="" /><a class="brand" href="../../de/">ProTimer</a><nav><a href="./">Anleitungen</a><a href="../../download/">Download</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Deutsch</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../obs-countdown-timer-phone-remote.html">English</a><a hreflang="de" lang="de" href="obs-countdown-timer-phone-remote.html" aria-current="page">Deutsch</a><a hreflang="es" lang="es" href="../es/obs-countdown-timer-phone-remote.html">Español</a><a hreflang="fr" lang="fr" href="../fr/obs-countdown-timer-phone-remote.html">Français</a><a hreflang="it" lang="it" href="../it/obs-countdown-timer-phone-remote.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/obs-countdown-timer-phone-remote.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/obs-countdown-timer-phone-remote.html">日本語</a><a hreflang="ko" lang="ko" href="../ko/obs-countdown-timer-phone-remote.html">한국어</a></div></details><!-- /i18n:switcher -->
+</nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">OBS- und Smartphone-Workflow</div>
+  <h1>Einen OBS-Countdown vom Smartphone steuern</h1>
+  <p class="lede">ProTimer liefert eine saubere Browserausgabe für OBS und eine separate, tokengeschützte Fernbedienung für den Operator. Beide folgen dem Timer auf dem Show-Rechner.</p>
+  <p>Brauchst du zuerst das allgemeine Overlay-Setup? Starte mit der <a href="../../obs-stage-timer/de/">Übersicht zum ProTimer-OBS-Bühnentimer</a>.</p>
+  <div class="meta"><span>OBS-Browserquelle</span><span>Gleiches WLAN</span><span>Kein Konto</span></div>
+  <img class="shot" src="../../screenshot-output.png" alt="Saubere ProTimer-Countdown-Ausgabe für das Publikum" width="1554" height="874" />
+  <h2>1. Netzwerkbereich öffnen</h2>
+  <p>Starte ProTimer und öffne <strong>Network - OBS / Phone</strong>. Die App zeigt eine Timer-URL, Remote-URL, Backstage-URL und API-URL. Der Port ist normalerweise <code>7878</code>, aber ProTimer wählt bei Bedarf automatisch den nächsten freien Port.</p>
+  <h2>2. Den Timer zu OBS hinzufügen</h2>
+  <ol><li>Wähle in OBS <strong>Quellen + -> Browser</strong>.</li><li>Füge die Timer-URL (nur Ansicht) ein, die ProTimer anzeigt.</li><li>Nutze eine 16:9-Größe wie 1920 x 1080 und passe die Quelle an die Arbeitsfläche an.</li><li>Schalte in ProTimer <strong>Transparent background</strong> für ein sauberes Overlay über Video ein.</li></ol>
+  <div class="callout"><strong>ProTimer offen lassen:</strong> Die Browserquelle ist eine lokale Live-Ansicht, die von der App bereitgestellt wird. Wird die App geschlossen, schließt sich auch der Timer-Server.</div>
+  <h2>3. Die Smartphone-Fernbedienung öffnen</h2>
+  <ol><li>Verbinde Smartphone und ProTimer-Rechner mit demselben vertrauenswürdigen WLAN.</li><li>Öffne die Remote-URL oder scanne ihren QR-Code.</li><li>Teste Start/Pause, Reset, Zeitkorrektur, GO, Blackout und Nachrichten an Redner.</li></ol>
+  <p>Der Remote-Link enthält ein Sitzungstoken. Behandle ihn wie einen Zugangsschlüssel und zeige diesen QR-Code nicht auf dem Publikumsbildschirm. ProTimer erlaubt öffentlich nur QR-Links für Timer und Backstage (nur Ansicht).</p>
+  <h2>Produktionschecks</h2>
+  <ul><li>Deaktiviere die Client-Isolation im Produktions-WLAN oder nutze ein Netzwerk, in dem sich Geräte gegenseitig erreichen.</li><li>Schließe den OBS-Rechner wenn möglich per Kabel an.</li><li>Kopiere den Remote-/API-Link nach einem Neustart von ProTimer erneut, weil sich das Steuer-Token bei jedem Start ändert.</li><li>Nutze für showkritisches Timing das LAN; Share Online ist eine Beta-Hilfe für Zuschauer außerhalb.</li></ul>
+  <div class="cta-row"><a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">ProTimer herunterladen</a><a class="btn secondary" href="https://github.com/srdjankotarlic/protimer/blob/main/templates/OBS-BROWSER-SOURCE-CHECKLIST.md">OBS-Checkliste</a></div>
+  <div class="next"><strong>Du organisierst eine Konferenz?</strong> <a href="conference-stage-timer-setup.html">Einen kompletten Bühnen- und Backstage-Workflow aufbauen</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">Alle ProTimer-Anleitungen</a> | <a href="https://github.com/srdjankotarlic/protimer/issues">Ein Problem melden</a></div></footer>
+</body>
+</html>

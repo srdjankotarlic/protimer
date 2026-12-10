@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>컨퍼런스 발표자용 무대 타이머 설정 방법</title>
+  <meta name="description" content="리턴 모니터, 큐시트, NOW/NEXT, 백스테이지 일정, 경고 색상, 스마트폰 접근으로 컨퍼런스 발표자를 위한 ProTimer를 설정하세요." />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/guides/ko/conference-stage-timer-setup.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/guides/fr/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/guides/it/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/guides/pt-br/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/guides/ja/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/guides/ko/conference-stage-timer-setup.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../../favicon.png" alt="" /><a class="brand" href="../../ko/">ProTimer</a><nav><a href="./">가이드</a><a href="../../ko/#features">기능</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>한국어</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../conference-stage-timer-setup.html">English</a><a hreflang="de" lang="de" href="../de/conference-stage-timer-setup.html">Deutsch</a><a hreflang="es" lang="es" href="../es/conference-stage-timer-setup.html">Español</a><a hreflang="fr" lang="fr" href="../fr/conference-stage-timer-setup.html">Français</a><a hreflang="it" lang="it" href="../it/conference-stage-timer-setup.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/conference-stage-timer-setup.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/conference-stage-timer-setup.html">日本語</a><a hreflang="ko" lang="ko" href="conference-stage-timer-setup.html" aria-current="page">한국어</a></div></details><!-- /i18n:switcher -->
+</nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">컨퍼런스 작업 흐름</div>
+  <h1>컨퍼런스 발표자용 무대 타이머 설정</h1>
+  <p class="lede">좋은 타이머 운영은 발표자에게 명확한 숫자 하나를, 오퍼레이터에게 빠른 제어를, 스태프에게 다음 순서에 대한 공통 화면을 줍니다.</p>
+  <div class="meta"><span>리턴 모니터</span><span>큐시트</span><span>백스테이지 화면</span></div>
+  <img class="shot" src="../../screenshot-backstage.png" alt="NOW, NEXT, 일정, 앞섬·늦음 상태를 보여 주는 ProTimer 백스테이지 화면" width="1280" height="688" />
+  <h2>무대 출력 준비</h2>
+  <ol><li>ProTimer를 열기 전에 모든 디스플레이를 연결하세요.</li><li>Control에서 리턴 모니터를 고르고 <strong>Send to screen</strong>을 사용합니다.</li><li>행사장 조명과 디스플레이에 맞게 배경, 숫자, 노랑, 빨강 색상을 설정합니다.</li><li>경고 기준을 정하고, 0 아래로 초과 시간을 계속 표시할지 결정합니다.</li></ol>
+  <h2>큐시트 만들기</h2>
+  <p>각 큐에는 이름, 시간, 선택 메모, 선택 색상의 네 항목이 있습니다. 직접 추가하거나 Excel/Google Sheets에서 다음 순서로 행을 붙여 넣으세요:</p>
+  <pre><code>세션 이름    00:20:00    발표자 / 오퍼레이터 메모    #2563EB</code></pre>
+  <p>예정 시작 시각을 설정하면 각 행에 시각이 표시됩니다. 발표자에게 도움이 된다면 무대 출력에서 NOW/NEXT를 켜세요.</p>
+  <div class="callout"><strong>샘플 파일:</strong>  <a href="https://github.com/srdjankotarlic/protimer/blob/main/templates/conference-rundown.csv">컨퍼런스 큐시트 CSV</a>로 시작하세요. Excel이나 Sheets에서 열어 행을 수정하고 복사한 뒤, ProTimer 큐시트 카드의 빈 곳을 클릭해 붙여 넣습니다.</div>
+  <h2>스태프에게 백스테이지 화면 제공</h2>
+  <p>무대 감독 노트북, 대기실 디스플레이, 스마트폰에서 Backstage URL을 엽니다. 현재 큐, 다음 큐, 전체 일정, 남은 시간, 예상 종료가 일정보다 빠른지 늦은지를 보여 줍니다.</p>
+  <h2>오퍼레이터 동작 리허설</h2>
+  <ul><li><strong>START RUNDOWN</strong>은 항상 1번 큐를 불러와 시작합니다.</li><li><strong>GO</strong> 또는 <code>N</code> 키는 다음 큐를 불러와 시작합니다.</li><li>Control에 포커스가 있으면 화살표 키로 진행 중인 카운트다운을 조정합니다.</li><li>발표자 메시지는 타이머를 가리지 않고 아래쪽에 표시됩니다.</li><li>시간을 보여 주지 않아야 할 때는 블랙아웃으로 출력을 숨깁니다.</li></ul>
+  <h2>행사 5분 전 점검</h2>
+  <ul><li>Control과 Output이 의도한 디스플레이에 있는지 확인합니다.</li><li>1번 큐를 시작하고 GO로 2번 큐로 넘긴 뒤 Reset합니다.</li><li>스태프가 실제로 쓸 기기에서 Backstage를 엽니다.</li><li>발표자에게 메시지를 보내고 지웁니다.</li><li>경고 색상과 초과 시간 동작을 확인합니다.</li><li>절전, 알림, 자동 업데이트를 끕니다.</li></ul>
+  <div class="cta-row"><a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">ProTimer 다운로드</a><a class="btn secondary" href="https://github.com/srdjankotarlic/protimer/blob/main/templates/README.md">모든 템플릿 열기</a></div>
+  <div class="next"><strong>제어 장치를 추가하시나요?</strong> <a href="bitfocus-companion-stage-timer.html">Bitfocus Companion과 Stream Deck 연결</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">모든 ProTimer 가이드</a> | <a href="https://github.com/srdjankotarlic/protimer/discussions">설정 질문</a></div></footer>
+</body>
+</html>

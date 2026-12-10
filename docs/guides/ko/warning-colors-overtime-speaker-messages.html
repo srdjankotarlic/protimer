@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>무대 타이머 경고 색상, 초과 시간, 발표자 메시지</title>
+  <meta name="description" content="라이브 행사를 위해 ProTimer의 경고 기준, 초과 시간 표시, 0초 알림, 블랙아웃, 간결한 발표자 메시지를 설정하세요." />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/guides/ko/warning-colors-overtime-speaker-messages.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/guides/fr/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/guides/it/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/guides/pt-br/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/guides/ja/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/guides/ko/warning-colors-overtime-speaker-messages.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../../favicon.png" alt="" /><a class="brand" href="../../ko/">ProTimer</a><nav><a href="./">가이드</a><a href="../../download/">다운로드</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>한국어</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../warning-colors-overtime-speaker-messages.html">English</a><a hreflang="de" lang="de" href="../de/warning-colors-overtime-speaker-messages.html">Deutsch</a><a hreflang="es" lang="es" href="../es/warning-colors-overtime-speaker-messages.html">Español</a><a hreflang="fr" lang="fr" href="../fr/warning-colors-overtime-speaker-messages.html">Français</a><a hreflang="it" lang="it" href="../it/warning-colors-overtime-speaker-messages.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/warning-colors-overtime-speaker-messages.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/warning-colors-overtime-speaker-messages.html">日本語</a><a hreflang="ko" lang="ko" href="warning-colors-overtime-speaker-messages.html" aria-current="page">한국어</a></div></details><!-- /i18n:switcher -->
+</nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">발표자와의 소통</div>
+  <h1>경고 색상, 초과 시간, 발표자 메시지 설정</h1>
+  <p class="lede">무대 화면은 발표에서 주의를 빼앗지 않으면서 한눈에 긴박감을 전해야 합니다.</p>
+  <div class="meta"><span>경고 기준</span><span>초과 시간</span><span>발표자 메시지</span></div>
+  <h2>단순한 경고 기준 정하기</h2>
+  <p>20분 세션이라면 5:00에 노랑, 2:00에 빨강으로 시작하는 것이 실용적입니다. 짧은 발표는 그에 맞게 기준도 짧게 잡으세요. ProTimer에서는 두 시점과 색상을 직접 고르거나 경고 색상을 끌 수 있습니다.</p>
+  <table><thead><tr><th>세션 길이</th><th>노랑</th><th>빨강</th></tr></thead><tbody>
+    <tr><td>5분</td><td>1:30</td><td>0:30</td></tr>
+    <tr><td>15~20분</td><td>5:00</td><td>2:00</td></tr>
+    <tr><td>45~60분</td><td>10:00</td><td>5:00</td></tr>
+  </tbody></table>
+  <p>출발점일 뿐 규칙은 아닙니다. 행사 전에 무대 감독이나 클라이언트와 확인하세요.</p>
+  <h2>0이 되었을 때의 동작 정하기</h2>
+  <ul><li><strong>초과 시간 켜짐:</strong> 0 아래로도 표시가 이어져 발표자와 스태프가 초과 시간을 볼 수 있습니다.</li><li><strong>초과 시간 꺼짐:</strong> 카운트다운이 화면상 0에서 멈춥니다.</li><li><strong>0에서 깜빡임:</strong> 더 강한 시각 신호를 줍니다. 행사장에 맞을 때만 쓰세요.</li><li><strong>0에서 소리:</strong> 관객에게 들리는 오디오 경로가 아니라 오퍼레이터 컴퓨터에서 울려야 합니다.</li></ul>
+  <h2>발표자 메시지는 짧게</h2>
+  <p>메시지는 메인 타이머 아래에 표시되므로 짧고 분명하게 쓰세요. 유용한 예:</p>
+  <pre><code>5분 남음
+마무리해 주세요
+마지막 질문
+잠시 멈춤
+감사합니다</code></pre>
+  <p>관객용으로 일반 타이머를 대신하거나 보완하려면 <code>휴식</code> 같은 화면 텍스트를 쓰세요. 리턴 모니터에 개별 지시를 보낼 때는 발표자 메시지 칸을 씁니다.</p>
+  <div class="callout"><strong>전달 방식도 리허설:</strong> 발표자는 무대에 오르기 전에 색상 순서와 메시지를 알고 있으면 더 잘 대응합니다. 시간 규칙을 발표자 사전 브리핑에 포함하세요.</div>
+  <h2>제어 동작은 분명하게</h2>
+  <ul><li>메시지 버튼 옆에 Clear Message를 두세요.</li><li>블랙아웃 버튼은 눈에 띄게 구분하고 활성 피드백을 테스트하세요.</li><li>명확한 라벨이나 오조작 방지 없이 Reset을 GO 옆에 두지 마세요.</li><li>라이브 중 수정을 위해 오퍼레이터에게 +1분, -1분 버튼을 주세요.</li></ul>
+  <div class="cta-row"><a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">ProTimer 다운로드</a><a class="btn secondary" href="bitfocus-companion-stage-timer.html">Companion 설정</a></div>
+  <div class="next"><strong>행사 전체를 계획하고 있나요?</strong> <a href="conference-stage-timer-setup.html">컨퍼런스 큐시트와 백스테이지 화면 설정</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">모든 ProTimer 가이드</a> | <a href="https://github.com/srdjankotarlic/protimer/discussions">설정 질문</a></div></footer>
+</body>
+</html>

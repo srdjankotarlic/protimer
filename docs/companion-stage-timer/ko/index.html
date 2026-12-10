@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stream Deck용 Bitfocus Companion 무대 타이머 | ProTimer</title>
+<meta name="description" content="Bitfocus Companion과 Stream Deck으로 ProTimer를 제어하세요. 패키지 모듈을 지금 가져오거나 Generic HTTP로 Start, Reset, GO, 시간 조정 버튼을 만들 수 있습니다.">
+<link rel="canonical" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/ko/">
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/de/">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/es/">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/fr/">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/pt-br/">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/ja/">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/">
+  <!-- /i18n:hreflang -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="theme-color" content="#0a0c10">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ProTimer">
+<meta property="og:title" content="Bitfocus Companion으로 ProTimer 제어">
+<meta property="og:description" content="Start, Reset, GO, 시간 조정, 실시간 타이머 피드백을 Stream Deck에 올려 더 빠르게 진행하세요.">
+<meta property="og:url" content="https://srdjankotarlic.github.io/protimer/companion-stage-timer/ko/">
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:image" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
+<meta property="og:image:alt" content="Bitfocus Companion과 Stream Deck 작업용 ProTimer 제어 창">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stream Deck용 Bitfocus Companion 무대 타이머">
+<meta name="twitter:description" content="전용 액션, 실시간 피드백, Companion Generic HTTP 버튼으로 ProTimer를 제어합니다.">
+<meta name="twitter:image" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../guide.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://srdjankotarlic.github.io/protimer/companion-stage-timer/#webpage",
+      "url": "https://srdjankotarlic.github.io/protimer/companion-stage-timer/",
+      "name": "Stream Deck용 Bitfocus Companion 무대 타이머 | ProTimer",
+      "description": "Generic HTTP 또는 전용 모듈로 Bitfocus Companion과 Stream Deck에서 ProTimer를 제어하는 실전 가이드.",
+      "inLanguage": "ko",
+      "dateModified": "2026-09-12",
+      "breadcrumb": {
+        "@id": "https://srdjankotarlic.github.io/protimer/companion-stage-timer/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://srdjankotarlic.github.io/protimer/companion-stage-timer/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ProTimer",
+          "item": "https://srdjankotarlic.github.io/protimer/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Companion 무대 타이머",
+          "item": "https://srdjankotarlic.github.io/protimer/companion-stage-timer/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.nav-links .i18n-lang{flex-shrink:0}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+<header>
+  <nav class="wrap nav" aria-label="주 메뉴">
+    <a class="brand" href="../../ko/" aria-label="ProTimer 홈"><img src="../../favicon.png" alt="" width="31" height="31"><span class="brand-word">PRO<b>TIMER</b></span></a>
+    <div class="nav-links">
+      <a href="../../free-stage-timer/ko/">타이머 가이드</a>
+      <a href="../../obs-stage-timer/ko/">OBS 가이드</a>
+      <a href="https://github.com/srdjankotarlic/companion-module-protimer">모듈 소스</a>
+<!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>한국어</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="./" aria-current="page">한국어</a></div></details><!-- /i18n:switcher -->
+      <a class="button primary" href="../../download/">ProTimer 다운로드</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main-content">
+  <div class="wrap hero">
+    <span class="eyebrow">Bitfocus Companion · Stream Deck · HTTP</span>
+    <h1><strong>Bitfocus Companion</strong>으로 ProTimer 제어</h1>
+    <p class="lead">Start/Pause, Reset, 다음 큐로 GO, 블랙아웃, 시간 조정, 발표자 메시지를 손끝에서 제어하세요.</p>
+    <div class="cta">
+      <a class="button primary" href="https://github.com/srdjankotarlic/companion-module-protimer/releases/download/v1.1.0/protimer-1.1.0.tgz">Companion 모듈 다운로드</a>
+      <a class="button" href="#generic-http">Generic HTTP 사용</a>
+    </div>
+    <ul class="proof" aria-label="Companion 연동 한눈에 보기"><li>Companion 4</li><li>패키지 모듈 제공 중</li><li>Generic HTTP 대체 방식</li><li>공식 저장소 요청됨</li></ul>
+    <img class="hero-shot" src="../../screenshot-control.png" width="1120" height="968" alt="Companion과 Stream Deck용 네트워크 링크가 있는 ProTimer 오퍼레이터 화면">
+  </div>
+
+  <section id="status">
+    <div class="wrap">
+      <h2>지금 연결하는 두 가지 방법</h2>
+      <p class="section-lead">Companion 4에 패키지 ProTimer 모듈을 가져와 바로 쓸 수 있는 제어 기능을 쓰거나, 모듈 설치 없이 Generic HTTP를 쓰세요. Bitfocus 공식 저장소는 요청되었고 카탈로그 등록은 이후에 진행됩니다.</p>
+      <div class="grid-2">
+        <article class="card"><h3>패키지 모듈 — 지금 사용 가능</h3><p>테스트된 <code>.tgz</code>를 내려받아 <strong>Modules → Import module package</strong>에서 가져온 뒤, 준비된 액션, 프리셋, 피드백 색상, 타이머 변수를 사용하세요.</p></article>
+        <article class="card"><h3>Generic HTTP — 모듈 설치 불필요</h3><p>모든 ProTimer 명령은 인증된 GET URL입니다. Companion에 Generic HTTP 모듈을 추가하고 명령 URL을 버튼에 붙여 넣으면 지원되는 모든 장치에서 쓸 수 있습니다.</p></article>
+      </div>
+      <div class="note"><strong>현재 상태:</strong> 패키지 수동 가져오기는 지금 됩니다. 아직 Companion 카탈로그에서 ProTimer를 찾지 마세요. 공식 저장소는 요청되었고 카탈로그 등록은 대기 중입니다. 진행 상황은 <a href="https://github.com/bitfocus/companion-module-requests/issues/2110">요청 #2110</a> 에서 확인하세요.</div>
+    </div>
+  </section>
+
+  <section id="install-module">
+    <div class="wrap">
+      <h2>패키지 모듈 가져오기</h2>
+      <p class="section-lead">ProTimer 공식 릴리스 파일을 사용하고 행사 전에 연결을 리허설하세요.</p>
+      <div class="grid-4">
+        <article class="step"><span class="step-number">1</span><h3>다운로드</h3><p>모듈 릴리스에서 <a href="https://github.com/srdjankotarlic/companion-module-protimer/releases/download/v1.1.0/protimer-1.1.0.tgz"><code>protimer-1.1.0.tgz</code></a>를 저장합니다.</p></article>
+        <article class="step"><span class="step-number">2</span><h3>가져오기</h3><p>Companion 4에서 <strong>Modules → Import module package</strong>를 열고 내려받은 파일을 선택합니다.</p></article>
+        <article class="step"><span class="step-number">3</span><h3>연결</h3><p>ProTimer를 추가하고 ProTimer 네트워크 패널에 표시된 호스트, 포트, 현재 토큰을 입력합니다.</p></article>
+        <article class="step"><span class="step-number">4</span><h3>리허설</h3><p>입장 전에 Start, Reset, GO, 블랙아웃, 실시간 피드백, 타이머 변수를 테스트하세요.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="generic-http">
+    <div class="wrap">
+      <h2>지금 Companion 버튼 만들기</h2>
+      <p class="section-lead">API URL에는 임시 토큰이 들어 있으므로 ProTimer를 다시 시작할 때마다 새로 복사하세요.</p>
+      <div class="grid-4">
+        <article class="step"><span class="step-number">1</span><h3>API URL 복사</h3><p>ProTimer에서 <strong>Network → OBS · Phone</strong>을 열고 현재 토큰이 포함된 API 링크를 복사합니다.</p></article>
+        <article class="step"><span class="step-number">2</span><h3>Generic HTTP 추가</h3><p>Companion에서 Generic HTTP 연결을 추가하고 HTTP GET 액션이 있는 버튼을 만듭니다.</p></article>
+        <article class="step"><span class="step-number">3</span><h3>명령 붙여 넣기</h3><p>복사한 URL을 쓰고 Start, Reset, GO, 블랙아웃, 시간 조정 중 명령 종류를 설정합니다.</p></article>
+        <article class="step"><span class="step-number">4</span><h3>리허설</h3><p>ProTimer를 보면서 모든 버튼을 눌러 보고, 행사용 컴퓨터가 제작용 LAN에서 계속 연결되는지 확인하세요.</p></article>
+      </div>
+      <div class="note warning"><strong>토큰은 비공개로:</strong> 현재 명령 URL을 가진 사람은 누구나 타이머를 제어할 수 있습니다. 스크린샷, 관객용 QR, 공개 문서에 넣지 마세요.</div>
+    </div>
+  </section>
+
+  <section id="commands">
+    <div class="wrap detail">
+      <div class="detail-copy">
+        <h2>라이브 행사에 유용한 버튼</h2>
+        <p>작은 페이지 하나로 대부분의 작업을 처리할 수 있습니다:</p>
+        <ul>
+          <li><code>start</code> — Start/Pause 전환</li>
+          <li><code>reset</code> — 설정한 시간으로 되돌리기</li>
+          <li><code>go</code> — 큐시트의 다음 큐 시작</li>
+          <li><code>adjust&amp;value=60</code> — 1분 추가</li>
+          <li><code>adjust&amp;value=-10</code> — 10초 빼기</li>
+          <li><code>blackout</code> — 관객용 출력 숨기기/복원</li>
+          <li><code>message&amp;value=WRAP%20UP</code> — 발표자에게 메시지 보내기</li>
+        </ul>
+      </div>
+      <img src="../../screenshot-backstage.png" width="1280" height="688" loading="lazy" alt="GO 버튼으로 제어하는 ProTimer 큐시트와 백스테이지 상태">
+    </div>
+  </section>
+
+  <section id="module">
+    <div class="wrap">
+      <h2>전용 모듈이 더해 주는 것</h2>
+      <p class="section-lead">모듈을 쓰면 설정 시간이 줄고 행사 중 버튼 상태를 더 쉽게 읽을 수 있습니다.</p>
+      <div class="grid-3">
+        <article class="card"><h3>바로 쓰는 액션</h3><p>Start/Pause, Reset, GO, 블랙아웃, 시간 설정과 변경, 화면 텍스트, 발표자 메시지를 URL을 하나하나 만들지 않고 사용할 수 있습니다.</p></article>
+        <article class="card"><h3>실시간 피드백</h3><p>연결, 실행 중, 경고 색상, 초과 시간, 블랙아웃, 활성 메시지 상태에 따라 Stream Deck 버튼 모양이 바뀝니다.</p></article>
+        <article class="card"><h3>타이머 변수</h3><p>버튼 프리셋에 실시간 시간과 현재·다음 큐를 표시할 수 있습니다. 다운로드용 v1.1.0 패키지는 <code>$(protimer:time)</code>를, 공식 저장소용으로 준비된 업데이트는 연결 기준인 <code>$(this:time)</code>를 사용합니다.</p></article>
+      </div>
+      <p class="section-lead"><a href="../../guides/ko/bitfocus-companion-stage-timer.html">수동 가져오기와 첫 버튼 페이지 상세 안내 열기 →</a></p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap faq">
+      <h2>Companion 자주 묻는 질문</h2>
+      <p class="section-lead">지금 되는 것과 아직 검토 중인 것.</p>
+      <details open><summary>지금 Stream Deck으로 ProTimer를 제어할 수 있나요?</summary><p>네. Companion 4에 패키지 ProTimer 모듈을 가져오거나, Generic HTTP로 ProTimer의 인증된 명령 URL을 버튼에 연결하세요.</p></details>
+      <details><summary>전용 모듈이 Companion 카탈로그에 있나요?</summary><p>아직 없습니다. 패키지 수동 가져오기는 지금 됩니다. Bitfocus 공식 저장소는 요청되었고 카탈로그 등록은 이후 단계입니다.</p></details>
+      <details><summary>어떤 Companion 버전을 지원하나요?</summary><p>패키지 릴리스는 Companion 4에서 작동합니다. 공식 저장소용으로 준비된 업데이트는 Companion 4.3 이상, Node 22, Companion module API 2.0을 대상으로 합니다.</p></details>
+      <details><summary>ProTimer를 다시 시작한 뒤 버튼이 멈춘 이유는?</summary><p>보안 토큰은 ProTimer를 실행할 때마다 바뀝니다. Generic HTTP 버튼에는 새 API URL이 필요합니다. 전용 모듈은 연결 설정에서 호스트, 포트, 토큰을 읽습니다.</p></details>
+    </div>
+  </section>
+
+  <section id="next">
+    <div class="wrap">
+      <h2>무대 설정 마무리하기</h2>
+      <p class="section-lead">오퍼레이터 제어를 관객을 위한 명확한 출력과 연결하세요.</p>
+      <div class="grid-2 next-guides">
+        <a href="../../free-stage-timer/ko/"><h3>무대 타이머 받기</h3><p>Windows나 Apple Silicon Mac에 ProTimer를 설치하고 첫 카운트다운을 만드세요.</p><span>타이머 가이드 열기 →</span></a>
+        <a href="../../obs-stage-timer/ko/"><h3>OBS에 타이머 추가</h3><p>별도의 보기 전용 페이지를 프로그램 장면 위의 투명 브라우저 소스로 쓰세요.</p><span>OBS 가이드 열기 →</span></a>
+      </div>
+      <div class="cta"><a class="button primary" href="../../download/">공식 설치 파일 받기</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../../ko/">ProTimer 홈</a> · <a href="../../free-stage-timer/ko/">무대 타이머</a> · <a href="../../obs-stage-timer/ko/">OBS 가이드</a> · <a href="https://github.com/srdjankotarlic/companion-module-protimer">모듈 소스</a></p>
+    <p>소스 코드는 MIT 라이선스로 무료입니다. 공식 설치 파일은 다운로드 페이지에서 확인하세요. © 2026 Srdjan Kotarlic.</p>
+  </div>
+</footer>
+</body>
+</html>

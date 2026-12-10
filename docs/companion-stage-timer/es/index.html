@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temporizador de escenario con Bitfocus Companion para Stream Deck | ProTimer</title>
+<meta name="description" content="Controla ProTimer desde Bitfocus Companion y Stream Deck. Importa ya el módulo empaquetado o crea botones de Start, Reset, GO y ajuste de tiempo con Generic HTTP.">
+<link rel="canonical" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/es/">
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/de/">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/es/">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/fr/">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/pt-br/">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/ja/">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/">
+  <!-- /i18n:hreflang -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="theme-color" content="#0a0c10">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ProTimer">
+<meta property="og:title" content="Controla ProTimer con Bitfocus Companion">
+<meta property="og:description" content="Start, Reset, GO, ajuste de tiempo y feedback del temporizador en Stream Deck para un show más ágil.">
+<meta property="og:url" content="https://srdjankotarlic.github.io/protimer/companion-stage-timer/es/">
+<meta property="og:locale" content="es_ES" />
+<meta property="og:image" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
+<meta property="og:image:alt" content="Ventana de control de ProTimer para flujos con Bitfocus Companion y Stream Deck">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Temporizador de escenario con Bitfocus Companion para Stream Deck">
+<meta name="twitter:description" content="Controla ProTimer con acciones propias, feedback en directo o botones Generic HTTP de Companion.">
+<meta name="twitter:image" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../guide.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://srdjankotarlic.github.io/protimer/companion-stage-timer/#webpage",
+      "url": "https://srdjankotarlic.github.io/protimer/companion-stage-timer/",
+      "name": "Temporizador de escenario con Bitfocus Companion para Stream Deck | ProTimer",
+      "description": "Guía práctica para controlar ProTimer desde Bitfocus Companion y Stream Deck con Generic HTTP o el módulo propio.",
+      "inLanguage": "es",
+      "dateModified": "2026-09-12",
+      "breadcrumb": {
+        "@id": "https://srdjankotarlic.github.io/protimer/companion-stage-timer/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://srdjankotarlic.github.io/protimer/companion-stage-timer/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ProTimer",
+          "item": "https://srdjankotarlic.github.io/protimer/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Temporizador de escenario con Companion",
+          "item": "https://srdjankotarlic.github.io/protimer/companion-stage-timer/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.nav-links .i18n-lang{flex-shrink:0}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<a class="skip-link" href="#main-content">Saltar al contenido</a>
+<header>
+  <nav class="wrap nav" aria-label="Navegación principal">
+    <a class="brand" href="../../es/" aria-label="Inicio de ProTimer"><img src="../../favicon.png" alt="" width="31" height="31"><span class="brand-word">PRO<b>TIMER</b></span></a>
+    <div class="nav-links">
+      <a href="../../free-stage-timer/es/">Guía del temporizador</a>
+      <a href="../../obs-stage-timer/es/">Guía de OBS</a>
+      <a href="https://github.com/srdjankotarlic/companion-module-protimer">Código del módulo</a>
+<!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Español</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="./" aria-current="page">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher -->
+      <a class="button primary" href="../../download/">Descargar ProTimer</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main-content">
+  <div class="wrap hero">
+    <span class="eyebrow">Bitfocus Companion · Stream Deck · HTTP</span>
+    <h1>Controla ProTimer con <strong>Bitfocus Companion</strong></h1>
+    <p class="lead">Ten los controles del temporizador al alcance de la mano: Start/Pause, Reset, GO al siguiente cue, pantalla en negro, ajustes de tiempo y mensajes al ponente.</p>
+    <div class="cta">
+      <a class="button primary" href="https://github.com/srdjankotarlic/companion-module-protimer/releases/download/v1.1.0/protimer-1.1.0.tgz">Descargar el módulo de Companion</a>
+      <a class="button" href="#generic-http">Usar Generic HTTP</a>
+    </div>
+    <ul class="proof" aria-label="Datos de la integración con Companion"><li>Companion 4</li><li>Módulo empaquetado ya disponible</li><li>Alternativa con Generic HTTP</li><li>Repositorio oficial solicitado</li></ul>
+    <img class="hero-shot" src="../../screenshot-control.png" width="1120" height="968" alt="Control del operador de ProTimer con enlaces de red para Companion y Stream Deck">
+  </div>
+
+  <section id="status">
+    <div class="wrap">
+      <h2>Dos formas de conectarlo ya</h2>
+      <p class="section-lead">Importa el módulo empaquetado de ProTimer en Companion 4 para tener controles listos, o usa Generic HTTP sin instalar ningún módulo. El repositorio oficial de Bitfocus está solicitado; la inclusión en el catálogo vendrá después.</p>
+      <div class="grid-2">
+        <article class="card"><h3>Módulo empaquetado: ya disponible</h3><p>Descarga el <code>.tgz</code> probado, impórtalo desde <strong>Modules → Import module package</strong> y usa acciones, presets, colores de feedback y variables del temporizador ya preparados.</p></article>
+        <article class="card"><h3>Generic HTTP: sin instalar módulo</h3><p>Cada comando de ProTimer es una URL GET autenticada. Añade en Companion el módulo Generic HTTP, pega la URL del comando en un botón y úsalo desde cualquier superficie compatible.</p></article>
+      </div>
+      <div class="note"><strong>Estado actual:</strong> la importación manual del paquete ya funciona. No busques todavía ProTimer en el catálogo de Companion: el repositorio oficial está solicitado y la inclusión en el catálogo sigue pendiente. Sigue la <a href="https://github.com/bitfocus/companion-module-requests/issues/2110">solicitud #2110</a> para ver el estado.</div>
+    </div>
+  </section>
+
+  <section id="install-module">
+    <div class="wrap">
+      <h2>Importa el módulo empaquetado</h2>
+      <p class="section-lead">Usa el archivo oficial de la versión de ProTimer y ensaya la conexión antes del show.</p>
+      <div class="grid-4">
+        <article class="step"><span class="step-number">1</span><h3>Descargar</h3><p>Guarda <a href="https://github.com/srdjankotarlic/companion-module-protimer/releases/download/v1.1.0/protimer-1.1.0.tgz"><code>protimer-1.1.0.tgz</code></a> desde la versión del módulo.</p></article>
+        <article class="step"><span class="step-number">2</span><h3>Importa</h3><p>En Companion 4, abre <strong>Modules → Import module package</strong> y selecciona el archivo descargado.</p></article>
+        <article class="step"><span class="step-number">3</span><h3>Conecta</h3><p>Añade ProTimer e introduce el host, el puerto y el token actual que muestra el panel de red de ProTimer.</p></article>
+        <article class="step"><span class="step-number">4</span><h3>Ensaya</h3><p>Prueba Start, Reset, GO, pantalla en negro, el feedback y la variable del temporizador antes de abrir puertas.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="generic-http">
+    <div class="wrap">
+      <h2>Crea ya un botón en Companion</h2>
+      <p class="section-lead">La API URL contiene un token temporal: cópiala de nuevo cada vez que reinicies ProTimer.</p>
+      <div class="grid-4">
+        <article class="step"><span class="step-number">1</span><h3>Copia la API URL</h3><p>En ProTimer, abre <strong>Network → OBS · Phone</strong> y copia el enlace API con su token actual.</p></article>
+        <article class="step"><span class="step-number">2</span><h3>Añade Generic HTTP</h3><p>En Companion, añade una conexión Generic HTTP y crea un botón con una acción HTTP GET.</p></article>
+        <article class="step"><span class="step-number">3</span><h3>Pega el comando</h3><p>Usa la URL copiada y elige el tipo de comando: Start, Reset, GO, pantalla en negro o ajuste de tiempo.</p></article>
+        <article class="step"><span class="step-number">4</span><h3>Ensaya</h3><p>Pulsa cada botón mirando ProTimer y confirma que el equipo del show sigue accesible en la LAN de producción.</p></article>
+      </div>
+      <div class="note warning"><strong>Mantén el token en privado:</strong> cualquiera con la URL de comando actual puede controlar el temporizador. No la pongas en capturas, QR para el público ni documentación pública.</div>
+    </div>
+  </section>
+
+  <section id="commands">
+    <div class="wrap detail">
+      <div class="detail-copy">
+        <h2>Botones útiles para un show en directo</h2>
+        <p>Una página pequeña cubre la mayoría de los flujos:</p>
+        <ul>
+          <li><code>start</code> — alterna Start/Pause</li>
+          <li><code>reset</code> — vuelve a la duración fijada</li>
+          <li><code>go</code> — inicia el siguiente cue de la escaleta</li>
+          <li><code>adjust&amp;value=60</code> — añade un minuto</li>
+          <li><code>adjust&amp;value=-10</code> — resta diez segundos</li>
+          <li><code>blackout</code> — oculta o recupera la salida al público</li>
+          <li><code>message&amp;value=WRAP%20UP</code> — envía un mensaje al ponente</li>
+        </ul>
+      </div>
+      <img src="../../screenshot-backstage.png" width="1280" height="688" loading="lazy" alt="Escaleta y estado backstage de ProTimer controlados con botones GO">
+    </div>
+  </section>
+
+  <section id="module">
+    <div class="wrap">
+      <h2>Lo que añade el módulo propio</h2>
+      <p class="section-lead">El módulo acorta la configuración y hace más legibles los estados de los botones durante el show.</p>
+      <div class="grid-3">
+        <article class="card"><h3>Acciones listas</h3><p>Start/Pause, Reset, GO, pantalla en negro, duración y cambios de tiempo, texto en pantalla y mensajes al ponente sin montar cada URL a mano.</p></article>
+        <article class="card"><h3>Feedback en directo</h3><p>La conexión, el estado en marcha, los colores de aviso, el tiempo excedido, la pantalla en negro y los mensajes activos pueden cambiar el aspecto de los botones de Stream Deck.</p></article>
+        <article class="card"><h3>Variables del temporizador</h3><p>Los presets de botón pueden mostrar el tiempo en directo y los cues actual y siguiente. El paquete descargable v1.1.0 usa <code>$(protimer:time)</code>; la actualización preparada para el repositorio oficial usa <code>$(this:time)</code>, relativa a la conexión.</p></article>
+      </div>
+      <p class="section-lead"><a href="../../guides/es/bitfocus-companion-stage-timer.html">Abre la guía detallada de importación manual y primera página de botones →</a></p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap faq">
+      <h2>Preguntas frecuentes sobre Companion</h2>
+      <p class="section-lead">Qué funciona ya y qué sigue en revisión.</p>
+      <details open><summary>¿Puedo controlar ProTimer desde Stream Deck hoy?</summary><p>Sí. Importa el módulo empaquetado de ProTimer en Companion 4, o usa Generic HTTP y asigna a botones las URL de comando autenticadas de ProTimer.</p></details>
+      <details><summary>¿Está el módulo en el catálogo de Companion?</summary><p>Todavía no. La importación manual del paquete ya funciona. El repositorio oficial de Bitfocus está solicitado y la inclusión en el catálogo será un paso posterior.</p></details>
+      <details><summary>¿Qué versión de Companion es compatible?</summary><p>La versión empaquetada funciona con Companion 4. La actualización preparada para el repositorio oficial apunta a Companion 4.3 o posterior, Node 22 y la API de módulos de Companion 2.0.</p></details>
+      <details><summary>¿Por qué dejaron de funcionar mis botones tras reiniciar ProTimer?</summary><p>El token de seguridad cambia cada vez que se abre ProTimer. Los botones Generic HTTP necesitan la nueva API URL. El módulo propio lee el host, el puerto y el token de su configuración de conexión.</p></details>
+    </div>
+  </section>
+
+  <section id="next">
+    <div class="wrap">
+      <h2>Completa la configuración del escenario</h2>
+      <p class="section-lead">Conecta los controles del operador a una salida clara para el público.</p>
+      <div class="grid-2 next-guides">
+        <a href="../../free-stage-timer/es/"><h3>Consigue el temporizador</h3><p>Instala ProTimer en Windows o en un Mac con Apple Silicon y crea la primera cuenta atrás.</p><span>Abrir la guía del temporizador →</span></a>
+        <a href="../../obs-stage-timer/es/"><h3>Añade el temporizador a OBS</h3><p>Usa la página aparte de solo lectura como fuente de navegador transparente sobre la escena de programa.</p><span>Abrir la guía de OBS →</span></a>
+      </div>
+      <div class="cta"><a class="button primary" href="../../download/">Consigue los instaladores oficiales</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../../es/">Inicio de ProTimer</a> · <a href="../../free-stage-timer/es/">Temporizador de escenario</a> · <a href="../../obs-stage-timer/es/">Guía de OBS</a> · <a href="https://github.com/srdjankotarlic/companion-module-protimer">Código del módulo</a></p>
+    <p>El código es libre bajo MIT. Los instaladores oficiales están en la página de descarga. © 2026 Srdjan Kotarlic.</p>
+  </div>
+</footer>
+</body>
+</html>
