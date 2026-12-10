@@ -27,5 +27,6 @@
   "bd6ebb992a": "라이브 제작을 위한 다른 도구",
   "26dab9d9c1": "<a href=\"{{0}}\">PPTBridge SK</a>: 발표자 보기와 함께 OBS에서 PowerPoint 및 PDF 슬라이드 표시.",
   "4febf9cf01": "<a href=\"{{0}}\">ProTimer</a>: 발표자용 컨피던스 모니터와 OBS 오버레이를 갖춘 무대 타이머.",
-  "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: PowerPoint 및 PDF용 무료 큐 데스크."
+  "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: PowerPoint 및 PDF용 무료 큐 데스크.",
+  "7ab551270c": "개발자: <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a> (라이브 프로덕션 도구 독립 개발자)"
 }

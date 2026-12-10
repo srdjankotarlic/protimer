@@ -27,5 +27,6 @@
   "bd6ebb992a": "Altri strumenti per la produzione live",
   "26dab9d9c1": "<a href=\"{{0}}\">PPTBridge SK</a>: slide PowerPoint e PDF in OBS con vista relatore.",
   "4febf9cf01": "<a href=\"{{0}}\">ProTimer</a>: timer da palco con monitor per il relatore e overlay per OBS.",
-  "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: postazione di cue gratuita per PowerPoint e PDF."
+  "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: postazione di cue gratuita per PowerPoint e PDF.",
+  "7ab551270c": "Di <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, sviluppatore indipendente di strumenti per la produzione live"
 }
