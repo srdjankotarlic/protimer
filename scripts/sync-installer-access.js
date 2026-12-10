@@ -1,5 +1,7 @@
 'use strict';
 const {readFile,writeFile}=require('node:fs/promises');
+// GitHub Sponsors one-time tier "ProTimer — $1 once" that sells the official installers.
+const OFFER_TIER='692198';
 
 function publicOffer(html){
   if(typeof html!=='string'||html.length>4*1024*1024||!html.includes('srdjankotarlic')||
@@ -7,8 +9,8 @@ function publicOffer(html){
     throw new Error('Cannot confirm public sponsorship status');
   // The anonymous official tier card links to login with this exact checkout destination.
   // A repository GITHUB_TOKEN cannot query personal Sponsors data through GraphQL.
-  const link=/(?:tier_id=690013(?:[&"']|&amp;)|tier_id%3[Dd]690013(?:%26|["']))/.test(html);
-  const description=html.includes('ProTimer desktop download');
+  const link=new RegExp(`(?:tier_id=${OFFER_TIER}(?:[&"']|&amp;)|tier_id%3[Dd]${OFFER_TIER}(?:%26|["']))`).test(html);
+  const description=/<p>ProTimer — [^<]*Official downloads\./.test(html);
   if(link!==description)throw new Error('Public sponsorship page format changed');
   return link;
 }
@@ -78,7 +80,7 @@ async function run({apply=false,fetchImpl=fetch}={}) {
   }
   const path = 'docs/download/index.html';
   const checkout = await readFile(path, 'utf8');
-  if (!checkout.includes('sponsorships?tier_id=690013')) {
+  if (!checkout.includes(`sponsorships?tier_id=${OFFER_TIER}`)) {
     console.log('This page uses a different checkout. No changes.');
     return;
   }
