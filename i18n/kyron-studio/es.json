@@ -23,5 +23,9 @@
   "534ca7f2f2": "Kyron Studio",
   "89b86ab0e6": "Idioma",
   "3ad916144f": "Editor de Kyron Studio con controles de texto, vista previa transparente en vivo y diseños de rótulos",
-  "f15660c92a": "Descargar la vista previa en vídeo"
+  "f15660c92a": "Descargar la vista previa en vídeo",
+  "bd6ebb992a": "Más herramientas para producción en vivo",
+  "26dab9d9c1": "<a href=\"{{0}}\">PPTBridge SK</a>: diapositivas de PowerPoint y PDF en OBS con vista del presentador.",
+  "4febf9cf01": "<a href=\"{{0}}\">ProTimer</a>: temporizador de escenario con monitor para el orador y overlay para OBS.",
+  "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: mesa de cues gratuita para PowerPoint y PDF."
 }

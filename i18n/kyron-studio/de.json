@@ -23,5 +23,9 @@
   "534ca7f2f2": "Kyron Studio",
   "89b86ab0e6": "Sprache",
   "3ad916144f": "Kyron-Studio-Editor mit Texteinstellungen, transparenter Live-Vorschau und Laufschrift-Designs",
-  "f15660c92a": "Video-Vorschau herunterladen"
+  "f15660c92a": "Video-Vorschau herunterladen",
+  "bd6ebb992a": "Weitere Tools für Live-Produktionen",
+  "26dab9d9c1": "<a href=\"{{0}}\">PPTBridge SK</a>: PowerPoint- und PDF-Folien in OBS mit Referentenansicht.",
+  "4febf9cf01": "<a href=\"{{0}}\">ProTimer</a>: Bühnentimer mit Sprechermonitor und OBS-Overlay.",
+  "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: kostenloses Cue-Pult für PowerPoint und PDF."
 }
