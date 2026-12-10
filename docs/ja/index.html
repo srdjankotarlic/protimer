@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="8XQrjWTrPu_H5qRAX91drrvps-Gkw1Ywux-kTV5GHx0">
+
+<!-- ===== SEO ===== -->
+<title>ProTimer ライブイベント用ステージタイマー | Mac・Windows 対応</title>
+<meta name="description" content="最大 3 つのステージタイマーをひとつのアプリで。各ディスプレイや OBS に送り、Stream Deck XL で進行を操作できます。Windows 版と Mac 版のインストーラーは買い切り $1。">
+<link rel="canonical" href="https://srdjankotarlic.github.io/protimer/ja/">
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/fr/">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/pt-br/">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/ja/">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/">
+  <!-- /i18n:hreflang -->
+<link rel="sitemap" type="application/xml" href="https://srdjankotarlic.github.io/protimer/sitemap.xml">
+<meta name="author" content="Srdjan Kotarlic">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="theme-color" content="#0a0c10">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+
+<!-- Open Graph / social -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProTimer">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="ProTimer ライブイベント用ステージタイマー">
+<meta property="og:description" content="登壇者用カウントダウン、プロジェクター、返しモニター、OBS、スマートフォン、進行表をひとつのアプリで。Mac と Windows に対応。">
+<meta property="og:url" content="https://srdjankotarlic.github.io/protimer/ja/">
+<meta property="og:image" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
+<meta property="og:image:secure_url" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1120">
+<meta property="og:image:height" content="968">
+<meta property="og:image:alt" content="ProTimer のステージタイマーとライブイベント進行表">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ProTimer ライブイベント用ステージタイマー">
+<meta name="twitter:description" content="ステージタイマー、観客用ディスプレイ、OBS、Stream Deck XL に対応。Windows 版と Mac 版の公式インストーラーは買い切り $1。">
+<meta name="twitter:image" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
+
+<link rel="icon" type="image/png" sizes="192x192" href="../favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+
+<!-- Structured data: page, primary image and author -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://srdjankotarlic.github.io/protimer/#webpage",
+      "url": "https://srdjankotarlic.github.io/protimer/",
+      "name": "ProTimer ライブイベント用ステージタイマー | Mac・Windows 対応",
+      "description": "最大 3 つのステージタイマーをひとつのアプリで。各ディスプレイや OBS に送り、Stream Deck XL で進行を操作できます。Windows 版と Mac 版のインストーラーは買い切り $1。",
+      "inLanguage": "ja",
+      "dateModified": "2026-09-12",
+      "primaryImageOfPage": {
+        "@id": "https://srdjankotarlic.github.io/protimer/#primaryimage"
+      },
+      "video": {
+        "@id": "https://srdjankotarlic.github.io/protimer/#demo-video"
+      },
+      "author": {
+        "@id": "https://srdjankotarlic.github.io/protimer/#author"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://srdjankotarlic.github.io/protimer/#primaryimage",
+      "url": "https://srdjankotarlic.github.io/protimer/screenshot-control.png",
+      "contentUrl": "https://srdjankotarlic.github.io/protimer/screenshot-control.png",
+      "width": 1120,
+      "height": 968,
+      "caption": "ライブイベントの時間管理に使う ProTimer のコントロール画面"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://srdjankotarlic.github.io/protimer/#demo-video",
+      "name": "ProTimer 2.1 stage timer demo",
+      "description": "ProTimer の観客向けカウントダウン、警告色、NOW / NEXT 表示を紹介する 12 秒のデモ。",
+      "thumbnailUrl": [
+        "https://srdjankotarlic.github.io/protimer/screenshot-output.png"
+      ],
+      "uploadDate": "2026-08-27T00:00:00+02:00",
+      "duration": "PT12S",
+      "contentUrl": "https://srdjankotarlic.github.io/protimer/demo.mp4",
+      "inLanguage": "ja",
+      "isFamilyFriendly": true
+    },
+    {
+      "@type": "Person",
+      "@id": "https://srdjankotarlic.github.io/protimer/#author",
+      "name": "Srdjan Kotarlic",
+      "url": "https://github.com/srdjankotarlic",
+      "sameAs": [
+        "https://github.com/srdjankotarlic",
+        "https://www.linkedin.com/in/srdjan-kotarlic-82904012b/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://srdjankotarlic.github.io/protimer/#software",
+      "name": "ProTimer",
+      "url": "https://srdjankotarlic.github.io/protimer/",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Stage timer",
+      "operatingSystem": "Windows 10, Windows 11, macOS (Apple Silicon)",
+      "softwareVersion": "2.8.2",
+      "description": "ライブイベント、OBS、プロジェクター、スマートフォン向けのオープンソースのステージタイマー兼スピーカー用カウントダウン。",
+      "downloadUrl": "https://srdjankotarlic.github.io/protimer/download/",
+      "license": "https://github.com/srdjankotarlic/protimer/blob/main/LICENSE",
+      "author": {
+        "@id": "https://srdjankotarlic.github.io/protimer/#author"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "1",
+        "priceCurrency": "USD",
+        "url": "https://srdjankotarlic.github.io/protimer/download/"
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{ --bg:#0a0c10; --panel:#13161c; --panel2:#1a1f28; --border:#222a36;
+    --text:#e8edf3; --dim:#9aa6b2; --accent:#3fb950; --accent2:#238636; --blue:#4493f8; }
+  *{box-sizing:border-box; margin:0;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--bg); color:var(--text); line-height:1.6;
+    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;}
+  a{color:var(--accent); text-decoration:none;}
+  .wrap{width:100%; max-width:1120px; margin:0 auto; padding:0 24px;}
+  .skip-link{position:fixed; left:16px; top:12px; z-index:100; padding:10px 14px; border-radius:9px;
+    color:#fff; background:var(--accent2); font-weight:700; transform:translateY(-160%);}
+  .skip-link:focus{transform:translateY(0);}
+  .btn{display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:12px 24px;
+    border-radius:12px; font-weight:750; font-size:16px; border:1px solid var(--border); color:var(--text);
+    background:var(--panel2); transition:transform .1s, border-color .15s, background .15s;}
+  .btn:hover{border-color:var(--dim); transform:translateY(-1px);}
+  .btn.primary{background:var(--accent2); border-color:var(--accent2); color:#fff;}
+  .btn.primary:hover{background:#1f762f; border-color:#1f762f;}
+  a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(--blue); outline-offset:3px; border-radius:8px;}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.btn{transition:none;}}
+
+  header{border-bottom:1px solid var(--border); position:sticky; top:0; background:rgba(10,12,16,.85); backdrop-filter:blur(10px); z-index:10;}
+  .nav{display:flex; align-items:center; gap:14px; height:62px;}
+  .brand{display:flex; flex:none; align-items:center; gap:10px; font-weight:800; letter-spacing:1px; font-size:18px;}
+  .brand img{width:30px; height:30px; border-radius:7px;}
+  .brand,.brand:hover{color:var(--text);}
+  .brand b{color:var(--accent); font-weight:inherit;}
+  .nav .grow{flex:1; min-width:0;}
+  .nav a.lnk{color:var(--dim); font-weight:600; font-size:14px;}
+  .nav a.lnk:hover{color:var(--text);}
+  .mobile-nav{display:none; position:relative;}
+  .mobile-nav summary{display:flex; align-items:center; justify-content:center; min-height:42px; padding:8px 11px;
+    border:1px solid var(--border); border-radius:10px; color:var(--text); background:var(--panel2);
+    cursor:pointer; font-size:14px; font-weight:700; list-style:none;}
+  .mobile-nav summary::-webkit-details-marker{display:none;}
+  .mobile-nav summary::after{content:"▾"; margin-left:7px; color:var(--dim); font-size:11px;}
+  .mobile-nav[open] summary::after{content:"▴";}
+  .mobile-nav-panel{position:absolute; left:50%; top:calc(100% + 10px); width:min(220px,calc(100vw - 28px)); padding:8px;
+    transform:translateX(-50%);
+    border:1px solid var(--border); border-radius:12px; background:#11151b; box-shadow:0 18px 40px rgba(0,0,0,.45);}
+  .mobile-nav-panel a{display:block; padding:10px 12px; border-radius:8px; color:var(--text); font-weight:650;}
+  .mobile-nav-panel a:hover{background:var(--panel2);}
+  .download-label-short{display:none;}
+  @media(max-width:900px){ .nav a.lnk{display:none;} .mobile-nav{display:block;} }
+
+  .hero{text-align:center; padding:72px 0 46px;}
+  .version-pill{display:inline-flex; align-items:center; gap:8px; padding:6px 12px; margin-bottom:18px;
+    border:1px solid rgba(63,185,80,.45); border-radius:999px; color:#79d88a; background:rgba(35,134,54,.14);
+    font-size:13px; font-weight:800; letter-spacing:.3px;}
+  .hero h1{font-size:clamp(34px,5.2vw,56px); line-height:1.08; font-weight:820; letter-spacing:-1px;}
+  .hero h1 b{color:var(--accent);}
+  .hero p.sub{color:var(--dim); font-size:clamp(16px,2.4vw,20px); max-width:680px; margin:16px auto 0;}
+  .cta{display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin:28px 0 10px;}
+  .hero small{display:block; color:var(--dim); font-size:14px; margin-top:12px;}
+  .security-note{max-width:760px; margin:20px auto 0; padding:14px 16px; border:1px solid #4a3f24;
+    border-radius:12px; color:#d6c9a8; background:#17150f; font-size:13.5px; text-align:left;}
+  .shot{margin:36px auto 0; max-width:920px; border:1px solid #2b3442; border-radius:18px; overflow:hidden;
+    background:#000; box-shadow:0 26px 80px rgba(0,0,0,.52);}
+  .shot img,.shot video{display:block; width:100%; max-width:100%; min-width:0; height:auto; aspect-ratio:16/9; object-fit:contain; background:#000;}
+
+  section{padding:54px 0; border-top:1px solid var(--border);}
+  section[id]{scroll-margin-top:74px;}
+  #first-launch{scroll-margin-top:74px;}
+  h2{font-size:clamp(24px,4vw,34px); font-weight:800; letter-spacing:-.3px; margin-bottom:8px; text-align:center;}
+  .lead{color:var(--dim); text-align:center; max-width:640px; margin:0 auto 34px;}
+  .grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px;}
+  @media(max-width:820px){ .grid{grid-template-columns:1fr 1fr;} }
+  @media(max-width:520px){ .grid{grid-template-columns:1fr;} }
+  .card{background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:20px;}
+  .card .ic{display:inline-block; padding:3px 8px; border-radius:999px; color:#79d88a; background:rgba(35,134,54,.16);
+    font-size:11px; font-weight:800; letter-spacing:.8px; text-transform:uppercase;}
+  .card h3{font-size:17px; margin:10px 0 6px;}
+  .card p{color:var(--dim); font-size:14.5px;}
+  .card p a,.guide-card a{font-weight:750;}
+
+  .guide-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px;}
+  .guide-card{display:flex; flex-direction:column; min-height:220px; padding:22px; border:1px solid var(--border);
+    border-radius:16px; color:var(--text); background:linear-gradient(145deg,#141922,#101318);}
+  .guide-card:hover{border-color:rgba(63,185,80,.62); transform:translateY(-2px);}
+  .guide-card .eyebrow{color:#79d88a; font-size:12px; font-weight:850; letter-spacing:.9px; text-transform:uppercase;}
+  .guide-card h3{margin:12px 0 8px; font-size:20px;}
+  .guide-card p{color:var(--dim); font-size:14.5px;}
+  .guide-card .guide-cta{margin-top:auto; padding-top:18px; color:#79d88a; font-weight:800;}
+  @media(max-width:760px){.guide-grid{grid-template-columns:1fr;}}
+
+  .trust-strip{display:flex; align-items:center; justify-content:center; gap:10px 22px; flex-wrap:wrap;
+    margin-top:18px; padding:16px 20px; border:1px solid rgba(63,185,80,.28); border-radius:14px;
+    color:#b6c2cf; background:rgba(35,134,54,.08); font-size:14px; font-weight:650; list-style:none;}
+  .trust-strip strong{color:#8be39a;}
+
+  .showcase-stack{display:grid; gap:20px;}
+  .showcase-card{display:grid; grid-template-columns:minmax(0,1.22fr) minmax(280px,.78fr); gap:clamp(28px,4vw,52px);
+    align-items:center; padding:24px; border:1px solid var(--border); border-radius:20px;
+    background:linear-gradient(145deg,#11151b,#0d1015); box-shadow:0 18px 50px rgba(0,0,0,.18);}
+  .showcase-card.reverse{grid-template-columns:minmax(280px,.78fr) minmax(0,1.22fr);}
+  .showcase-media{display:block; min-width:0;}
+  .showcase-media img{display:block; width:100%; height:auto; object-fit:contain; border:1px solid #2b3442;
+    border-radius:14px; background:#000; box-shadow:0 16px 34px rgba(0,0,0,.28);}
+  .showcase-copy{padding:10px 6px;}
+  .showcase-copy .eyebrow{display:block; margin-bottom:10px; color:#79d88a; font-size:12px; font-weight:850;
+    letter-spacing:1px; text-transform:uppercase;}
+  .showcase-copy h3{font-size:clamp(21px,2.5vw,27px); line-height:1.25; margin-bottom:10px;}
+  .showcase-copy p{color:var(--dim); font-size:15.5px;}
+
+  .new-grid,.step-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px;}
+  .new-card,.step-card{background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:20px;}
+  .new-card h3{margin-bottom:6px; color:var(--text); font-size:16px; line-height:1.35;}
+  .new-card p,.step-card p{color:var(--dim); font-size:14px;}
+  .new-kicker{display:inline-block; color:#79d88a; font-size:12px; font-weight:800; letter-spacing:.8px; margin-bottom:9px;}
+  .step-num{display:grid; place-items:center; width:30px; height:30px; margin-bottom:12px; border-radius:9px;
+    color:#fff; background:var(--accent2); font-weight:800;}
+  .step-card h3{font-size:16px; margin-bottom:6px;}
+  .file-name{display:block; margin:10px 0 16px; color:#c9d1d9; font:600 12px ui-monospace,SFMono-Regular,Consolas,monospace; overflow-wrap:anywhere;}
+  .recommended{display:inline-block; margin-left:7px; padding:2px 7px; border-radius:999px; color:#9be9a8;
+    background:rgba(35,134,54,.18); font-size:11px; font-weight:800; vertical-align:middle;}
+  @media(max-width:900px){.new-grid,.step-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:520px){.new-grid,.step-grid{grid-template-columns:1fr;}}
+
+  .faq details{background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:4px 18px; margin-bottom:10px;}
+  .faq .wrap{max-width:760px;}
+  .faq summary{cursor:pointer; font-weight:700; padding:14px 0; list-style:none;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+"; float:right; color:var(--dim);}
+  .faq details[open] summary::after{content:"–";}
+  .faq p{color:var(--dim); padding:0 0 16px;}
+
+  footer{border-top:1px solid var(--border); padding:34px 0 50px; color:var(--dim); font-size:14px; text-align:center;}
+  footer a{color:var(--dim);} footer a:hover{color:var(--text);}
+  .dl-row{display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin:30px 0 6px;}
+  .download-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; max-width:860px; margin:28px auto 0; text-align:left;}
+  .download-card{background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:22px;}
+  .download-card h3{font-size:20px; margin-bottom:4px;}
+  .download-card p{color:var(--dim); font-size:14px; margin-bottom:18px;}
+  .download-card .btn{width:100%; text-align:center;}
+  .download-note{max-width:760px; margin:18px auto 0; color:var(--dim); font-size:14px;}
+  .download-note a{color:#79d88a; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px;}
+  #download{text-align:center;}
+  @media(max-width:680px){.download-grid{grid-template-columns:1fr;}}
+
+  @media(max-width:760px){
+    .showcase-card,.showcase-card.reverse{grid-template-columns:1fr; gap:18px; padding:18px;}
+    .showcase-media{order:1;}
+    .showcase-copy{order:2; padding:4px 2px 2px;}
+  }
+  @media(max-width:520px){
+    .wrap{padding-inline:16px;}
+    .hero{padding:54px 0 36px;}
+    .hero h1{font-size:clamp(32px,10vw,42px);}
+    .cta{gap:10px; margin-top:24px;}
+    .cta .btn{width:100%;}
+    .shot{margin-top:28px; border-radius:14px;}
+    section{padding:44px 0;}
+    .nav{gap:8px;}
+    .brand-word{display:none;}
+    header .btn{min-height:42px; padding:9px 13px; font-size:14px;}
+    .download-label-full{display:none;}
+    .download-label-short{display:inline;}
+  }
+  @media(max-width:360px){
+    .wrap{padding-inline:14px;}
+    .brand{gap:7px;}
+    .brand img{width:28px; height:28px;}
+  }
+</style>
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.nav .i18n-lang{flex-shrink:0}
+.nav .i18n-lang>summary{padding:7px 10px;font-size:14px}
+@media(max-width:560px){.nav .i18n-lang>summary{padding:6px 8px;font-size:0;gap:0}.nav .i18n-lang>summary svg{width:16px;height:16px}}
+.nav a.lnk,.nav .btn{white-space:nowrap}
+@media(max-width:1240px){.nav a.lnk{display:none}.mobile-nav{display:block}}
+</style>
+<!-- /i18n:style -->
+</head>
+<body id="top">
+<a class="skip-link" href="#main-content">本文へスキップ</a>
+<aside aria-label="インストーラーの料金" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="../download/">Windows + Mac 公式インストーラーと Stream Deck プラグイン<span> · 買い切り $1</span></a> · <a style="color:inherit" href="../kyron-studio/ja/">Kyron Studio を購入</a></aside>
+
+<header>
+  <nav class="wrap nav" aria-label="メインナビゲーション">
+    <a class="brand" href="#top" aria-label="ProTimer ホーム"><img src="../favicon.png" alt="" width="30" height="30"><span class="brand-word">PRO<b>TIMER</b></span></a>
+    <div class="grow"></div>
+    <a class="lnk" href="#start">クイックスタート</a>
+    <a class="lnk" href="#new">2.8.2 の新機能</a>
+    <a class="lnk" href="#features">機能</a>
+    <a class="lnk" href="../guides/">ガイド</a>
+    <a class="lnk" href="#faq">よくある質問</a>
+    <a class="lnk" href="https://github.com/srdjankotarlic/protimer/blob/main/README.sr.md" lang="sr">Srpski</a>
+    <a class="lnk" href="https://github.com/srdjankotarlic/protimer">GitHub</a>
+    <details class="mobile-nav">
+      <summary>メニュー</summary>
+      <div class="mobile-nav-panel">
+        <a href="#start">クイックスタート</a>
+        <a href="#new">2.8.2 の新機能</a>
+        <a href="#features">機能</a>
+        <a href="../guides/">ガイド</a>
+        <a href="#faq">よくある質問</a>
+        <a href="https://github.com/srdjankotarlic/protimer/blob/main/README.sr.md" lang="sr">セルビア語ガイド</a>
+        <a href="https://github.com/srdjankotarlic/protimer">GitHub</a>
+      </div>
+    </details>
+<!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>日本語</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="./" aria-current="page">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher -->
+    <a class="btn primary" href="#download"><span class="download-label-full">インストーラーを入手</span><span class="download-label-short">ダウンロード</span></a>
+  </nav>
+</header>
+
+<main id="main-content">
+  <div class="wrap hero">
+    <div class="version-pill">PROTIMER 2.8.2 · 最新リリース</div>
+    <h1><b>ProTimer</b> でショーを時間どおりに</h1>
+    <p class="sub">登壇者にひと目でわかるカウントダウンを。最大 3 つのタイマーをそれぞれ好きなディスプレイに送り、進行表、OBS オーバーレイ、Stream Deck での操作もひとつのアプリにまとめます。</p>
+    <div class="cta">
+      <a class="btn primary" href="../download/">ProTimer を入手<span> · 買い切り $1</span></a>
+      <a class="btn" href="#start">使い方を見る</a>
+    </div>
+    <small>Windows x64 · Apple Silicon Mac · Stream Deck XL 対応</small>
+    <small>PPTBridge SK、Kyron Studio、Stream Deck プラグインは別売りです。</small>
+    <small><a href="#first-launch">未署名ビルドを初めて起動するときのヘルプ</a></small>
+    <small><a href="https://alternativeto.net/software/protimer/about/">AlternativeTo で ProTimer を見る</a></small>
+    <div class="shot"><video id="demo" src="../demo.mp4" poster="../screenshot-output.png" width="1280" height="720" aria-label="黄色から赤に変わるカウントダウンと NOW / NEXT バーを表示した ProTimer のステージ画面" muted loop playsinline controls preload="metadata"></video></div>
+  </div>
+
+  <section id="start">
+    <div class="wrap">
+      <h2>60 秒で使い始められます</h2>
+      <p class="lead">インストーラーをダウンロードしてアプリを開けば、観客の前にクリーンなタイマーを表示できます。</p>
+      <div class="step-grid">
+        <article class="step-card"><span class="step-num">1</span><h3>インストール</h3><p>ProTimer を入手し、Windows 用セットアップか Apple Silicon Mac 用の DMG を選びます。</p></article>
+        <article class="step-card"><span class="step-num">2</span><h3>時間を設定</h3><p>Duration を開き、HH:MM:SS を入力するか分単位のプリセットを選んで START を押します。</p></article>
+        <article class="step-card"><span class="step-num">3</span><h3>準備ができたら送出</h3><p>起動時に開くのはコントロール画面だけです。準備ができたらモニターを選び、「Send to screen」をクリックします。</p></article>
+        <article class="step-card"><span class="step-num">4</span><h3>QR コードで共有</h3><p>閲覧専用の Timer または Backstage の QR コードを表示すれば、観客がスマートフォンで確認できます。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="new">
+    <div class="wrap">
+      <h2>ProTimer 2.8.2 の新機能</h2>
+      <p class="lead">最大 3 つの独立したタイマーを、すべての観客用ディスプレイで秒単位まで同期して表示します。</p>
+      <div class="new-grid">
+        <article class="new-card"><span class="new-kicker">ディスプレイ割り当て</span><h3>どのタイマーもどの画面にも</h3><p>拡張ディスプレイごとに、タイマーを 1 つ、2 つ、または 3 つすべて送れます。カウントダウン、ストップウォッチ、時計をそれぞれ独立して使えます。</p></article>
+        <article class="new-card"><span class="new-kicker">HDMI キーイング</span><h3>数字だけをオンエアに</h3><p>黒・緑・青の背景に白い数字を出力し、Roland や ATEM のスイッチャーでルミナンスキーやクロマキーを使えます。</p></article>
+        <article class="new-card"><span class="new-kicker">数字のフォント</span><h3>ショーに合わせて選べる 10 のスタイル</h3><p>定番のデフォルト、Pixel、Cyber、ほか 7 種類のフォントから選べます。選んだスタイルは観客用出力に反映されます。</p></article>
+        <article class="new-card"><span class="new-kicker">STREAM DECK 対応</span><h3>コントロール画面から Stream Deck XL を接続</h3><p>ProTimer から付属のプラグインインストーラーを開き、Elgato で確認して、接続されたら編集可能な XL プロファイルを有効にします。</p></article>
+      </div>
+      <p class="lead"><a href="https://github.com/srdjankotarlic/protimer/blob/main/docs/MULTI-DISPLAY-KEYING.md">ディスプレイの割り当てとキーイング · EN/SR →</a> · <a href="https://github.com/srdjankotarlic/protimer/blob/main/docs/STREAM-DECK.md">Stream Deck のセットアップ →</a></p>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>ショーに本当に必要なものをすべて</h2>
+      <p class="lead">実際のライブ制作の現場から生まれました。ありきたりのカウントダウンアプリではありません。</p>
+      <div class="grid">
+        <article class="card"><div class="ic">タイマー</div><h3>カウントダウン、ストップウォッチ、時計</h3><p>さらに「指定時刻までのカウントダウン」、警告色（白 → 黄 → 赤）、ゼロで点滅するオーバータイム表示にも対応。</p></article>
+        <article class="card"><div class="ic">OBS</div><h3>OBS オーバーレイ · OBS 経由の NDI</h3><p>映像の上に重ねる透明なブラウザソースのカウントダウン。OBS 経由で NDI にも送れます。<a href="../obs-stage-timer/">OBS ガイドを開く →</a></p></article>
+        <article class="card"><div class="ic">スマホ</div><h3>スマホでリモート操作と QR</h3><p>Wi-Fi 経由でタイマーを操作したり、ステージ出力に読み取り用の QR コードを表示したり、スマートフォンの時計のずれがない時刻同期済みの公開リンクを共有したりできます。</p></article>
+        <article class="card"><div class="ic">画面</div><h3>どの画面にも送出</h3><p>枠のないクリーンな出力をマウスで移動・リサイズし、コントロール画面から全画面にしたり、グリッドの指定セルに配置したりできます。</p></article>
+        <article class="card"><div class="ic">コントロール</div><h3>Stream Deck · OSC · API</h3><p>付属の Companion モジュールを読み込むか、Generic HTTP ボタンを作るか、QLab や TouchOSC から OSC を使えます。<a href="../companion-stage-timer/">Companion ガイドを開く →</a></p></article>
+        <article class="card"><div class="ic">進行表</div><h3>進行表とバックステージビュー</h3><p>NOW / NEXT、予定時刻、「時間どおりか」を示す押し・巻き表示付きの進行表。</p></article>
+      </div>
+      <ul class="trust-strip" aria-label="ProTimer の特長">
+        <li><strong>MIT ライセンスのソース</strong></li><li>オープンソース</li><li>サブスク不要</li><li>透かしなし</li><li>アプリは英語とセルビア語</li><li>低遅延</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="solutions">
+    <div class="wrap">
+      <h2>必要なセットアップを選ぶ</h2>
+      <p class="lead">ProTimer のダウンロード、OBS への追加、Bitfocus Companion での操作に絞ったガイド。</p>
+      <div class="guide-grid">
+        <a class="guide-card" href="../free-stage-timer/"><span class="eyebrow">ダウンロード</span><h3>ステージタイマー</h3><p>含まれるもの、選ぶべきインストーラー、約 1 分で登壇者用カウントダウンをステージ画面に出す方法。</p><span class="guide-cta">タイマーのガイドを開く →</span></a>
+        <a class="guide-card" href="../obs-stage-timer/"><span class="eyebrow">配信</span><h3>OBS 用ステージタイマー</h3><p>閲覧専用タイマーをブラウザソースとして追加し、背景を透明にして、操作画面を配信映像に映さないようにします。</p><span class="guide-cta">OBS ガイドを開く →</span></a>
+        <a class="guide-card" href="../companion-stage-timer/"><span class="eyebrow">Stream Deck</span><h3>Companion 用ステージタイマー</h3><p>付属モジュールを読み込んでアクションとライブフィードバックを使うか、Generic HTTP で Start、Reset、GO、時間調整のボタンを作ります。</p><span class="guide-cta">Companion ガイドを開く →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens">
+    <div class="wrap">
+      <h2>ひとつのタイマーを、すべての画面に。</h2>
+      <p class="lead">オペレーター用の見やすい画面、観客用のクリーンな出力、スタッフで共有する進行表。</p>
+      <div class="showcase-stack">
+        <article class="showcase-card">
+          <a class="showcase-media" href="../screenshot-backstage.png" aria-label="ProTimer のバックステージ画面のスクリーンショットを原寸で開く">
+            <img src="../screenshot-backstage.png" width="1280" height="688" alt="NOW、NEXT、スケジュール、押し・巻きの状態を表示する ProTimer のバックステージ進行表" loading="lazy">
+          </a>
+          <div class="showcase-copy">
+            <span class="eyebrow">バックステージ</span>
+            <h3>スタッフ全員で共有できるわかりやすい進行表</h3>
+            <p>どの画面やスマートフォンにも進行表を表示できます。いま進行中のもの、次に来るもの、予定時刻、そしてショーが予定より早く終わるか遅れるかがわかります。</p>
+          </div>
+        </article>
+
+        <article class="showcase-card reverse">
+          <div class="showcase-copy">
+            <span class="eyebrow">コントロール</span>
+            <h3>オペレーターに必要なものを 1 つのウィンドウに</h3>
+            <p>再生操作、時間、色、メッセージ、キューごとにスクロールできる進行表、OBS とスマートフォン用のリンク。プレビューは大きく中央に表示したまま、本番のステージ出力はどこにでも置けます。</p>
+          </div>
+          <a class="showcase-media" href="../screenshot-control.png" aria-label="ProTimer のコントロール画面のスクリーンショットを原寸で開く">
+            <img src="../screenshot-control.png" width="1120" height="968" alt="再生操作、時間、進行表、ネットワークリンクを備えた ProTimer のコントロール画面" loading="lazy">
+          </a>
+        </article>
+
+        <article class="showcase-card">
+          <a class="showcase-media" href="../screenshot-output.png" aria-label="ProTimer の観客用出力のスクリーンショットを原寸で開く">
+            <img src="../screenshot-output.png" width="1554" height="874" alt="大きく読みやすいカウントダウンを表示する、枠のない ProTimer のステージ出力" loading="lazy">
+          </a>
+          <div class="showcase-copy">
+            <span class="eyebrow">観客</span>
+            <h3>ウィンドウ枠のないクリーンなタイマー</h3>
+            <p>枠のない出力をマウスで移動・リサイズし、コントロール画面から全画面に切り替えます。閲覧専用の Timer または Backstage の QR コードを表示すれば、観客がスマートフォンで確認できます。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <h2>ライブイベントの実践ガイド</h2>
+      <p class="lead">必要なワークフローから始め、リハーサルではチェックリストや進行表のサンプルを使いましょう。ガイドは英語です。</p>
+      <div class="grid">
+        <article class="card"><div class="ic">OBS</div><h3><a href="../guides/obs-countdown-timer-phone-remote.html">スマホで操作する OBS カウントダウン</a></h3><p>透明なブラウザソースを追加し、会場のネットワークから操作します。</p></article>
+        <article class="card"><div class="ic">ステージ</div><h3><a href="../guides/conference-stage-timer-setup.html">カンファレンス用ステージタイマーの準備</a></h3><p>返しモニター、進行表、バックステージビュー、本番前チェックを準備します。</p></article>
+        <article class="card"><div class="ic">コントロール</div><h3><a href="../guides/bitfocus-companion-stage-timer.html">Bitfocus Companion と Stream Deck</a></h3><p>名前付きアクション、タイマーのライブフィードバック、または Generic HTTP による代替手段を使います。</p></article>
+        <article class="card"><div class="ic">登壇者</div><h3><a href="../guides/warning-colors-overtime-speaker-messages.html">警告、オーバータイム、メッセージ</a></h3><p>わかりやすいしきい値を決め、登壇者の気を散らさずに伝えます。</p></article>
+      </div>
+      <p class="lead" style="margin-top:18px"><a href="../guides/">すべてのガイドを見る</a> · <a href="https://github.com/srdjankotarlic/protimer/blob/main/templates/conference-rundown.csv">カンファレンス進行表のサンプルをダウンロード</a> · <a href="https://github.com/srdjankotarlic/protimer/blob/main/templates/OBS-BROWSER-SOURCE-CHECKLIST.md">OBS チェックリストを開く</a></p>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="wrap">
+      <h2>よくある質問</h2>
+      <p class="lead">インストール、OBS、スマホでのリモート操作、料金についてのよくある質問。</p>
+      <details open><summary>ProTimer はどうやって入手できますか？</summary><p>現在の料金とインストール手順は<a href="../download/">公式ダウンロードページ</a>をご覧ください。アプリはサブスクなしで使えます。ソースコードは MIT ライセンスで公開しています。</p></details>
+      <details><summary>OBS で使えますか？</summary><p>はい。ProTimer が提供する Web ページを、OBS の<strong>ブラウザソース</strong>として追加します。背景の透明化をオンにすれば、シーンの上にクリーンなカウントダウンを重ねられます。OBS 経由で NDI に送ることもできます。</p></details>
+      <details><summary>どのファイルをダウンロードすればいいですか？</summary><p>Apple Silicon Mac をお使いの方は DMG、Windows 10/11 x64 の方は Setup EXE を選んでください。自分でアプリをビルドする場合を除き、GitHub の「Source code」（ZIP または TAR.GZ）はダウンロードしないでください。</p></details>
+      <details><summary>スマートフォンから操作できますか？</summary><p>はい。同じ Wi-Fi にあるスマートフォンやタブレットから使えるリモート操作用 URL と、他の人が自分の画面でタイマーを開ける QR コードを用意しています。</p></details>
+      <details><summary>StageTimer、Ontime、CueTimer の代わりになりますか？</summary><p>カウントダウン、OBS オーバーレイ、スマホでのリモート操作という基本をカバーするオープンソースのステージタイマーです。ライブイベント、カンファレンス、教会、劇場、配信向けの、アカウント不要で軽量な選択肢です。</p></details>
+      <details><summary>Stream Deck で使えますか？</summary><p>はい。Bitfocus Companion に内蔵の Generic HTTP モジュールで、Start、Reset、GO、±時間などの基本操作をプラグインなしで行えます。専用の ProTimer モジュールを使うと、プリセット、変数、ライブフィードバックが加わります。Companion 4 で Modules → Import module package からインストールしてください。</p></details>
+      <details><summary>会場の Wi-Fi の外からも見られますか？</summary><p>はい。「Share Online」で一時的な公開 HTTPS の閲覧リンクを作成できます。これはベータ版のサードパーティ製トンネルのため、本番で重要な用途には LAN をおすすめします。リンクを知っている人は誰でもタイマーとバックステージの進行表（キューのメモを含む）を見られるので、機密情報は入れないでください。</p></details>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <h2>ProTimer を入手<span> · 買い切り $1</span></h2>
+      <p class="lead">Windows か Mac を選んでください。どちらのインストーラーにも Stream Deck XL のネイティブ操作が含まれています。</p>
+      <div class="download-grid">
+        <article class="download-card">
+          <h3>Windows <span class="recommended">WINDOWS におすすめ</span></h3>
+          <p>Windows 10 または 11 x64 用。Setup を実行し、インストーラーの指示に従ってください。</p>
+          <span class="file-name">ProTimer-Setup-2.8.2.exe</span>
+          <a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">Windows 版 ProTimer を入手</a>
+        </article>
+        <article class="download-card">
+          <h3>macOS</h3>
+          <p>M1 以降のチップを搭載した Apple Silicon Mac 用。DMG を開き、ProTimer をアプリケーションフォルダにドラッグします。</p>
+          <span class="file-name">ProTimer-2.8.2-arm64.dmg</span>
+          <a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">Mac 版 ProTimer を入手</a>
+        </article>
+      </div>
+      <p class="download-note"><a href="https://srdjankotarlic.github.io/protimer/download/">SHA-256 チェックサムを確認</a>。</p>
+      <div class="security-note" id="first-launch"><strong>未署名ビルドについて：</strong> Windows では SmartScreen が表示されることがあります。その場合は <strong>詳細情報 → 実行</strong>を選んでください。macOS では <strong>システム設定 → プライバシーとセキュリティ → このまま開く</strong>が必要な場合があります。ファイル名とダウンロード元がこのページと一致する場合にのみ続行してください。</div>
+      <div class="dl-row"><a class="btn" href="https://github.com/srdjankotarlic/protimer">GitHub でソースを見る</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    ライブ制作のために開発： <a href="https://github.com/srdjankotarlic" rel="me">Srdjan Kotarlic</a> ·
+    <a href="https://www.linkedin.com/in/srdjan-kotarlic-82904012b/" rel="me">LinkedIn</a> ·
+    <a href="https://github.com/srdjankotarlic/protimer">GitHub</a> ·
+    <a href="https://alternativeto.net/software/protimer/about/">AlternativeTo</a> ·
+    <a href="../press/">プレス・メディア</a> ·
+    <a href="../free-stage-timer/">ステージタイマー</a> ·
+    <a href="../obs-stage-timer/">OBS ガイド</a> ·
+    <a href="../companion-stage-timer/">Companion ガイド</a> ·
+    <a href="https://github.com/srdjankotarlic/protimer/blob/main/README.sr.md" lang="sr">Srpski</a> ·
+    <a href="https://github.com/srdjankotarlic/protimer/blob/main/SUPPORT.md">サポート</a> ·
+    <a href="https://github.com/srdjankotarlic/protimer/blob/main/LICENSE">MIT ライセンス</a><br><br>
+    ProTimer — ライブ制作、OBS、ライブイベントのためのステージタイマー。© 2026<br>
+    ライブイベントにはこちらも便利です： <a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/ja/">PPTBridge SK - OBS 用の PowerPoint・PDF ソース</a>.
+  </div>
+</footer>
+
+<script>
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const demo = document.getElementById('demo');
+    demo.removeAttribute('autoplay');
+    demo.pause();
+  }
+  document.querySelectorAll('.mobile-nav-panel a').forEach((link) => {
+    link.addEventListener('click', () => link.closest('details').removeAttribute('open'));
+  });
+</script>
+
+</body>
+</html>

@@ -45,6 +45,8 @@
     "smoke:free-layout": "electron . --smoke --free-layout-only",
     "smoke:timer-controls": "electron . --smoke --timer-controls-only",
     "check:public-docs": "node scripts/check-public-docs.js",
+    "check:i18n": "node scripts/i18n-pages.js check",
+    "i18n:build": "node scripts/i18n-pages.js build",
     "check:indexnow": "node scripts/submit-indexnow.js --dry-run",
     "check:packaging": "node scripts/check-packaging.js",
     "predist:mac": "npm run deck:build && npm run deck:package && node scripts/fetch-cloudflared.js mac",

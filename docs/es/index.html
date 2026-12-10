@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="8XQrjWTrPu_H5qRAX91drrvps-Gkw1Ywux-kTV5GHx0">
+
+<!-- ===== SEO ===== -->
+<title>ProTimer: temporizador de escenario para eventos en vivo | Mac y Windows</title>
+<meta name="description" content="Hasta tres temporizadores de escenario en una sola app: envíalos a tus pantallas u OBS y controla el evento con un Stream Deck XL. Los instaladores para Windows y Mac cuestan $1 en un único pago.">
+<link rel="canonical" href="https://srdjankotarlic.github.io/protimer/es/">
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/fr/">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/pt-br/">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/ja/">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/">
+  <!-- /i18n:hreflang -->
+<link rel="sitemap" type="application/xml" href="https://srdjankotarlic.github.io/protimer/sitemap.xml">
+<meta name="author" content="Srdjan Kotarlic">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="theme-color" content="#0a0c10">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+
+<!-- Open Graph / social -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProTimer">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="ProTimer: temporizador de escenario para eventos en vivo">
+<meta property="og:description" content="Una sola app para cuentas regresivas de oradores, proyectores, monitores de retorno, OBS, móviles y escaletas, en Mac y Windows.">
+<meta property="og:url" content="https://srdjankotarlic.github.io/protimer/es/">
+<meta property="og:image" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
+<meta property="og:image:secure_url" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1120">
+<meta property="og:image:height" content="968">
+<meta property="og:image:alt" content="Temporizador de escenario y escaleta de ProTimer para eventos en vivo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ProTimer: temporizador de escenario para eventos en vivo">
+<meta name="twitter:description" content="Temporizadores de escenario, pantallas para el público, OBS y Stream Deck XL. Los instaladores oficiales para Windows y Mac cuestan $1 en un único pago.">
+<meta name="twitter:image" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
+
+<link rel="icon" type="image/png" sizes="192x192" href="../favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+
+<!-- Structured data: page, primary image and author -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://srdjankotarlic.github.io/protimer/#webpage",
+      "url": "https://srdjankotarlic.github.io/protimer/",
+      "name": "ProTimer: temporizador de escenario para eventos en vivo | Mac y Windows",
+      "description": "Hasta tres temporizadores de escenario en una sola app: envíalos a tus pantallas u OBS y controla el evento con un Stream Deck XL. Los instaladores para Windows y Mac cuestan $1 en un único pago.",
+      "inLanguage": "es",
+      "dateModified": "2026-09-12",
+      "primaryImageOfPage": {
+        "@id": "https://srdjankotarlic.github.io/protimer/#primaryimage"
+      },
+      "video": {
+        "@id": "https://srdjankotarlic.github.io/protimer/#demo-video"
+      },
+      "author": {
+        "@id": "https://srdjankotarlic.github.io/protimer/#author"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://srdjankotarlic.github.io/protimer/#primaryimage",
+      "url": "https://srdjankotarlic.github.io/protimer/screenshot-control.png",
+      "contentUrl": "https://srdjankotarlic.github.io/protimer/screenshot-control.png",
+      "width": 1120,
+      "height": 968,
+      "caption": "Ventana de control de ProTimer para tiempos de escenario en eventos en vivo"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://srdjankotarlic.github.io/protimer/#demo-video",
+      "name": "ProTimer 2.1 stage timer demo",
+      "description": "Demo de 12 segundos con la cuenta regresiva de ProTimer para el público, colores de aviso e información de AHORA / SIGUIENTE.",
+      "thumbnailUrl": [
+        "https://srdjankotarlic.github.io/protimer/screenshot-output.png"
+      ],
+      "uploadDate": "2026-08-27T00:00:00+02:00",
+      "duration": "PT12S",
+      "contentUrl": "https://srdjankotarlic.github.io/protimer/demo.mp4",
+      "inLanguage": "es",
+      "isFamilyFriendly": true
+    },
+    {
+      "@type": "Person",
+      "@id": "https://srdjankotarlic.github.io/protimer/#author",
+      "name": "Srdjan Kotarlic",
+      "url": "https://github.com/srdjankotarlic",
+      "sameAs": [
+        "https://github.com/srdjankotarlic",
+        "https://www.linkedin.com/in/srdjan-kotarlic-82904012b/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://srdjankotarlic.github.io/protimer/#software",
+      "name": "ProTimer",
+      "url": "https://srdjankotarlic.github.io/protimer/",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Stage timer",
+      "operatingSystem": "Windows 10, Windows 11, macOS (Apple Silicon)",
+      "softwareVersion": "2.8.2",
+      "description": "Temporizador de escenario de código abierto y cuenta regresiva para oradores en eventos en vivo, OBS, proyectores y móviles.",
+      "downloadUrl": "https://srdjankotarlic.github.io/protimer/download/",
+      "license": "https://github.com/srdjankotarlic/protimer/blob/main/LICENSE",
+      "author": {
+        "@id": "https://srdjankotarlic.github.io/protimer/#author"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "1",
+        "priceCurrency": "USD",
+        "url": "https://srdjankotarlic.github.io/protimer/download/"
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{ --bg:#0a0c10; --panel:#13161c; --panel2:#1a1f28; --border:#222a36;
+    --text:#e8edf3; --dim:#9aa6b2; --accent:#3fb950; --accent2:#238636; --blue:#4493f8; }
+  *{box-sizing:border-box; margin:0;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--bg); color:var(--text); line-height:1.6;
+    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;}
+  a{color:var(--accent); text-decoration:none;}
+  .wrap{width:100%; max-width:1120px; margin:0 auto; padding:0 24px;}
+  .skip-link{position:fixed; left:16px; top:12px; z-index:100; padding:10px 14px; border-radius:9px;
+    color:#fff; background:var(--accent2); font-weight:700; transform:translateY(-160%);}
+  .skip-link:focus{transform:translateY(0);}
+  .btn{display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:12px 24px;
+    border-radius:12px; font-weight:750; font-size:16px; border:1px solid var(--border); color:var(--text);
+    background:var(--panel2); transition:transform .1s, border-color .15s, background .15s;}
+  .btn:hover{border-color:var(--dim); transform:translateY(-1px);}
+  .btn.primary{background:var(--accent2); border-color:var(--accent2); color:#fff;}
+  .btn.primary:hover{background:#1f762f; border-color:#1f762f;}
+  a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(--blue); outline-offset:3px; border-radius:8px;}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.btn{transition:none;}}
+
+  header{border-bottom:1px solid var(--border); position:sticky; top:0; background:rgba(10,12,16,.85); backdrop-filter:blur(10px); z-index:10;}
+  .nav{display:flex; align-items:center; gap:14px; height:62px;}
+  .brand{display:flex; flex:none; align-items:center; gap:10px; font-weight:800; letter-spacing:1px; font-size:18px;}
+  .brand img{width:30px; height:30px; border-radius:7px;}
+  .brand,.brand:hover{color:var(--text);}
+  .brand b{color:var(--accent); font-weight:inherit;}
+  .nav .grow{flex:1; min-width:0;}
+  .nav a.lnk{color:var(--dim); font-weight:600; font-size:14px;}
+  .nav a.lnk:hover{color:var(--text);}
+  .mobile-nav{display:none; position:relative;}
+  .mobile-nav summary{display:flex; align-items:center; justify-content:center; min-height:42px; padding:8px 11px;
+    border:1px solid var(--border); border-radius:10px; color:var(--text); background:var(--panel2);
+    cursor:pointer; font-size:14px; font-weight:700; list-style:none;}
+  .mobile-nav summary::-webkit-details-marker{display:none;}
+  .mobile-nav summary::after{content:"▾"; margin-left:7px; color:var(--dim); font-size:11px;}
+  .mobile-nav[open] summary::after{content:"▴";}
+  .mobile-nav-panel{position:absolute; left:50%; top:calc(100% + 10px); width:min(220px,calc(100vw - 28px)); padding:8px;
+    transform:translateX(-50%);
+    border:1px solid var(--border); border-radius:12px; background:#11151b; box-shadow:0 18px 40px rgba(0,0,0,.45);}
+  .mobile-nav-panel a{display:block; padding:10px 12px; border-radius:8px; color:var(--text); font-weight:650;}
+  .mobile-nav-panel a:hover{background:var(--panel2);}
+  .download-label-short{display:none;}
+  @media(max-width:900px){ .nav a.lnk{display:none;} .mobile-nav{display:block;} }
+
+  .hero{text-align:center; padding:72px 0 46px;}
+  .version-pill{display:inline-flex; align-items:center; gap:8px; padding:6px 12px; margin-bottom:18px;
+    border:1px solid rgba(63,185,80,.45); border-radius:999px; color:#79d88a; background:rgba(35,134,54,.14);
+    font-size:13px; font-weight:800; letter-spacing:.3px;}
+  .hero h1{font-size:clamp(34px,5.2vw,56px); line-height:1.08; font-weight:820; letter-spacing:-1px;}
+  .hero h1 b{color:var(--accent);}
+  .hero p.sub{color:var(--dim); font-size:clamp(16px,2.4vw,20px); max-width:680px; margin:16px auto 0;}
+  .cta{display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin:28px 0 10px;}
+  .hero small{display:block; color:var(--dim); font-size:14px; margin-top:12px;}
+  .security-note{max-width:760px; margin:20px auto 0; padding:14px 16px; border:1px solid #4a3f24;
+    border-radius:12px; color:#d6c9a8; background:#17150f; font-size:13.5px; text-align:left;}
+  .shot{margin:36px auto 0; max-width:920px; border:1px solid #2b3442; border-radius:18px; overflow:hidden;
+    background:#000; box-shadow:0 26px 80px rgba(0,0,0,.52);}
+  .shot img,.shot video{display:block; width:100%; max-width:100%; min-width:0; height:auto; aspect-ratio:16/9; object-fit:contain; background:#000;}
+
+  section{padding:54px 0; border-top:1px solid var(--border);}
+  section[id]{scroll-margin-top:74px;}
+  #first-launch{scroll-margin-top:74px;}
+  h2{font-size:clamp(24px,4vw,34px); font-weight:800; letter-spacing:-.3px; margin-bottom:8px; text-align:center;}
+  .lead{color:var(--dim); text-align:center; max-width:640px; margin:0 auto 34px;}
+  .grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px;}
+  @media(max-width:820px){ .grid{grid-template-columns:1fr 1fr;} }
+  @media(max-width:520px){ .grid{grid-template-columns:1fr;} }
+  .card{background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:20px;}
+  .card .ic{display:inline-block; padding:3px 8px; border-radius:999px; color:#79d88a; background:rgba(35,134,54,.16);
+    font-size:11px; font-weight:800; letter-spacing:.8px; text-transform:uppercase;}
+  .card h3{font-size:17px; margin:10px 0 6px;}
+  .card p{color:var(--dim); font-size:14.5px;}
+  .card p a,.guide-card a{font-weight:750;}
+
+  .guide-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px;}
+  .guide-card{display:flex; flex-direction:column; min-height:220px; padding:22px; border:1px solid var(--border);
+    border-radius:16px; color:var(--text); background:linear-gradient(145deg,#141922,#101318);}
+  .guide-card:hover{border-color:rgba(63,185,80,.62); transform:translateY(-2px);}
+  .guide-card .eyebrow{color:#79d88a; font-size:12px; font-weight:850; letter-spacing:.9px; text-transform:uppercase;}
+  .guide-card h3{margin:12px 0 8px; font-size:20px;}
+  .guide-card p{color:var(--dim); font-size:14.5px;}
+  .guide-card .guide-cta{margin-top:auto; padding-top:18px; color:#79d88a; font-weight:800;}
+  @media(max-width:760px){.guide-grid{grid-template-columns:1fr;}}
+
+  .trust-strip{display:flex; align-items:center; justify-content:center; gap:10px 22px; flex-wrap:wrap;
+    margin-top:18px; padding:16px 20px; border:1px solid rgba(63,185,80,.28); border-radius:14px;
+    color:#b6c2cf; background:rgba(35,134,54,.08); font-size:14px; font-weight:650; list-style:none;}
+  .trust-strip strong{color:#8be39a;}
+
+  .showcase-stack{display:grid; gap:20px;}
+  .showcase-card{display:grid; grid-template-columns:minmax(0,1.22fr) minmax(280px,.78fr); gap:clamp(28px,4vw,52px);
+    align-items:center; padding:24px; border:1px solid var(--border); border-radius:20px;
+    background:linear-gradient(145deg,#11151b,#0d1015); box-shadow:0 18px 50px rgba(0,0,0,.18);}
+  .showcase-card.reverse{grid-template-columns:minmax(280px,.78fr) minmax(0,1.22fr);}
+  .showcase-media{display:block; min-width:0;}
+  .showcase-media img{display:block; width:100%; height:auto; object-fit:contain; border:1px solid #2b3442;
+    border-radius:14px; background:#000; box-shadow:0 16px 34px rgba(0,0,0,.28);}
+  .showcase-copy{padding:10px 6px;}
+  .showcase-copy .eyebrow{display:block; margin-bottom:10px; color:#79d88a; font-size:12px; font-weight:850;
+    letter-spacing:1px; text-transform:uppercase;}
+  .showcase-copy h3{font-size:clamp(21px,2.5vw,27px); line-height:1.25; margin-bottom:10px;}
+  .showcase-copy p{color:var(--dim); font-size:15.5px;}
+
+  .new-grid,.step-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px;}
+  .new-card,.step-card{background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:20px;}
+  .new-card h3{margin-bottom:6px; color:var(--text); font-size:16px; line-height:1.35;}
+  .new-card p,.step-card p{color:var(--dim); font-size:14px;}
+  .new-kicker{display:inline-block; color:#79d88a; font-size:12px; font-weight:800; letter-spacing:.8px; margin-bottom:9px;}
+  .step-num{display:grid; place-items:center; width:30px; height:30px; margin-bottom:12px; border-radius:9px;
+    color:#fff; background:var(--accent2); font-weight:800;}
+  .step-card h3{font-size:16px; margin-bottom:6px;}
+  .file-name{display:block; margin:10px 0 16px; color:#c9d1d9; font:600 12px ui-monospace,SFMono-Regular,Consolas,monospace; overflow-wrap:anywhere;}
+  .recommended{display:inline-block; margin-left:7px; padding:2px 7px; border-radius:999px; color:#9be9a8;
+    background:rgba(35,134,54,.18); font-size:11px; font-weight:800; vertical-align:middle;}
+  @media(max-width:900px){.new-grid,.step-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:520px){.new-grid,.step-grid{grid-template-columns:1fr;}}
+
+  .faq details{background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:4px 18px; margin-bottom:10px;}
+  .faq .wrap{max-width:760px;}
+  .faq summary{cursor:pointer; font-weight:700; padding:14px 0; list-style:none;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+"; float:right; color:var(--dim);}
+  .faq details[open] summary::after{content:"–";}
+  .faq p{color:var(--dim); padding:0 0 16px;}
+
+  footer{border-top:1px solid var(--border); padding:34px 0 50px; color:var(--dim); font-size:14px; text-align:center;}
+  footer a{color:var(--dim);} footer a:hover{color:var(--text);}
+  .dl-row{display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin:30px 0 6px;}
+  .download-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; max-width:860px; margin:28px auto 0; text-align:left;}
+  .download-card{background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:22px;}
+  .download-card h3{font-size:20px; margin-bottom:4px;}
+  .download-card p{color:var(--dim); font-size:14px; margin-bottom:18px;}
+  .download-card .btn{width:100%; text-align:center;}
+  .download-note{max-width:760px; margin:18px auto 0; color:var(--dim); font-size:14px;}
+  .download-note a{color:#79d88a; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px;}
+  #download{text-align:center;}
+  @media(max-width:680px){.download-grid{grid-template-columns:1fr;}}
+
+  @media(max-width:760px){
+    .showcase-card,.showcase-card.reverse{grid-template-columns:1fr; gap:18px; padding:18px;}
+    .showcase-media{order:1;}
+    .showcase-copy{order:2; padding:4px 2px 2px;}
+  }
+  @media(max-width:520px){
+    .wrap{padding-inline:16px;}
+    .hero{padding:54px 0 36px;}
+    .hero h1{font-size:clamp(32px,10vw,42px);}
+    .cta{gap:10px; margin-top:24px;}
+    .cta .btn{width:100%;}
+    .shot{margin-top:28px; border-radius:14px;}
+    section{padding:44px 0;}
+    .nav{gap:8px;}
+    .brand-word{display:none;}
+    header .btn{min-height:42px; padding:9px 13px; font-size:14px;}
+    .download-label-full{display:none;}
+    .download-label-short{display:inline;}
+  }
+  @media(max-width:360px){
+    .wrap{padding-inline:14px;}
+    .brand{gap:7px;}
+    .brand img{width:28px; height:28px;}
+  }
+</style>
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.nav .i18n-lang{flex-shrink:0}
+.nav .i18n-lang>summary{padding:7px 10px;font-size:14px}
+@media(max-width:560px){.nav .i18n-lang>summary{padding:6px 8px;font-size:0;gap:0}.nav .i18n-lang>summary svg{width:16px;height:16px}}
+.nav a.lnk,.nav .btn{white-space:nowrap}
+@media(max-width:1240px){.nav a.lnk{display:none}.mobile-nav{display:block}}
+</style>
+<!-- /i18n:style -->
+</head>
+<body id="top">
+<a class="skip-link" href="#main-content">Saltar al contenido</a>
+<aside aria-label="Precio de los instaladores" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="../download/">Instaladores oficiales para Windows + Mac y plugin de Stream Deck<span> · $1 pago único</span></a> · <a style="color:inherit" href="../kyron-studio/es/">Comprar Kyron Studio</a></aside>
+
+<header>
+  <nav class="wrap nav" aria-label="Navegación principal">
+    <a class="brand" href="#top" aria-label="Inicio de ProTimer"><img src="../favicon.png" alt="" width="30" height="30"><span class="brand-word">PRO<b>TIMER</b></span></a>
+    <div class="grow"></div>
+    <a class="lnk" href="#start">Inicio rápido</a>
+    <a class="lnk" href="#new">Novedades de 2.8.2</a>
+    <a class="lnk" href="#features">Funciones</a>
+    <a class="lnk" href="../guides/">Guías</a>
+    <a class="lnk" href="#faq">Preguntas frecuentes</a>
+    <a class="lnk" href="https://github.com/srdjankotarlic/protimer/blob/main/README.sr.md" lang="sr">Srpski</a>
+    <a class="lnk" href="https://github.com/srdjankotarlic/protimer">GitHub</a>
+    <details class="mobile-nav">
+      <summary>Menú</summary>
+      <div class="mobile-nav-panel">
+        <a href="#start">Inicio rápido</a>
+        <a href="#new">Novedades de 2.8.2</a>
+        <a href="#features">Funciones</a>
+        <a href="../guides/">Guías</a>
+        <a href="#faq">Preguntas frecuentes</a>
+        <a href="https://github.com/srdjankotarlic/protimer/blob/main/README.sr.md" lang="sr">Guía en serbio</a>
+        <a href="https://github.com/srdjankotarlic/protimer">GitHub</a>
+      </div>
+    </details>
+<!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Español</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="./" aria-current="page">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher -->
+    <a class="btn primary" href="#download"><span class="download-label-full">Conseguir instaladores</span><span class="download-label-short">Descargar</span></a>
+  </nav>
+</header>
+
+<main id="main-content">
+  <div class="wrap hero">
+    <div class="version-pill">PROTIMER 2.8.2 · ÚLTIMA VERSIÓN</div>
+    <h1><b>ProTimer</b> mantiene tu evento a tiempo</h1>
+    <p class="sub">Dale a cada orador una cuenta regresiva que pueda ver. Hasta tres temporizadores, cada uno en las pantallas que elijas, con la escaleta, el overlay de OBS y el control con Stream Deck en una sola app.</p>
+    <div class="cta">
+      <a class="btn primary" href="../download/">Comprar ProTimer<span> · $1 pago único</span></a>
+      <a class="btn" href="#start">Mira cómo funciona</a>
+    </div>
+    <small>Windows x64 · Mac con Apple Silicon · Stream Deck XL incluido</small>
+    <small>PPTBridge SK, Kyron Studio y los plugins de Stream Deck se venden por separado.</small>
+    <small><a href="#first-launch">Ayuda para el primer inicio de versiones sin firmar</a></small>
+    <small><a href="https://alternativeto.net/software/protimer/about/">ProTimer en AlternativeTo</a></small>
+    <div class="shot"><video id="demo" src="../demo.mp4" poster="../screenshot-output.png" width="1280" height="720" aria-label="Pantalla de escenario de ProTimer con cuenta regresiva que pasa a amarillo y luego a rojo, con barra de AHORA / SIGUIENTE" muted loop playsinline controls preload="metadata"></video></div>
+  </div>
+
+  <section id="start">
+    <div class="wrap">
+      <h2>Listo en 60 segundos</h2>
+      <p class="lead">Descarga un instalador, abre la app y pon un temporizador limpio frente a tu público.</p>
+      <div class="step-grid">
+        <article class="step-card"><span class="step-num">1</span><h3>Instala</h3><p>Consigue ProTimer y elige el instalador de Windows o el DMG para Mac con Apple Silicon.</p></article>
+        <article class="step-card"><span class="step-num">2</span><h3>Define el tiempo</h3><p>Abre Duración, escribe HH:MM:SS o elige un preajuste en minutos y pulsa START.</p></article>
+        <article class="step-card"><span class="step-num">3</span><h3>Envía cuando estés listo</h3><p>Al iniciar solo se abre el Control. Elige un monitor y haz clic en «Send to screen» cuando estés listo.</p></article>
+        <article class="step-card"><span class="step-num">4</span><h3>Comparte con QR</h3><p>Muestra el QR de Timer o Backstage (solo lectura) para que el público lo siga desde el móvil.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="new">
+    <div class="wrap">
+      <h2>Novedades de ProTimer 2.8.2</h2>
+      <p class="lead">Hasta tres temporizadores independientes cuyos segundos cambian sincronizados en todas las pantallas del público.</p>
+      <div class="new-grid">
+        <article class="new-card"><span class="new-kicker">ASIGNACIÓN DE PANTALLAS</span><h3>Cualquier temporizador en cualquier pantalla</h3><p>Envía un temporizador, una pareja o los tres a cada pantalla extendida. Cuenta regresiva, cronómetro o reloj, de forma independiente.</p></article>
+        <article class="new-card"><span class="new-kicker">KEYING HDMI</span><h3>Solo los números al aire</h3><p>Envía números blancos sobre negro, verde o azul y aplica un luma key o chroma key en tu mezclador Roland o ATEM.</p></article>
+        <article class="new-card"><span class="new-kicker">FUENTES DE NÚMEROS</span><h3>Diez estilos para tu evento</h3><p>Elige el clásico por defecto, Pixel, Cyber u otra de las siete fuentes. La elección se aplica a las salidas del público.</p></article>
+        <article class="new-card"><span class="new-kicker">STREAM DECK INCLUIDO</span><h3>Conecta tu Stream Deck XL desde el Control</h3><p>Abre el instalador del plugin incluido desde ProTimer, confirma en Elgato y activa el perfil XL editable cuando se conecte.</p></article>
+      </div>
+      <p class="lead"><a href="https://github.com/srdjankotarlic/protimer/blob/main/docs/MULTI-DISPLAY-KEYING.md">Asignación de pantallas y keying · EN/SR →</a> · <a href="https://github.com/srdjankotarlic/protimer/blob/main/docs/STREAM-DECK.md">Configuración de Stream Deck →</a></p>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Todo lo que un evento realmente necesita</h2>
+      <p class="lead">Creado a partir de producciones en vivo reales, no es una app de cuenta regresiva cualquiera.</p>
+      <div class="grid">
+        <article class="card"><div class="ic">Temporizador</div><h3>Cuenta regresiva, cronómetro y reloj</h3><p>Además, «cuenta regresiva hasta una hora exacta», colores de aviso (blanco → amarillo → rojo) y tiempo excedido con destello al llegar a cero.</p></article>
+        <article class="card"><div class="ic">OBS</div><h3>Overlay para OBS · NDI vía OBS</h3><p>Una cuenta regresiva transparente como fuente de navegador sobre tu vídeo, con salida NDI a través de OBS. <a href="../obs-stage-timer/">Abrir la guía de OBS →</a></p></article>
+        <article class="card"><div class="ic">Móvil</div><h3>Control desde el móvil y QR</h3><p>Controla el temporizador por wifi, muestra un QR escaneable en la salida de escenario o comparte un enlace público sincronizado con el reloj, sin desfases del reloj del móvil.</p></article>
+        <article class="card"><div class="ic">Pantalla</div><h3>A cualquier pantalla</h3><p>Mueve y redimensiona con el ratón la salida limpia sin bordes, ponla a pantalla completa desde el Control o colócala en una celda exacta de la cuadrícula.</p></article>
+        <article class="card"><div class="ic">Control</div><h3>Stream Deck · OSC · API</h3><p>Importa el módulo de Companion incluido, crea botones Generic HTTP o usa OSC desde QLab y TouchOSC. <a href="../companion-stage-timer/">Abrir la guía de Companion →</a></p></article>
+        <article class="card"><div class="ic">Escaleta</div><h3>Escaleta y vista de backstage</h3><p>Una escaleta con AHORA / SIGUIENTE, horarios previstos y un indicador de adelanto o retraso: ¿vamos a tiempo?</p></article>
+      </div>
+      <ul class="trust-strip" aria-label="Por qué confiar en ProTimer">
+        <li><strong>Código MIT</strong></li><li>Código abierto</li><li>Sin suscripción</li><li>Sin marca de agua</li><li>App en inglés y serbio</li><li>Baja latencia</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="solutions">
+    <div class="wrap">
+      <h2>Elige la configuración que necesitas</h2>
+      <p class="lead">Guías breves para descargar ProTimer, añadirlo a OBS y controlarlo desde Bitfocus Companion.</p>
+      <div class="guide-grid">
+        <a class="guide-card" href="../free-stage-timer/"><span class="eyebrow">Descargar</span><h3>Temporizador de escenario</h3><p>Qué incluye, qué instalador elegir y cómo poner una cuenta regresiva para oradores en la pantalla del escenario en un minuto.</p><span class="guide-cta">Abrir la guía del temporizador →</span></a>
+        <a class="guide-card" href="../obs-stage-timer/"><span class="eyebrow">Streaming</span><h3>Temporizador de escenario en OBS</h3><p>Añade el temporizador de solo lectura como fuente de navegador, haz el fondo transparente y deja el control fuera de la emisión.</p><span class="guide-cta">Abrir la guía de OBS →</span></a>
+        <a class="guide-card" href="../companion-stage-timer/"><span class="eyebrow">Stream Deck</span><h3>Temporizador de escenario con Companion</h3><p>Importa el módulo incluido para tener acciones y feedback en vivo, o crea botones de Start, Reset, GO y ajuste de tiempo con Generic HTTP.</p><span class="guide-cta">Abrir la guía de Companion →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens">
+    <div class="wrap">
+      <h2>Un temporizador. Todas las pantallas.</h2>
+      <p class="lead">Una vista clara para el operador, una salida limpia para el público y una escaleta compartida para el equipo.</p>
+      <div class="showcase-stack">
+        <article class="showcase-card">
+          <a class="showcase-media" href="../screenshot-backstage.png" aria-label="Abrir la captura de backstage de ProTimer a tamaño completo">
+            <img src="../screenshot-backstage.png" width="1280" height="688" alt="Escaleta de backstage de ProTimer con AHORA, SIGUIENTE, horario y estado de adelanto o retraso" loading="lazy">
+          </a>
+          <div class="showcase-copy">
+            <span class="eyebrow">Backstage</span>
+            <h3>Una escaleta clara para todo el equipo</h3>
+            <p>Muestra la escaleta en cualquier pantalla o móvil: qué está en vivo, qué viene después, los horarios previstos y si el evento terminará antes o después de lo planeado.</p>
+          </div>
+        </article>
+
+        <article class="showcase-card reverse">
+          <div class="showcase-copy">
+            <span class="eyebrow">Control</span>
+            <h3>Todo lo que el operador necesita en una ventana</h3>
+            <p>Transporte, duración, colores, mensajes, una escaleta desplazable cue por cue y enlaces para OBS y móviles. La vista previa queda grande y centrada mientras la salida real de escenario puede estar en cualquier pantalla.</p>
+          </div>
+          <a class="showcase-media" href="../screenshot-control.png" aria-label="Abrir la captura de la ventana de control de ProTimer a tamaño completo">
+            <img src="../screenshot-control.png" width="1120" height="968" alt="Ventana de control de ProTimer con transporte, duración, escaleta y enlaces de red" loading="lazy">
+          </a>
+        </article>
+
+        <article class="showcase-card">
+          <a class="showcase-media" href="../screenshot-output.png" aria-label="Abrir la captura de la salida para el público de ProTimer a tamaño completo">
+            <img src="../screenshot-output.png" width="1554" height="874" alt="Salida de escenario de ProTimer sin bordes con una cuenta regresiva grande y legible" loading="lazy">
+          </a>
+          <div class="showcase-copy">
+            <span class="eyebrow">Público</span>
+            <h3>Un temporizador limpio, sin marcos de ventana</h3>
+            <p>Mueve y redimensiona con el ratón la salida sin bordes y pásala a pantalla completa desde el Control. Muestra un QR de Timer o Backstage para que el público lo siga desde el móvil.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <h2>Guías prácticas para eventos en vivo</h2>
+      <p class="lead">Empieza por el flujo que necesitas y usa la lista de comprobación o la escaleta de ejemplo durante el ensayo. Las guías están en inglés.</p>
+      <div class="grid">
+        <article class="card"><div class="ic">OBS</div><h3><a href="../guides/obs-countdown-timer-phone-remote.html">Cuenta regresiva en OBS con control desde el móvil</a></h3><p>Añade una fuente de navegador transparente y contrólala desde la red del recinto.</p></article>
+        <article class="card"><div class="ic">Escenario</div><h3><a href="../guides/conference-stage-timer-setup.html">Configurar un temporizador de escenario para congresos</a></h3><p>Prepara la pantalla de retorno, la escaleta, la vista de backstage y las comprobaciones previas.</p></article>
+        <article class="card"><div class="ic">Control</div><h3><a href="../guides/bitfocus-companion-stage-timer.html">Bitfocus Companion y Stream Deck</a></h3><p>Usa acciones con nombre, feedback del temporizador en vivo o Generic HTTP como alternativa.</p></article>
+        <article class="card"><div class="ic">Orador</div><h3><a href="../guides/warning-colors-overtime-speaker-messages.html">Avisos, tiempo excedido y mensajes</a></h3><p>Elige umbrales claros y comunícate con el orador sin distraerlo.</p></article>
+      </div>
+      <p class="lead" style="margin-top:18px"><a href="../guides/">Ver todas las guías</a> · <a href="https://github.com/srdjankotarlic/protimer/blob/main/templates/conference-rundown.csv">Descargar la escaleta de ejemplo de un congreso</a> · <a href="https://github.com/srdjankotarlic/protimer/blob/main/templates/OBS-BROWSER-SOURCE-CHECKLIST.md">Abrir la lista de comprobación de OBS</a></p>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="wrap">
+      <h2>Preguntas frecuentes</h2>
+      <p class="lead">Instalación, OBS, control desde el móvil y precio: las preguntas más comunes.</p>
+      <details open><summary>¿Cómo consigo ProTimer?</summary><p>Consulta la <a href="../download/">página oficial de descarga</a> para ver el precio actual y los pasos de instalación. La app funciona sin suscripción. El código fuente está disponible bajo licencia MIT.</p></details>
+      <details><summary>¿Funciona con OBS?</summary><p>Sí. ProTimer sirve una página web que añades en OBS como <strong>fuente de navegador</strong>. Activa el fondo transparente y tendrás un overlay de cuenta regresiva limpio sobre tu escena. También puedes enviarlo por NDI a través de OBS.</p></details>
+      <details><summary>¿Qué archivo debo descargar?</summary><p>En Mac con Apple Silicon necesitas el DMG. En Windows 10/11 x64, elige el Setup EXE. No descargues los archivos «Source code» ZIP o TAR.GZ de GitHub salvo que vayas a compilar la app tú mismo.</p></details>
+      <details><summary>¿Puedo controlarlo desde el móvil?</summary><p>Sí. ProTimer te da una URL de control remoto para cualquier móvil o tableta en la misma wifi, además de un código QR para que otros abran el temporizador en sus propias pantallas.</p></details>
+      <details><summary>¿Es una alternativa a StageTimer, Ontime o CueTimer?</summary><p>Es un temporizador de escenario de código abierto que cubre lo esencial: cuenta regresiva, overlay para OBS y control desde el móvil. Una alternativa ligera y sin cuenta para eventos en vivo, congresos, iglesias, teatros y streaming.</p></details>
+      <details><summary>¿Funciona con un Stream Deck?</summary><p>Sí. El módulo Generic HTTP integrado en Bitfocus Companion cubre las acciones básicas como Start, Reset, GO y ±tiempo sin ningún plugin. El módulo propio de ProTimer añade presets, variables y feedback en vivo; instálalo en Companion 4 con Modules → Import module package.</p></details>
+      <details><summary>¿Se puede ver fuera de la wifi del recinto?</summary><p>Sí. «Share Online» crea un enlace HTTPS público y temporal de solo lectura. Es un túnel beta de terceros, así que para eventos críticos se recomienda la red local. Cualquiera con el enlace puede ver el temporizador y la escaleta de backstage, incluidas las notas de los cues, así que no incluyas información sensible.</p></details>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <h2>Comprar ProTimer<span> · $1 pago único</span></h2>
+      <p class="lead">Elige Windows o Mac. Ambos instaladores incluyen control nativo con Stream Deck XL.</p>
+      <div class="download-grid">
+        <article class="download-card">
+          <h3>Windows <span class="recommended">RECOMENDADO PARA WINDOWS</span></h3>
+          <p>Para Windows 10 u 11 x64. Ejecuta el Setup y sigue las indicaciones del instalador.</p>
+          <span class="file-name">ProTimer-Setup-2.8.2.exe</span>
+          <a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">Comprar ProTimer para Windows</a>
+        </article>
+        <article class="download-card">
+          <h3>macOS</h3>
+          <p>Para Mac con Apple Silicon (chip M1 o posterior). Abre el DMG y arrastra ProTimer a Aplicaciones.</p>
+          <span class="file-name">ProTimer-2.8.2-arm64.dmg</span>
+          <a class="btn primary" href="https://srdjankotarlic.github.io/protimer/download/">Comprar ProTimer para Mac</a>
+        </article>
+      </div>
+      <p class="download-note"><a href="https://srdjankotarlic.github.io/protimer/download/">Verificar las sumas de comprobación SHA-256</a>.</p>
+      <div class="security-note" id="first-launch"><strong>Versiones sin firmar:</strong> Windows puede mostrar SmartScreen; elige <strong>Más información → Ejecutar de todas formas</strong>. En macOS puede que necesites <strong>Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente</strong>. Continúa solo si el nombre del archivo y el origen de la descarga coinciden con esta página.</div>
+      <div class="dl-row"><a class="btn" href="https://github.com/srdjankotarlic/protimer">Ver el código fuente en GitHub</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Creado para producciones en vivo por <a href="https://github.com/srdjankotarlic" rel="me">Srdjan Kotarlic</a> ·
+    <a href="https://www.linkedin.com/in/srdjan-kotarlic-82904012b/" rel="me">LinkedIn</a> ·
+    <a href="https://github.com/srdjankotarlic/protimer">GitHub</a> ·
+    <a href="https://alternativeto.net/software/protimer/about/">AlternativeTo</a> ·
+    <a href="../press/">Prensa y medios</a> ·
+    <a href="../free-stage-timer/">Temporizador de escenario</a> ·
+    <a href="../obs-stage-timer/">Guía de OBS</a> ·
+    <a href="../companion-stage-timer/">Guía de Companion</a> ·
+    <a href="https://github.com/srdjankotarlic/protimer/blob/main/README.sr.md" lang="sr">Srpski</a> ·
+    <a href="https://github.com/srdjankotarlic/protimer/blob/main/SUPPORT.md">Soporte</a> ·
+    <a href="https://github.com/srdjankotarlic/protimer/blob/main/LICENSE">Licencia MIT</a><br><br>
+    ProTimer: temporizador de escenario para producciones en vivo, OBS y eventos en vivo. © 2026<br>
+    También útil para eventos en vivo: <a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/es/">PPTBridge SK: fuentes de PowerPoint y PDF para OBS</a>.
+  </div>
+</footer>
+
+<script>
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const demo = document.getElementById('demo');
+    demo.removeAttribute('autoplay');
+    demo.pause();
+  }
+  document.querySelectorAll('.mobile-nav-panel a').forEach((link) => {
+    link.addEventListener('click', () => link.closest('details').removeAttribute('open'));
+  });
+</script>
+
+</body>
+</html>

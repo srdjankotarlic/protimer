@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+<urlset xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/</loc>
@@ -16,6 +16,15 @@
     <image:image>
       <image:loc>https://srdjankotarlic.github.io/protimer/social/product-hunt-03-every-screen.png</image:loc>
     </image:image>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/"/>
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/</loc>
@@ -82,6 +91,219 @@
     </image:image>
   </url>
   <url><loc>https://srdjankotarlic.github.io/protimer/download/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://srdjankotarlic.github.io/protimer/kyron-studio/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://srdjankotarlic.github.io/protimer/kyron-studio/sr/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://srdjankotarlic.github.io/protimer/kyron-studio/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/sr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/kyron-studio/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/kyron-studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/kyron-studio/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/kyron-studio/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+  </url>
+  <url><loc>https://srdjankotarlic.github.io/protimer/kyron-studio/sr/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/sr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/kyron-studio/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/kyron-studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/kyron-studio/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/kyron-studio/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+  </url>
+  <!-- i18n:sitemap -->
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/de/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/es/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/fr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/it/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/pt-br/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/ja/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/ko/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/kyron-studio/de/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/sr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/kyron-studio/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/kyron-studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/kyron-studio/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/kyron-studio/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/kyron-studio/es/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/sr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/kyron-studio/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/kyron-studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/kyron-studio/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/kyron-studio/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/kyron-studio/fr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/sr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/kyron-studio/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/kyron-studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/kyron-studio/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/kyron-studio/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/kyron-studio/it/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/sr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/kyron-studio/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/kyron-studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/kyron-studio/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/kyron-studio/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/kyron-studio/pt-br/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/sr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/kyron-studio/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/kyron-studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/kyron-studio/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/kyron-studio/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/kyron-studio/ja/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/sr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/kyron-studio/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/kyron-studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/kyron-studio/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/kyron-studio/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/kyron-studio/ko/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/sr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/kyron-studio/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/kyron-studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/protimer/kyron-studio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/protimer/kyron-studio/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/protimer/kyron-studio/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
+  </url>
+  <!-- /i18n:sitemap -->
 </urlset>
