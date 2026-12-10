@@ -3,8 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kyron Studio | ライブ制作用のテロップ・ティッカー動画を作成</title>
-  <meta name="description" content="Windows と Mac で、流れるティッカーや透過テロップをオフラインで作成。Kyron Studio の公式インストーラーを購入できます。">
+  <title>Kyron Studio | OBS・vMix 用ニュースティッカー＆ロワーサード作成ツール</title>
+  <meta name="description" content="スクロールするニュースティッカーと透過ロワーサードを Windows と Mac でオフライン作成。アルファ付き WebM・MOV または MP4 を 720p〜4K で書き出し、OBS、vMix、動画編集ソフトで使えます。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://srdjankotarlic.github.io/protimer/kyron-studio/ja/">
+<meta property="og:locale" content="ja_JP" />
+  <meta property="og:title" content="Kyron Studio：OBS・vMix 用ニュースティッカー＆ロワーサード作成ツール">
+  <meta property="og:description" content="スクロールするニュースティッカーと透過ロワーサードを Windows と Mac でオフライン作成。アルファ付き WebM・MOV または MP4 を 720p〜4K で書き出せます。">
+  <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png">
+  <meta property="og:image:alt" content="テキスト設定、透過ライブプレビュー、ティッカーデザインを表示した Kyron Studio エディター">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@SKotarlic">
   <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ja/">
   <!-- i18n:hreflang -->
   <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/">
@@ -18,6 +27,78 @@
   <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/">
   <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/">
   <!-- /i18n:hreflang -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Kyron Studio",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Windows 10/11 x64, macOS 13+ on Apple Silicon",
+      "url": "https://srdjankotarlic.github.io/protimer/kyron-studio/",
+      "image": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png",
+      "description": "スクロールするニュースティッカーと透過ロワーサードを、アルファ付きの WebM・MOV または MP4（720p〜4K）で書き出すオフラインアプリ。",
+      "author": {
+        "@type": "Person",
+        "name": "Srdjan Kotarlic",
+        "url": "https://github.com/srdjankotarlic"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4",
+        "priceCurrency": "USD",
+        "url": "https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691590"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "OBS にスクロールするティッカーを追加するには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kyron Studio で WebM または MOV のティッカーを書き出し、OBS でメディアソースを追加してファイルを選び、「ループ」をオンにします。ブラウザソース、Web サーバー、プラグインは不要です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "vMix でロワーサードを使うには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "書き出した MOV を vMix にビデオ入力として追加し、Loop をオンにして、番組の上のオーバーレイチャンネルに載せます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "透過を保持できる形式は？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WebM VP9 と MOV（PNG または ProRes 4444）はアルファチャンネルを保持します。MP4 H.264 は透過なしで、不透明なバー向きです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kyron Studio にインターネット接続は必要ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。インストール後はオフラインで動画を書き出せ、書き出したファイルもネットワークなしで再生できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "サブスクリプションですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。Windows と Mac の公式インストーラーは買い切りで $4 です。透かしもサブスクリプションもありません。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
   <link rel="stylesheet" href=".././style.css">
 <!-- i18n:style -->
 <style>
@@ -35,7 +116,7 @@
 <body>
   <main>
     <header><strong>Kyron Studio</strong><nav aria-label="言語"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>日本語</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="../sr/">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="./" aria-current="page">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
-    <h1>ライブ制作用のティッカー動画を作成</h1>
+    <h1>OBS・vMix 用ニュースティッカー＆ロワーサード作成ツール</h1>
     <p class="lead">テキスト、ブランド、クライアントのグラフィックを追加して、ライブ本番やスクリーン、編集でそのまま使える動画を書き出せます。</p>
     <p><a class="button" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691590">Kyron Studio を購入 · 買い切り $4</a></p>
     <p>Windows と Mac 向けの Kyron Studio 公式インストーラー。</p>
@@ -49,6 +130,13 @@
       <p>サンプルは 960 × 540、12 FPS です。本番用の書き出しでは任意のサイズと高いフレームレートに対応します。MOV は透過を保持します。オンエア前に、お使いの vMix で再生とアルファチャンネルの対応を確認してください。</p>
     </section>
     <section><h2>テキストから動画へ</h2><ul><li>流れるティッカーや静止テロップを作成できます。</li><li>15 種類のスタイルから選ぶか、自分のロゴ、アートワーク、フォントを使えます。</li><li>透過 WebM・MOV、または軽量な MP4 で書き出せます。</li></ul></section>
+    <section><h2>Kyron Studio で作れるもの</h2><ul><li><strong>ライブ配信のニュースティッカー：</strong>OBS や vMix の配信画面の下部に流れる見出しやスポンサー表示。</li><li><strong>透過ロワーサード：</strong>カンファレンス、礼拝、ポッドキャスト、ウェビナー向けの登壇者名と肩書き。ロゴも入れられます。</li><li><strong>速報・スポーツ用バー：</strong>すぐ使える編集可能な Breaking、News、Sports、Business デザイン。</li><li><strong>会場・LED スクリーン：</strong>ロビー、ステージ、イベントサイン用のループするテキスト。</li><li><strong>動画編集：</strong>Premiere Pro、DaVinci Resolve、Final Cut Pro 用の透過 MOV オーバーレイ。</li></ul></section>
+    <section><h2>機能</h2><ul><li>編集可能な 15 デザイン：Text only、Studio、Live、News、Breaking、Sports、Business、Rounded、Glass、Outline、Gradient、Diagonal、Double stripe、Neon、Minimal。</li><li>左右へのスクロールまたは固定表示。テキスト一周分をライブプレビューで確認できます。</li><li>PNG、JPG、WebP、SVG のロゴやクライアント素材を読み込み、最大 12 枚の画像レイヤーを使用可能。</li><li>TTF、OTF、WOFF、WOFF2 の独自フォントを読み込めます。</li><li>テキストのみモード：完全に透明な背景の上に文字だけを表示。</li><li>720p、1080p、1440p、4K またはカスタムサイズ、25／30／50／60 FPS。</li><li>プロジェクトと最大 12 個の自作デザインを保存し、Windows でも Mac でも開けます。</li><li>オフラインで動作。透かしもサブスクリプションもありません。</li></ul></section>
+    <section><h2>書き出し形式</h2><ul><li><strong>アルファ付き WebM VP9：</strong>OBS Studio 向けの軽量な透過オーバーレイ。</li><li><strong>アルファ付き MOV PNG：</strong>vMix や動画編集ソフト向けのロスレス素材。</li><li><strong>アルファ付き MOV ProRes 4444：</strong>ProRes が必要な編集ワークフロー向け。</li><li><strong>MP4 H.264：</strong>不透明な背景の軽量な動画。</li></ul></section>
+    <section><h2>OBS Studio にティッカーを追加する</h2><ol><li>ソースを開き、＋をクリックしてメディアソースを選びます。</li><li>「ローカルファイル」をオンにし、書き出した WebM または MOV を選択します。</li><li>「ループ」をオンにします。</li><li>ソースをカメラより上のレイヤーに置き、画面下部に配置します。</li></ol><p>ブラウザソース、Web サーバー、プラグインは不要です。</p></section>
+    <section><h2>vMix にロワーサードを追加する</h2><ol><li>Add Input をクリックし、Video を選んで書き出した MOV を選択します。</li><li>入力の設定で Loop をオンにします。</li><li>入力を番組の上のオーバーレイチャンネルに載せます。</li></ol></section>
+    <section><h2>動作環境</h2><ul><li>Windows 10 または 11（64 ビット）。</li><li>Apple シリコン搭載 Mac の macOS 13 以降。</li><li>動画エンジンを同梱。書き出しにインターネット接続は不要です。</li></ul></section>
+    <section><h2>よくある質問</h2><h3>OBS にスクロールするティッカーを追加するには？</h3><p>WebM または MOV のティッカーを書き出し、OBS でメディアソースを追加してファイルを選び、「ループ」をオンにします。ブラウザソース、Web サーバー、プラグインは不要です。</p><h3>vMix でロワーサードを使うには？</h3><p>書き出した MOV をビデオ入力として追加し、Loop をオンにして、番組の上のオーバーレイチャンネルに載せます。</p><h3>透過を保持できる形式は？</h3><p>WebM VP9 と MOV（PNG または ProRes 4444）はアルファチャンネルを保持します。MP4 H.264 は透過なしです。</p><h3>Kyron Studio にインターネット接続は必要ですか？</h3><p>いいえ。オフラインで動画を書き出せ、書き出したファイルもネットワークなしで再生できます。</p><h3>サブスクリプションですか？</h3><p>いいえ。Windows と Mac の公式インストーラーは買い切りで $4、透かしはありません。</p></section>
     <section><h2>購入後の流れ</h2><ol><li>支払いには個人の GitHub アカウントを使ってください。</li><li>同じアカウントで GitHub からの招待を承認してください。届くまで時間がかかる場合があります。</li><li>インストーラーを開き、Windows 10/11 x64 か Apple Silicon Mac を選びます。</li></ol><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">ダウンロードのサポート</a></p></section>
     <section><h2>ライブ制作のためのその他のツール</h2><ul><li><a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/ja/">PPTBridge SK</a>: 発表者ビュー付きで PowerPoint と PDF のスライドを OBS に表示。</li><li><a href="https://srdjankotarlic.github.io/protimer/ja/">ProTimer</a>: スピーカー用コンフィデンスモニターと OBS オーバーレイを備えたステージタイマー。</li><li><a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a>: PowerPoint と PDF のための無料キューデスク。</li></ul></section>
   </main>

@@ -3,8 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kyron Studio | Créez des bandeaux vidéo pour la production en direct</title>
-  <meta name="description" content="Créez des bandeaux défilants et des textes transparents hors ligne sous Windows et Mac. Achetez l’installateur officiel de Kyron Studio.">
+  <title>Kyron Studio | Créateur de bandeaux d'actualité et de tiers inférieurs pour OBS et vMix</title>
+  <meta name="description" content="Créez des bandeaux d'actualité défilants et des tiers inférieurs transparents hors ligne sous Windows et Mac. Exportez en WebM ou MOV avec alpha, ou en MP4, de 720p à 4K, pour OBS, vMix et les logiciels de montage.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://srdjankotarlic.github.io/protimer/kyron-studio/fr/">
+<meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Kyron Studio : créateur de bandeaux d'actualité et de tiers inférieurs pour OBS et vMix">
+  <meta property="og:description" content="Créez des bandeaux d'actualité défilants et des tiers inférieurs transparents hors ligne sous Windows et Mac. Exportez en WebM ou MOV avec alpha, ou en MP4, de 720p à 4K.">
+  <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png">
+  <meta property="og:image:alt" content="Éditeur de Kyron Studio avec réglages du texte, aperçu transparent en direct et modèles de bandeaux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@SKotarlic">
   <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/kyron-studio/fr/">
   <!-- i18n:hreflang -->
   <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/">
@@ -18,6 +27,78 @@
   <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/">
   <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/">
   <!-- /i18n:hreflang -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Kyron Studio",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Windows 10/11 x64, macOS 13+ on Apple Silicon",
+      "url": "https://srdjankotarlic.github.io/protimer/kyron-studio/",
+      "image": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png",
+      "description": "Application hors ligne qui génère des bandeaux d'actualité défilants et des tiers inférieurs transparents en WebM ou MOV avec alpha, ou en MP4, de 720p à 4K.",
+      "author": {
+        "@type": "Person",
+        "name": "Srdjan Kotarlic",
+        "url": "https://github.com/srdjankotarlic"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4",
+        "priceCurrency": "USD",
+        "url": "https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691590"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment ajouter un bandeau défilant dans OBS ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Exportez un bandeau WebM ou MOV depuis Kyron Studio, ajoutez une Source média dans OBS, choisissez le fichier et activez Boucle. Aucune source navigateur, aucun serveur web ni plugin n'est nécessaire."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment utiliser un tiers inférieur dans vMix ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ajoutez le MOV exporté comme entrée vidéo dans vMix, activez Loop et placez-le sur un canal d'overlay au-dessus de votre programme."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quel format conserve la transparence ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WebM VP9 et MOV (PNG ou ProRes 4444) conservent un canal alpha. Le MP4 H.264 n'a pas de transparence et convient à une barre opaque."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kyron Studio a-t-il besoin d'Internet ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Kyron Studio génère les vidéos hors ligne après l'installation, et le fichier exporté se lit sans connexion réseau."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Est-ce un abonnement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Les installateurs officiels Windows et Mac coûtent $4 une seule fois. Sans filigrane ni abonnement."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
   <link rel="stylesheet" href=".././style.css">
 <!-- i18n:style -->
 <style>
@@ -35,7 +116,7 @@
 <body>
   <main>
     <header><strong>Kyron Studio</strong><nav aria-label="Langue"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Français</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="../sr/">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="./" aria-current="page">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
-    <h1>Créez des bandeaux vidéo pour la production en direct</h1>
+    <h1>Créateur de bandeaux d'actualité et de tiers inférieurs pour OBS et vMix</h1>
     <p class="lead">Ajoutez votre texte, votre identité visuelle et les graphismes du client. Exportez une vidéo prête à l’emploi pour votre spectacle, un écran ou votre montage.</p>
     <p><a class="button" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691590">Acheter Kyron Studio · $4 une fois</a></p>
     <p>Installateurs officiels de Kyron Studio pour Windows et Mac.</p>
@@ -49,6 +130,13 @@
       <p>L’exemple fait 960 × 540 à 12 i/s. Les exports de production acceptent des tailles personnalisées et des fréquences d’images plus élevées. Le MOV conserve la transparence. Vérifiez la lecture et la prise en charge de l’alpha dans votre installation vMix avant de passer à l’antenne.</p>
     </section>
     <section><h2>Du texte à la vidéo</h2><ul><li>Créez un bandeau défilant ou un synthé statique.</li><li>Choisissez parmi 15 styles ou utilisez vos propres logos, visuels et polices.</li><li>Exportez en WebM et MOV transparents ou en MP4 compact.</li></ul></section>
+    <section><h2>Ce que l'on crée avec Kyron Studio</h2><ul><li><strong>Bandeau d'actualité pour le direct :</strong> une ligne de titres ou de partenaires qui défile en bas d'un stream OBS ou vMix.</li><li><strong>Tiers inférieurs transparents :</strong> noms et fonctions des intervenants pour conférences, cultes, podcasts et webinaires, avec votre logo.</li><li><strong>Barres de dernière minute et de sport :</strong> modèles modifiables prêts à l'emploi Breaking, News, Sports et Business.</li><li><strong>Écrans de salle et LED :</strong> un texte défilant en boucle pour halls, scènes et signalétique d'événement.</li><li><strong>Montage vidéo :</strong> une incrustation MOV transparente pour Premiere Pro, DaVinci Resolve ou Final Cut Pro.</li></ul></section>
+    <section><h2>Fonctionnalités</h2><ul><li>15 modèles modifiables : Text only, Studio, Live, News, Breaking, Sports, Business, Rounded, Glass, Outline, Gradient, Diagonal, Double stripe, Neon et Minimal.</li><li>Défilement vers la gauche ou la droite, ou texte fixe, avec un aperçu en direct du cycle complet.</li><li>Importez des logos et visuels clients en PNG, JPG, WebP et SVG, avec jusqu'à 12 calques d'image.</li><li>Importez vos propres polices TTF, OTF, WOFF et WOFF2.</li><li>Mode texte seul : des lettres sur un fond entièrement transparent.</li><li>720p, 1080p, 1440p, 4K ou tailles personnalisées à 25, 30, 50 ou 60 i/s.</li><li>Enregistrez des projets et jusqu'à 12 modèles personnels, et ouvrez-les sous Windows ou Mac.</li><li>Fonctionne hors ligne. Sans filigrane ni abonnement.</li></ul></section>
+    <section><h2>Formats d'export</h2><ul><li><strong>WebM VP9 avec alpha :</strong> incrustations transparentes légères pour OBS Studio.</li><li><strong>MOV PNG avec alpha :</strong> graphismes sans perte pour vMix et les logiciels de montage.</li><li><strong>MOV ProRes 4444 avec alpha :</strong> flux de montage qui exigent du ProRes.</li><li><strong>MP4 H.264 :</strong> une vidéo légère sur fond opaque.</li></ul></section>
+    <section><h2>Ajouter un bandeau dans OBS Studio</h2><ol><li>Ouvrez Sources, cliquez sur + et choisissez Source média.</li><li>Activez Fichier local et sélectionnez votre WebM ou MOV exporté.</li><li>Activez Boucle.</li><li>Placez la source au-dessus de vos caméras, en bas du canevas.</li></ol><p>Aucune source navigateur, aucun serveur web ni plugin n'est nécessaire.</p></section>
+    <section><h2>Ajouter un tiers inférieur dans vMix</h2><ol><li>Cliquez sur Add Input, choisissez Video et sélectionnez le MOV exporté.</li><li>Activez Loop dans les réglages de l'entrée.</li><li>Placez l'entrée sur un canal d'overlay au-dessus de votre programme.</li></ol></section>
+    <section><h2>Configuration requise</h2><ul><li>Windows 10 ou 11, 64 bits.</li><li>macOS 13 ou ultérieur sur un Mac Apple Silicon.</li><li>Le moteur vidéo est inclus. Aucune connexion Internet n'est nécessaire pour générer les vidéos.</li></ul></section>
+    <section><h2>Questions fréquentes</h2><h3>Comment ajouter un bandeau défilant dans OBS ?</h3><p>Exportez un bandeau WebM ou MOV, ajoutez une Source média dans OBS, choisissez le fichier et activez Boucle. Aucune source navigateur, aucun serveur web ni plugin n'est nécessaire.</p><h3>Comment utiliser un tiers inférieur dans vMix ?</h3><p>Ajoutez le MOV exporté comme entrée vidéo, activez Loop et placez-le sur un canal d'overlay au-dessus de votre programme.</p><h3>Quel format conserve la transparence ?</h3><p>WebM VP9 et MOV (PNG ou ProRes 4444) conservent un canal alpha. Le MP4 H.264 n'a pas de transparence.</p><h3>Kyron Studio a-t-il besoin d'Internet ?</h3><p>Non. Il génère les vidéos hors ligne, et le fichier exporté se lit sans connexion réseau.</p><h3>Est-ce un abonnement ?</h3><p>Non. Les installateurs officiels Windows et Mac coûtent $4 une seule fois, sans filigrane.</p></section>
     <section><h2>Après l’achat</h2><ol><li>Utilisez votre compte GitHub personnel pour payer.</li><li>Acceptez l’invitation GitHub avec le même compte. La livraison peut prendre un peu de temps.</li><li>Ouvrez vos installateurs et choisissez Windows 10/11 x64 ou Mac Apple Silicon.</li></ol><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">Aide au téléchargement</a></p></section>
     <section><h2>Autres outils pour la production en direct</h2><ul><li><a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/fr/">PPTBridge SK</a>: diapositives PowerPoint et PDF dans OBS avec mode présentateur.</li><li><a href="https://srdjankotarlic.github.io/protimer/fr/">ProTimer</a>: minuteur de scène avec écran de retour pour l'orateur et overlay OBS.</li><li><a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a>: pupitre de cues gratuit pour PowerPoint et PDF.</li></ul></section>
   </main>

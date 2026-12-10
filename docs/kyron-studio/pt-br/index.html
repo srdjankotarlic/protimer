@@ -3,8 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kyron Studio | Crie letreiros de vídeo para produções ao vivo</title>
-  <meta name="description" content="Crie letreiros rolantes e textos transparentes sobrepostos offline no Windows e no Mac. Compre o instalador oficial do Kyron Studio.">
+  <title>Kyron Studio | Criador de letreiros de notícias e lower thirds para OBS e vMix</title>
+  <meta name="description" content="Crie letreiros de notícias rolantes e lower thirds transparentes offline no Windows e no Mac. Exporte WebM ou MOV com alfa, ou MP4, de 720p a 4K, para OBS, vMix e editores de vídeo.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://srdjankotarlic.github.io/protimer/kyron-studio/pt-br/">
+<meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Kyron Studio: criador de letreiros de notícias e lower thirds para OBS e vMix">
+  <meta property="og:description" content="Crie letreiros de notícias rolantes e lower thirds transparentes offline no Windows e no Mac. Exporte WebM ou MOV com alfa, ou MP4, de 720p a 4K.">
+  <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png">
+  <meta property="og:image:alt" content="Editor do Kyron Studio com controles de texto, prévia transparente ao vivo e designs de letreiro">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@SKotarlic">
   <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/kyron-studio/pt-br/">
   <!-- i18n:hreflang -->
   <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/">
@@ -18,6 +27,78 @@
   <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/">
   <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/">
   <!-- /i18n:hreflang -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Kyron Studio",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Windows 10/11 x64, macOS 13+ on Apple Silicon",
+      "url": "https://srdjankotarlic.github.io/protimer/kyron-studio/",
+      "image": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png",
+      "description": "App offline que cria letreiros de notícias rolantes e lower thirds transparentes em WebM ou MOV com alfa, ou em MP4, de 720p a 4K.",
+      "author": {
+        "@type": "Person",
+        "name": "Srdjan Kotarlic",
+        "url": "https://github.com/srdjankotarlic"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4",
+        "priceCurrency": "USD",
+        "url": "https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691590"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como adiciono um letreiro rolante no OBS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Exporte um letreiro WebM ou MOV no Kyron Studio, adicione uma Fonte de mídia no OBS, escolha o arquivo e ative Repetir. Não é preciso fonte de navegador, servidor web nem plugin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como uso um lower third no vMix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Adicione o MOV exportado como entrada de vídeo no vMix, ative Loop e coloque-o em um canal de overlay acima do seu programa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual formato mantém a transparência?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WebM VP9 e MOV (PNG ou ProRes 4444) mantêm o canal alfa. MP4 H.264 não tem transparência e serve para uma barra opaca."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O Kyron Studio precisa de internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O Kyron Studio cria os vídeos offline após a instalação, e o arquivo exportado reproduz sem rede."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "É uma assinatura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Os instaladores oficiais para Windows e Mac custam $4 uma única vez. Sem marca d'água e sem assinatura."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
   <link rel="stylesheet" href=".././style.css">
 <!-- i18n:style -->
 <style>
@@ -35,7 +116,7 @@
 <body>
   <main>
     <header><strong>Kyron Studio</strong><nav aria-label="Idioma"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Português (Brasil)</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="../sr/">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="./" aria-current="page">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
-    <h1>Crie letreiros de vídeo para produções ao vivo</h1>
+    <h1>Criador de letreiros de notícias e lower thirds para OBS e vMix</h1>
     <p class="lead">Adicione seu texto, sua marca e as artes do cliente. Exporte um vídeo pronto para o seu evento ao vivo, telão ou edição.</p>
     <p><a class="button" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691590">Comprar Kyron Studio · $4 pagamento único</a></p>
     <p>Instaladores oficiais do Kyron Studio para Windows e Mac.</p>
@@ -49,6 +130,13 @@
       <p>O exemplo tem 960 × 540 a 12 FPS. As exportações de produção aceitam tamanhos personalizados e taxas de quadros maiores. O MOV preserva a transparência. Confira a reprodução e o suporte a canal alfa na sua instalação do vMix antes de entrar no ar.</p>
     </section>
     <section><h2>Do texto ao vídeo</h2><ul><li>Crie um letreiro rolante ou uma tarja estática.</li><li>Escolha entre 15 estilos ou use seus próprios logotipos, artes e fontes.</li><li>Exporte WebM e MOV transparentes ou MP4 compacto.</li></ul></section>
+    <section><h2>O que as pessoas criam com o Kyron Studio</h2><ul><li><strong>Letreiro de notícias para lives:</strong> uma linha de manchetes ou patrocinadores rolando na parte inferior de uma transmissão no OBS ou vMix.</li><li><strong>Lower thirds transparentes:</strong> nomes e cargos de palestrantes para conferências, cultos, podcasts e webinars, com o seu logo.</li><li><strong>Barras de plantão e esportes:</strong> designs editáveis prontos Breaking, News, Sports e Business.</li><li><strong>Telas de eventos e LED:</strong> um texto rolando em loop para saguões, palcos e sinalização de eventos.</li><li><strong>Edição de vídeo:</strong> uma sobreposição MOV transparente para Premiere Pro, DaVinci Resolve ou Final Cut Pro.</li></ul></section>
+    <section><h2>Recursos</h2><ul><li>15 designs editáveis: Text only, Studio, Live, News, Breaking, Sports, Business, Rounded, Glass, Outline, Gradient, Diagonal, Double stripe, Neon e Minimal.</li><li>Rolagem para a esquerda ou para a direita, ou texto fixo, com prévia ao vivo do ciclo completo.</li><li>Importe logos e artes de clientes em PNG, JPG, WebP e SVG, com até 12 camadas de imagem.</li><li>Importe suas próprias fontes TTF, OTF, WOFF e WOFF2.</li><li>Modo somente texto: letras sobre um fundo totalmente transparente.</li><li>720p, 1080p, 1440p, 4K ou tamanhos personalizados a 25, 30, 50 ou 60 FPS.</li><li>Salve projetos e até 12 designs pessoais, e abra-os no Windows ou no Mac.</li><li>Funciona offline. Sem marca d'água e sem assinatura.</li></ul></section>
+    <section><h2>Formatos de exportação</h2><ul><li><strong>WebM VP9 com alfa:</strong> overlays transparentes leves para o OBS Studio.</li><li><strong>MOV PNG com alfa:</strong> gráficos sem perdas para vMix e editores de vídeo.</li><li><strong>MOV ProRes 4444 com alfa:</strong> fluxos de edição que exigem ProRes.</li><li><strong>MP4 H.264:</strong> um vídeo leve com fundo opaco.</li></ul></section>
+    <section><h2>Adicionar um letreiro no OBS Studio</h2><ol><li>Abra Fontes, clique em + e escolha Fonte de mídia.</li><li>Ative Arquivo local e selecione o WebM ou MOV exportado.</li><li>Ative Repetir.</li><li>Posicione a fonte acima das câmeras, na parte inferior da tela.</li></ol><p>Não é preciso fonte de navegador, servidor web nem plugin.</p></section>
+    <section><h2>Adicionar um lower third no vMix</h2><ol><li>Clique em Add Input, escolha Video e selecione o MOV exportado.</li><li>Ative Loop nas configurações da entrada.</li><li>Coloque a entrada em um canal de overlay acima do seu programa.</li></ol></section>
+    <section><h2>Requisitos do sistema</h2><ul><li>Windows 10 ou 11, 64 bits.</li><li>macOS 13 ou posterior em um Mac com Apple Silicon.</li><li>O mecanismo de vídeo está incluído. Não é preciso internet para criar os vídeos.</li></ul></section>
+    <section><h2>Perguntas frequentes</h2><h3>Como adiciono um letreiro rolante no OBS?</h3><p>Exporte um letreiro WebM ou MOV, adicione uma Fonte de mídia no OBS, escolha o arquivo e ative Repetir. Não é preciso fonte de navegador, servidor web nem plugin.</p><h3>Como uso um lower third no vMix?</h3><p>Adicione o MOV exportado como entrada de vídeo, ative Loop e coloque-o em um canal de overlay acima do seu programa.</p><h3>Qual formato mantém a transparência?</h3><p>WebM VP9 e MOV (PNG ou ProRes 4444) mantêm o canal alfa. MP4 H.264 não tem transparência.</p><h3>O Kyron Studio precisa de internet?</h3><p>Não. Ele cria os vídeos offline, e o arquivo exportado reproduz sem rede.</p><h3>É uma assinatura?</h3><p>Não. Os instaladores oficiais para Windows e Mac custam $4 uma única vez, sem marca d'água.</p></section>
     <section><h2>Depois da compra</h2><ol><li>Use sua conta pessoal do GitHub no pagamento.</li><li>Aceite o convite do GitHub com a mesma conta. A entrega pode demorar um pouco.</li><li>Abra seus instaladores e escolha Windows 10/11 x64 ou Mac com Apple Silicon.</li></ol><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">Ajuda com o download</a></p></section>
     <section><h2>Mais ferramentas para produção ao vivo</h2><ul><li><a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/pt-br/">PPTBridge SK</a>: slides de PowerPoint e PDF no OBS com modo apresentador.</li><li><a href="https://srdjankotarlic.github.io/protimer/pt-br/">ProTimer</a>: timer de palco com monitor de retorno para o palestrante e overlay para OBS.</li><li><a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a>: mesa de cues gratuita para PowerPoint e PDF.</li></ul></section>
   </main>
