@@ -25,6 +25,7 @@
   "26dab9d9c1": "<a href=\"{{0}}\">PPTBridge SK</a>: diapositives PowerPoint et PDF dans OBS avec mode présentateur.",
   "4febf9cf01": "<a href=\"{{0}}\">ProTimer</a>: minuteur de scène avec écran de retour pour l'orateur et overlay OBS.",
   "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: pupitre de cues gratuit pour PowerPoint et PDF.",
+  "7ab551270c": "Par <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, développeur indépendant d’outils pour la production live",
   "118575ecd0": "Application hors ligne qui génère des bandeaux d'actualité défilants et des tiers inférieurs transparents en WebM ou MOV avec alpha, ou en MP4, de 720p à 4K.",
   "61a1c35ab7": "Comment ajouter un bandeau défilant dans OBS ?",
   "59a613f554": "Exportez un bandeau WebM ou MOV depuis Kyron Studio, ajoutez une Source média dans OBS, choisissez le fichier et activez Boucle. Aucune source navigateur, aucun serveur web ni plugin n'est nécessaire.",

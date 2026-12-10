@@ -25,6 +25,7 @@
   "26dab9d9c1": "<a href=\"{{0}}\">PPTBridge SK</a>: slides de PowerPoint e PDF no OBS com modo apresentador.",
   "4febf9cf01": "<a href=\"{{0}}\">ProTimer</a>: timer de palco com monitor de retorno para o palestrante e overlay para OBS.",
   "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: mesa de cues gratuita para PowerPoint e PDF.",
+  "7ab551270c": "Por <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, desenvolvedor independente de ferramentas para produção ao vivo",
   "118575ecd0": "App offline que cria letreiros de notícias rolantes e lower thirds transparentes em WebM ou MOV com alfa, ou em MP4, de 720p a 4K.",
   "61a1c35ab7": "Como adiciono um letreiro rolante no OBS?",
   "59a613f554": "Exporte um letreiro WebM ou MOV no Kyron Studio, adicione uma Fonte de mídia no OBS, escolha o arquivo e ative Repetir. Não é preciso fonte de navegador, servidor web nem plugin.",

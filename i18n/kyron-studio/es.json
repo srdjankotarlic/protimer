@@ -25,6 +25,7 @@
   "26dab9d9c1": "<a href=\"{{0}}\">PPTBridge SK</a>: diapositivas de PowerPoint y PDF en OBS con vista del presentador.",
   "4febf9cf01": "<a href=\"{{0}}\">ProTimer</a>: temporizador de escenario con monitor para el orador y overlay para OBS.",
   "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: mesa de cues gratuita para PowerPoint y PDF.",
+  "7ab551270c": "Por <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, desarrollador independiente de herramientas para producción en vivo",
   "118575ecd0": "Aplicación sin conexión que genera rótulos de noticias en movimiento y rótulos inferiores transparentes en WebM o MOV con alfa, o en MP4, de 720p a 4K.",
   "61a1c35ab7": "¿Cómo añado un rótulo en movimiento a OBS?",
   "59a613f554": "Exporta un rótulo WebM o MOV desde Kyron Studio, añade una Fuente multimedia en OBS, elige el archivo y activa Bucle. No necesitas fuente de navegador, servidor web ni plugin.",
