@@ -24,7 +24,11 @@ module.exports = async function smokeAlerts({controlWin,getOutput,getSecondary,d
       S.useWarnColors=false;S.warnRed='#ff4540';S.overtime=true;S.secondary.overtime=true;syncDualUI();`);
     const setup = async (a,b) => ctl(`S.soundZero=${a};S.secondary.soundZero=${b};
       setDuration(10000);secondaryDuration(10000);bothRunning(true);window.__alertCalls=0;`);
-    const expire = async (which) => ctl(`${which.map(id=>(id==='t1'?'S':'S.secondary')+'.endAt=Date.now()-20;').join('')}send();tickCountdown();`);
+    // Digits sample the host's whole second (and hold a run's opening reading
+    // until the next beat), so a deadline only a few ms past may still read 0:01
+    // by design. Put it a full second back: the live crossing is due now and the
+    // sampled second is past it too, independent of runner speed.
+    const expire = async (which) => ctl(`${which.map(id=>(id==='t1'?'S':'S.secondary')+'.endAt=Date.now()-1000;').join('')}send();tickCountdown();`);
     await setup(true,false);await expire(['t1','t2']);
     check('ALERT_T1_ONLY_ONCE',await ctl('window.__alertCalls===1'));
     await ctl('tickCountdown();tickCountdown();send();');
