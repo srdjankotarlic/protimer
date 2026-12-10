@@ -1,0 +1,35 @@
+{
+  "languages": [
+    "de",
+    "es",
+    "fr",
+    "it",
+    "pt-br",
+    "ja",
+    "ko"
+  ],
+  "sitemap": "docs/sitemap.xml",
+  "lastmod": "2026-12-10",
+  "groups": [
+    {
+      "id": "home",
+      "source": "docs/index.html",
+      "url": "https://srdjankotarlic.github.io/protimer/",
+      "switcherAnchor": "    <a class=\"btn primary\" href=\"#download\">",
+      "extraCss": ".nav .i18n-lang{flex-shrink:0}\n.nav .i18n-lang>summary{padding:7px 10px;font-size:14px}\n@media(max-width:560px){.nav .i18n-lang>summary{padding:6px 8px;font-size:0;gap:0}.nav .i18n-lang>summary svg{width:16px;height:16px}}",
+      "translatedCss": ".nav a.lnk,.nav .btn{white-space:nowrap}\n@media(max-width:1240px){.nav a.lnk{display:none}.mobile-nav{display:block}}"
+    },
+    {
+      "id": "kyron-studio",
+      "source": "docs/kyron-studio/index.html",
+      "url": "https://srdjankotarlic.github.io/protimer/kyron-studio/",
+      "manual": {
+        "sr": "docs/kyron-studio/sr/index.html"
+      },
+      "switcher": "nav"
+    }
+  ],
+  "externalLocalized": [
+    "https://srdjankotarlic.github.io/pptbridge-sk-obs/"
+  ]
+}
