@@ -392,6 +392,8 @@ If you use ProTimer on a show, a ⭐ or a quick note about what worked (or didn'
 
 Present PDFs or PowerPoint decks in OBS with [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/). Give the audience clean slides and the speaker a separate presenter view. [See installer access](https://srdjankotarlic.github.io/protimer/download/).
 
+Run every PowerPoint and PDF of the show from one desk with [StageDeck](https://github.com/srdjankotarlic/stagedeck), which is free and open source. It puts fullscreen slides on the projector and Presenter View on the speaker monitor, with optional Stream Deck XL control.
+
 ---
 
 ## 👤 Author
