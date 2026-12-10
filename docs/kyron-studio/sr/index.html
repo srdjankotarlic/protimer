@@ -3,9 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kyron Studio | Napravi video-kajron za prenos</title>
+  <title>Kyron Studio | Pravljenje kajrona i natpisa za OBS i vMix</title>
   <meta name="author" content="Srdjan Kotarlic">
-<meta name="description" content="Napravi pokretni kajron ili prozirni natpis na Windows i Mac računaru. Kupi zvanični Kyron Studio instalater.">
+  <meta name="description" content="Napravi pokretni kajron (news ticker) i prozirne natpise (lower thirds) bez interneta na Windows i Mac računaru. Izvoz u WebM ili MOV sa providnošću, ili MP4, od 720p do 4K.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://srdjankotarlic.github.io/protimer/kyron-studio/sr/">
+  <meta property="og:title" content="Kyron Studio: pravljenje kajrona i natpisa za OBS i vMix">
+  <meta property="og:description" content="Pokretni kajron i prozirni natpisi bez interneta na Windows i Mac računaru. WebM ili MOV sa providnošću, ili MP4, od 720p do 4K.">
+  <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/kyron-studio/sr/">
   <!-- i18n:hreflang -->
   <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/">
@@ -36,7 +42,7 @@
 <body>
   <main>
     <header><strong>Kyron Studio</strong><nav aria-label="Izbor jezika"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Srpski</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="./" aria-current="page">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
-    <h1>Napravi video-kajron za prenos</h1>
+    <h1>Pravljenje kajrona i natpisa za OBS i vMix</h1>
     <p class="lead">Dodaj tekst, logotip i klijentovu grafiku. Izvezi gotov video za prenos, ekran ili montažu.</p>
     <p class="byline" style="margin:10px 0 0;font-size:15px;opacity:.85">Autor: <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, nezavisni developer alata za živu produkciju</p>
     <p><a class="button" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691590">Kyron Studio · 4 USD jednokratno</a></p>
@@ -51,6 +57,13 @@
       <p>Primer je 960 × 540 sa 12 frejmova u sekundi. Za produkciju izaberi rezoluciju i brzinu frejmova projekta. MOV čuva prozirnost. Pre prenosa proveri reprodukciju i alpha podršku u svojoj vMix instalaciji.</p>
     </section>
     <section><h2>Od teksta do videa</h2><ul><li>Napravi pokretni kajron ili statični natpis.</li><li>Izaberi jedan od 15 stilova ili ubaci svoje logotipe, grafiku i fontove.</li><li>Izvezi prozirni WebM ili MOV, ili manji MP4.</li></ul></section>
+    <section><h2>Za šta se koristi Kyron Studio</h2><ul><li><strong>Kajron za prenos uživo:</strong> naslovi ili sponzori koji teku dnom OBS ili vMix prenosa.</li><li><strong>Prozirni natpisi:</strong> ime i funkcija govornika za konferencije, bogosluženja, podkaste i vebinare, sa tvojim logotipom.</li><li><strong>Trake za vesti i sport:</strong> gotovi Breaking, News, Sports i Business dizajni koje možeš menjati.</li><li><strong>Ekrani u sali i LED zidovi:</strong> tekst koji se vrti u petlji za holove, bine i oznake na događajima.</li><li><strong>Montaža:</strong> prozirni MOV preko snimka u programima Premiere Pro, DaVinci Resolve ili Final Cut Pro.</li></ul></section>
+    <section><h2>Mogućnosti</h2><ul><li>15 dizajna koje možeš menjati: Text only, Studio, Live, News, Breaking, Sports, Business, Rounded, Glass, Outline, Gradient, Diagonal, Double stripe, Neon i Minimal.</li><li>Tekst ide ulevo ili udesno, ili stoji, uz pregled celog kruga teksta uživo.</li><li>Uvoz PNG, JPG, WebP i SVG logotipa i grafike klijenta, do 12 slojeva sa slikama.</li><li>Uvoz sopstvenih TTF, OTF, WOFF i WOFF2 fontova.</li><li>Režim samo tekst: slova preko potpuno providne pozadine.</li><li>720p, 1080p, 1440p, 4K ili proizvoljna veličina, 25, 30, 50 ili 60 FPS.</li><li>Čuvanje projekata i do 12 svojih dizajna, koji se otvaraju i na Windowsu i na Macu.</li><li>Radi bez interneta. Bez vodenog žiga i bez pretplate.</li></ul></section>
+    <section><h2>Formati za izvoz</h2><ul><li><strong>WebM VP9 sa providnošću:</strong> mali prozirni slojevi za OBS Studio.</li><li><strong>MOV PNG sa providnošću:</strong> grafika bez gubitka kvaliteta za vMix i montažu.</li><li><strong>MOV ProRes 4444 sa providnošću:</strong> za montažu kojoj treba ProRes.</li><li><strong>MP4 H.264:</strong> mali video sa punom pozadinom.</li></ul></section>
+    <section><h2>Kajron u OBS Studiju</h2><ol><li>Otvori Sources, klikni + i izaberi Media Source.</li><li>Uključi Local File i izaberi izvezeni WebM ili MOV.</li><li>Uključi Loop.</li><li>Postavi izvor iznad kamera, na dno slike.</li></ol><p>Ne treba ti Browser Source, veb server ni dodatak.</p></section>
+    <section><h2>Natpis u vMixu</h2><ol><li>Klikni Add Input, izaberi Video i izvezeni MOV.</li><li>U podešavanjima ulaza uključi Loop.</li><li>Stavi ulaz na overlay kanal iznad programa.</li></ol></section>
+    <section><h2>Sistemski zahtevi</h2><ul><li>Windows 10 ili 11, 64-bitni.</li><li>macOS 13 ili noviji na Macu sa Apple Silicon procesorom.</li><li>Video mašina je uključena. Za izvoz nije potreban internet.</li></ul></section>
+    <section><h2>Česta pitanja</h2><h3>Kako da dodam kajron u OBS?</h3><p>Izvezi WebM ili MOV, dodaj Media Source u OBS-u, izaberi fajl i uključi Loop. Ne treba ti Browser Source, veb server ni dodatak.</p><h3>Kako da koristim natpis u vMixu?</h3><p>Dodaj izvezeni MOV kao video ulaz, uključi Loop i stavi ga na overlay kanal iznad programa.</p><h3>Koji format čuva providnost?</h3><p>WebM VP9 i MOV (PNG ili ProRes 4444) čuvaju alfa kanal. MP4 H.264 nema providnost.</p><h3>Da li Kyron Studiju treba internet?</h3><p>Ne. Video se pravi bez interneta, a izvezeni fajl se pušta bez mreže.</p><h3>Da li je pretplata?</h3><p>Ne. Zvanični instaleri za Windows i Mac koštaju $4 jednom, bez vodenog žiga.</p></section>
     <section><h2>Posle kupovine</h2><ol><li>Za uplatu koristi lični GitHub nalog.</li><li>Prihvati GitHub pozivnicu sa istog naloga. Može proći neko vreme pre nego što stigne.</li><li>Otvori instalere i izaberi Windows 10/11 x64 ili Mac sa Apple Silicon procesorom.</li></ol><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">Pomoć pri preuzimanju</a></p></section>
     <section><h2>Još alata za prenose</h2><ul><li><a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/">PPTBridge SK</a>: PowerPoint i PDF slajdovi u OBS-u sa presenter view prikazom.</li><li><a href="https://srdjankotarlic.github.io/protimer/">ProTimer</a>: tajmer za binu sa monitorom za govornika i OBS prikazom.</li><li><a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a>: besplatan pult za PowerPoint i PDF prezentacije.</li></ul></section>
   </main>

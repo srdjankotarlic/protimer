@@ -3,9 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kyron Studio | Make video tickers for live production</title>
+  <title>Kyron Studio | News Ticker &amp; Lower Third Maker for OBS and vMix</title>
   <meta name="author" content="Srdjan Kotarlic">
-<meta name="description" content="Create scrolling tickers and transparent text overlays offline on Windows and Mac. Buy the official Kyron Studio installer.">
+  <meta name="description" content="Make scrolling news tickers and transparent lower thirds offline on Windows and Mac. Export WebM or MOV with alpha, or MP4, from 720p to 4K for OBS, vMix and video editors.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://srdjankotarlic.github.io/protimer/kyron-studio/">
+  <meta property="og:title" content="Kyron Studio: news ticker and lower third maker for OBS and vMix">
+  <meta property="og:description" content="Make scrolling news tickers and transparent lower thirds offline on Windows and Mac. Export WebM or MOV with alpha, or MP4, from 720p to 4K.">
+  <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png">
+  <meta property="og:image:alt" content="Kyron Studio editor with text controls, a transparent live preview and ticker designs">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@SKotarlic">
   <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/kyron-studio/">
   <!-- i18n:hreflang -->
   <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/kyron-studio/">
@@ -19,6 +27,16 @@
   <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/">
   <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/">
   <!-- /i18n:hreflang -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+  {"@type":"SoftwareApplication","name":"Kyron Studio","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10/11 x64, macOS 13+ on Apple Silicon","url":"https://srdjankotarlic.github.io/protimer/kyron-studio/","image":"https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png","description":"Offline app that renders scrolling news tickers and transparent lower thirds as WebM or MOV with alpha, or MP4, from 720p to 4K.","author":{"@type":"Person","name":"Srdjan Kotarlic","url":"https://github.com/srdjankotarlic"},"offers":{"@type":"Offer","price":"4","priceCurrency":"USD","url":"https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691590"}},
+  {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"How do I add a scrolling ticker to OBS?","acceptedAnswer":{"@type":"Answer","text":"Export a WebM or MOV ticker from Kyron Studio, add a Media Source in OBS, choose the file and turn on Loop. No browser source, web server or plugin is needed."}},
+  {"@type":"Question","name":"How do I use a lower third in vMix?","acceptedAnswer":{"@type":"Answer","text":"Add the exported MOV as a video input in vMix, turn on Loop and put it on an overlay channel above your program."}},
+  {"@type":"Question","name":"Which format keeps transparency?","acceptedAnswer":{"@type":"Answer","text":"WebM VP9 and MOV (PNG or ProRes 4444) keep an alpha channel. MP4 H.264 has no transparency and suits an opaque bar."}},
+  {"@type":"Question","name":"Does Kyron Studio need the internet?","acceptedAnswer":{"@type":"Answer","text":"No. Kyron Studio renders videos offline after installation, and the exported file plays without a network connection."}},
+  {"@type":"Question","name":"Is it a subscription?","acceptedAnswer":{"@type":"Answer","text":"No. The official Windows and Mac installers cost $4 once. There is no watermark and no subscription."}}]}]}
+  </script>
   <link rel="stylesheet" href="./style.css">
 <!-- i18n:style -->
 <style>
@@ -36,7 +54,7 @@
 <body>
   <main>
     <header><strong>Kyron Studio</strong><nav aria-label="Language"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>English</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="./" aria-current="page">English</a><a hreflang="sr" lang="sr" href="sr/">Srpski</a><a hreflang="de" lang="de" href="de/">Deutsch</a><a hreflang="es" lang="es" href="es/">Español</a><a hreflang="fr" lang="fr" href="fr/">Français</a><a hreflang="it" lang="it" href="it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="ja/">日本語</a><a hreflang="ko" lang="ko" href="ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
-    <h1>Make video tickers for live production</h1>
+    <h1>News ticker and lower third maker for OBS and vMix</h1>
     <p class="lead">Add your text, branding and client graphics. Export a ready-to-use video for your live show, screen or edit.</p>
     <p class="byline" style="margin:10px 0 0;font-size:15px;opacity:.85">By <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, independent developer of live-production tools</p>
     <p><a class="button" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691590">Get Kyron Studio · $4 once</a></p>
@@ -51,6 +69,13 @@
       <p>The sample is 960 × 540 at 12 FPS. Production exports support custom sizes and higher frame rates. The MOV preserves transparency. Check playback and alpha support in your vMix installation before going live.</p>
     </section>
     <section><h2>From text to video</h2><ul><li>Make a scrolling ticker or a static lower third.</li><li>Choose from 15 styles or use your own logos, artwork and fonts.</li><li>Export transparent WebM and MOV or compact MP4.</li></ul></section>
+    <section><h2>What people make with Kyron Studio</h2><ul><li><strong>Livestream news ticker:</strong> a scrolling headline or sponsor crawl along the bottom of an OBS or vMix stream.</li><li><strong>Transparent lower thirds:</strong> speaker names and titles for conferences, church services, podcasts and webinars, with your logo.</li><li><strong>Breaking news and sports bars:</strong> ready-made Breaking, News, Sports and Business designs you can edit.</li><li><strong>Venue and LED screens:</strong> a looping text crawl for lobbies, stages and event signage.</li><li><strong>Video edits:</strong> a transparent MOV overlay for Premiere Pro, DaVinci Resolve or Final Cut Pro.</li></ul></section>
+    <section><h2>Features</h2><ul><li>15 editable designs: Text only, Studio, Live, News, Breaking, Sports, Business, Rounded, Glass, Outline, Gradient, Diagonal, Double stripe, Neon and Minimal.</li><li>Scroll left or right, or keep the text static, with a live preview of the whole text cycle.</li><li>Import PNG, JPG, WebP and SVG logos and client artwork, with up to 12 image layers.</li><li>Import your own TTF, OTF, WOFF and WOFF2 fonts.</li><li>Text only mode: letters over a fully transparent background.</li><li>720p, 1080p, 1440p, 4K or custom sizes at 25, 30, 50 or 60 FPS.</li><li>Save projects and up to 12 personal designs, and open them on Windows or Mac.</li><li>Works offline. No watermark and no subscription.</li></ul></section>
+    <section><h2>Export formats</h2><ul><li><strong>WebM VP9 with alpha:</strong> small transparent overlays for OBS Studio.</li><li><strong>MOV PNG with alpha:</strong> lossless graphics for vMix and video editors.</li><li><strong>MOV ProRes 4444 with alpha:</strong> editing workflows that need ProRes.</li><li><strong>MP4 H.264:</strong> a small video with an opaque background.</li></ul></section>
+    <section><h2>Add a ticker to OBS Studio</h2><ol><li>Open Sources, click +, and choose Media Source.</li><li>Enable Local File and select your exported WebM or MOV.</li><li>Enable Loop.</li><li>Place the source above your cameras, at the bottom of the canvas.</li></ol><p>You do not need a Browser Source, a web server or a plugin.</p></section>
+    <section><h2>Add a lower third to vMix</h2><ol><li>Click Add Input, choose Video and select the exported MOV.</li><li>Turn on Loop in the input settings.</li><li>Put the input on an overlay channel above your program.</li></ol></section>
+    <section><h2>System requirements</h2><ul><li>Windows 10 or 11, 64-bit.</li><li>macOS 13 or later on a Mac with Apple Silicon.</li><li>The video engine is included. No internet connection is needed to render.</li></ul></section>
+    <section><h2>Frequently asked questions</h2><h3>How do I add a scrolling ticker to OBS?</h3><p>Export a WebM or MOV ticker, add a Media Source in OBS, choose the file and turn on Loop. No browser source, web server or plugin is needed.</p><h3>How do I use a lower third in vMix?</h3><p>Add the exported MOV as a video input, turn on Loop and put it on an overlay channel above your program.</p><h3>Which format keeps transparency?</h3><p>WebM VP9 and MOV (PNG or ProRes 4444) keep an alpha channel. MP4 H.264 has no transparency.</p><h3>Does Kyron Studio need the internet?</h3><p>No. It renders videos offline, and the exported file plays without a network connection.</p><h3>Is it a subscription?</h3><p>No. The official Windows and Mac installers cost $4 once, with no watermark.</p></section>
     <section><h2>After you buy</h2><ol><li>Use your personal GitHub account at checkout.</li><li>Accept the GitHub invitation with the same account. Delivery may take time.</li><li>Open your installers and choose Windows 10/11 x64 or Mac with Apple Silicon.</li></ol><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">Download support</a></p></section>
     <section><h2>More tools for live production</h2><ul><li><a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/">PPTBridge SK</a>: PowerPoint and PDF slides in OBS with presenter view.</li><li><a href="https://srdjankotarlic.github.io/protimer/">ProTimer</a>: stage timer with confidence monitor and OBS overlay.</li><li><a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a>: free PowerPoint and PDF cue desk.</li></ul></section>
   </main>
