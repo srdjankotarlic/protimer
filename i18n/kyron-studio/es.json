@@ -82,5 +82,7 @@
   "da88052104": "Añade el MOV exportado como entrada de vídeo, activa Loop y colócalo en un canal de overlay sobre tu programa.",
   "af371f5a33": "WebM VP9 y MOV (PNG o ProRes 4444) conservan el canal alfa. MP4 H.264 no tiene transparencia.",
   "7b40619714": "No. Genera los vídeos sin conexión, y el archivo exportado se reproduce sin red.",
-  "8fe7f79016": "No. Los instaladores oficiales para Windows y Mac cuestan {{0}} una sola vez, sin marca de agua."
+  "8fe7f79016": "No. Los instaladores oficiales para Windows y Mac cuestan {{0}} una sola vez, sin marca de agua.",
+  "44bd411873": "<a class=\"button\" href=\"{{0}}\">itch.io · {{1}}+</a>",
+  "116b8656e8": "Para las compras en itch.io, usa el enlace de descarga de tu recibo. Los pasos siguientes se aplican a las compras en GitHub."
 }
