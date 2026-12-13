@@ -10,7 +10,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent develop
 
 Built for conference operators, church media teams, theatre and event crews, webinar hosts and livestream producers who need speakers to finish on time.
 
-<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Get ProTimer · $1 one-time</strong></a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark · Source code under the MIT License</p>
+<p align="center"><a href="https://srdjankotarlic.itch.io/protimer"><strong>Buy ProTimer on itch.io · $1 minimum</strong></a> · <a href="https://srdjankotarlic.github.io/protimer/download/">GitHub purchase · $1</a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark · Source code under the MIT License</p>
 
 <p align="center">
   <a href="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml/badge.svg"></a>
@@ -64,15 +64,19 @@ I now charge **$1 once for the official installers**. That helps me keep time as
 
 ## Download and install
 
+**[Buy on itch.io from $1](https://srdjankotarlic.itch.io/protimer)** for Windows 10/11 x64 or Apple Silicon Mac. No GitHub account is needed. Open the download page after payment or use the link in your receipt. Choose the Windows Setup `.exe` or the Mac `.dmg`. You only need to buy once.
+
+**If you prefer GitHub Sponsors**
+
 1. **[Buy ProTimer for $1](https://srdjankotarlic.github.io/protimer/download/)** through GitHub Sponsors using your personal GitHub account.
 2. After payment verification, accept the GitHub invitation with the account you used to pay.
 3. Open [ProTimer downloads](https://github.com/protimer-downloads/protimer-installers) and choose your installer. [Downloads for earlier buyers](https://github.com/protimer-downloads/installers) are available through the original invitation.
 
-**Already running ProTimer?** Download the installer manually after accepting the invitation. Run Windows Setup in the existing installation folder or replace the Mac app from the DMG.
+**Already running ProTimer?** Download the installer from the store you used. Run Windows Setup in the existing installation folder or replace the Mac app from the DMG.
 
 > **Download one recommended installer for your computer.** GitHub's automatic `Source code` ZIP and TAR.GZ files are for developers and will not install ProTimer.
 
-| Your computer | Recommended download | Install |
+| Your computer | GitHub download | Install |
 |---|---|---|
 | Apple Silicon Mac (M1 or newer) | **[Download the macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** | Open the DMG and drag **ProTimer** to Applications. |
 | Windows 10/11 x64 | **[Download the Windows installer](https://srdjankotarlic.github.io/protimer/download/)** | Run Setup and follow the installer. |
