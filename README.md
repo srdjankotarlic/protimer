@@ -12,6 +12,8 @@ Built for conference operators, church media teams, theatre and event crews, web
 
 <p align="center"><a href="https://srdjankotarlic.itch.io/protimer"><strong>Buy ProTimer on itch.io · $1 minimum</strong></a> · <a href="https://srdjankotarlic.github.io/protimer/download/">GitHub purchase · $1</a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark · Source code under the MIT License</p>
 
+<p align="center"><a href="https://srdjankotarlic.github.io/protimer/watch/"><img src="docs/live-panel.jpg" width="620" alt="Watch the 54-second ProTimer walkthrough · Run a panel, add time and send a speaker cue"><br><strong>▶ Watch the 54-second ProTimer walkthrough · Run a panel, add time and send a speaker cue</strong></a></p>
+
 <p align="center">
   <a href="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://srdjankotarlic.github.io/protimer/download/"><img alt="Latest release" src="https://img.shields.io/badge/stable-2.8.2-228b3c"></a>
