@@ -8,6 +8,8 @@
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Kupi ProTimer · 1 USD jednokratno</strong></a><br>Windows 10/11 x64 · Mac sa Apple Silicon čipom · Uključena integracija za Stream Deck XL<br>Bez pretplate i vodenog žiga</p>
 
+<p align="center"><a href="https://srdjankotarlic.github.io/protimer/watch/"><img src="docs/live-panel.jpg" width="620" alt="Pogledaj ProTimer za 54 sekunde · Vođenje panela, dodavanje vremena i poruke govorniku"><br><strong>▶ Pogledaj ProTimer za 54 sekunde · Vođenje panela, dodavanje vremena i poruke govorniku</strong></a></p>
+
 <p align="center">
   <a href="README.md"><strong>English</strong></a> ·
   <a href="https://srdjankotarlic.github.io/protimer/"><strong>Stranica proizvoda</strong></a> ·
