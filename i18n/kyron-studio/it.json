@@ -82,5 +82,7 @@
   "da88052104": "Aggiungi il MOV esportato come input video, attiva Loop e mettilo su un canale overlay sopra il programma.",
   "af371f5a33": "WebM VP9 e MOV (PNG o ProRes 4444) mantengono il canale alfa. MP4 H.264 non ha trasparenza.",
   "7b40619714": "No. Crea i video offline, e il file esportato si riproduce senza rete.",
-  "8fe7f79016": "No. Gli installer ufficiali per Windows e Mac costano {{0}} una tantum, senza filigrana."
+  "8fe7f79016": "No. Gli installer ufficiali per Windows e Mac costano {{0}} una tantum, senza filigrana.",
+  "44bd411873": "<a class=\"button\" href=\"{{0}}\">itch.io · {{1}}+</a>",
+  "116b8656e8": "Per gli acquisti su itch.io, usa il link di download nella ricevuta. I passaggi seguenti riguardano gli acquisti su GitHub."
 }
