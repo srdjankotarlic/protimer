@@ -24,7 +24,7 @@
   "bd6ebb992a": "ライブ制作のためのその他のツール",
   "26dab9d9c1": "<a href=\"{{0}}\">PPTBridge SK</a>: 発表者ビュー付きで PowerPoint と PDF のスライドを OBS に表示。",
   "4febf9cf01": "<a href=\"{{0}}\">ProTimer</a>: スピーカー用コンフィデンスモニターと OBS オーバーレイを備えたステージタイマー。",
-  "6f386c195b": "<a href=\"{{0}}\">StageDeck</a>: PowerPoint と PDF のための無料キューデスク。",
+  "d4053d04ad": "<a href=\"{{0}}\">StageDeck</a>: PowerPoint と PDF のためのキューデスク（{{1}}）。",
   "7ab551270c": "開発者：<a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>（ライブ制作ツールの個人開発者）",
   "118575ecd0": "スクロールするニュースティッカーと透過ロワーサードを、アルファ付きの WebM・MOV または MP4（720p〜4K）で書き出すオフラインアプリ。",
   "61a1c35ab7": "OBS にスクロールするティッカーを追加するには？",
