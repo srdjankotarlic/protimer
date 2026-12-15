@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How to Add Lower Thirds in OBS Studio (Transparent, No Plugin)</title>
+  <meta name="description" content="Add professional lower thirds to OBS Studio as a transparent WebM video: no plugin, no Browser Source, no web server. Make them offline with Kyron Studio for $4 once." />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/guides/obs-lower-thirds.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="How to Add Lower Thirds in OBS Studio (Transparent, No Plugin)" />
+  <meta property="og:description" content="Add professional lower thirds to OBS Studio as a transparent WebM video: no plugin, no Browser Source, no web server. Make them offline with Kyron Studio for $4 once." />
+  <meta property="og:url" content="https://srdjankotarlic.github.io/protimer/guides/obs-lower-thirds.html" />
+  <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/og-banner.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="stylesheet" href="guide.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a plugin for lower thirds in OBS?", "acceptedAnswer": {"@type": "Answer", "text": "No. A transparent WebM in a Media Source shows the lower third without any plugin."}}, {"@type": "Question", "name": "Which format keeps transparency in OBS?", "acceptedAnswer": {"@type": "Answer", "text": "WebM VP9 with alpha is the best choice for OBS. Use MOV with alpha for vMix, Premiere Pro or DaVinci Resolve."}}, {"@type": "Question", "name": "Can I make a scrolling news ticker the same way?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Kyron Studio exports looping scrolling tickers in the same transparent formats."}}, {"@type": "Question", "name": "How much does Kyron Studio cost?", "acceptedAnswer": {"@type": "Answer", "text": "$4 once on itch.io or GitHub Sponsors, for Windows and Mac. No watermark and no subscription."}}]}</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../favicon.png" alt="" /><a class="brand" href="../">ProTimer</a><nav><a href="./">Guides</a><a href="../#features">Features</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a></nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">OBS lower thirds</div>
+  <h1>How to add lower thirds in OBS Studio without a plugin</h1>
+  <p class="lede">The simplest reliable lower third in OBS is a short transparent video in a Media Source. It needs no plugin, no Browser Source and no internet connection during the show.</p>
+  <div class="meta"><span>OBS Studio</span><span>Transparent WebM</span><span>vMix MOV</span><span>Windows & Mac</span></div>
+  
+  <h2>Three ways to do lower thirds in OBS</h2>
+  <ul><li><strong>Image Source (PNG):</strong> quick, but static and with no animation.</li><li><strong>Browser Source with HTML templates:</strong> flexible, but you depend on a local server, scripts and the template author.</li><li><strong>Media Source with a transparent video:</strong> animated, reliable and identical on every computer. This guide uses this method.</li></ul>
+  <h2>Step 1: make the lower third</h2>
+  <ol><li>Open <a href="../kyron-studio/">Kyron Studio</a> and choose a design (Studio, News, Glass, Minimal and 11 more) or Text only.</li><li>Type the name and title, add your logo, pick fonts and colours.</li><li>Choose static or scrolling text and the canvas size (1080p for most streams).</li><li>Export <strong>WebM VP9 with alpha</strong> for OBS (or MOV for vMix and video editors).</li></ol>
+  <h2>Step 2: add it to OBS</h2>
+  <ol><li>In Sources click <strong>+</strong> and choose <strong>Media Source</strong>.</li><li>Enable <strong>Local File</strong> and select the exported WebM.</li><li>Turn on <strong>Loop</strong> so the lower third or ticker stays on screen until you hide it.</li><li>Place it above your camera sources in the scene.</li><li>Show and hide it with the eye icon, a hotkey, or a Stream Deck key.</li></ol>
+  <h2>Tips for clean results</h2>
+  <ul><li>Export at the same resolution as your OBS canvas to avoid scaling blur.</li><li>Keep text inside the bottom third and away from the edges (title-safe area).</li><li>Make one file per speaker and put them in a scene or group for each segment.</li><li>Play every file once in OBS before going live.</li></ul>
+  <h2>Frequently asked questions</h2>
+  <h3>Do I need a plugin for lower thirds in OBS?</h3><p>No. A transparent WebM in a Media Source shows the lower third without any plugin.</p><h3>Which format keeps transparency in OBS?</h3><p>WebM VP9 with alpha is the best choice for OBS. Use MOV with alpha for vMix, Premiere Pro or DaVinci Resolve.</p><h3>Can I make a scrolling news ticker the same way?</h3><p>Yes. Kyron Studio exports looping scrolling tickers in the same transparent formats.</p><h3>How much does Kyron Studio cost?</h3><p>$4 once on itch.io or GitHub Sponsors, for Windows and Mac. No watermark and no subscription.</p>
+  <div class="cta-row"><a class="btn primary" href="https://srdjankotarlic.itch.io/kyron-studio">Get Kyron Studio on itch.io · $4 once</a><a class="btn secondary" href="../kyron-studio/">Kyron Studio features</a></div>
+  <div class="next"><strong>Need a countdown on stream too?</strong> <a href="obs-countdown-timer-phone-remote.html">Add an OBS countdown timer with a phone remote</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">All ProTimer guides</a> | <a href="https://github.com/srdjankotarlic/protimer/discussions">Setup questions</a></div></footer>
+</body>
+</html>

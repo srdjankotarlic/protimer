@@ -182,5 +182,16 @@
   "7ab551270c": "Por <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, desenvolvedor independente de ferramentas para produção ao vivo",
   "c1b286e318": "Também cuida dos slides?",
   "5da2066ab4": "StageDeck",
-  "e9da714352": "é uma mesa de PowerPoint e PDF para o projetor, por {{0}}."
+  "e9da714352": "é uma mesa de PowerPoint e PDF para o projetor, por {{0}}.",
+  "a9b3954dfb": "<a href=\"{{0}}\">Monitor de retorno para palestrantes</a>",
+  "fc8ba0419d": "Transforme qualquer TV ou monitor livre em uma tela para o palestrante com alertas e mensagens.",
+  "5c47c4cdcb": "<a href=\"{{0}}\">Contagem regressiva e timer de pregação para igrejas</a>",
+  "0c5d97c832": "Contagem antes do culto, roteiro do culto, um timer discreto para a pregação e a transmissão.",
+  "0ed368f8cc": "<a href=\"{{0}}\">Timer de apresentação para palestras e painéis</a>",
+  "42d2bd1eb7": "Uma contagem regressiva que o apresentador vê, ao lado do PowerPoint, Keynote ou Google Slides.",
+  "9bb5ffeb11": "<a href=\"{{0}}\">Lower thirds no OBS sem plugin</a>",
+  "017eefe215": "Lower thirds e tickers WebM transparentes criados offline com o Kyron Studio.",
+  "ec0f106980": "Monitor",
+  "e72e88ea61": "Igreja",
+  "15c674d773": "Palestras"
 }
