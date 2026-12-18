@@ -1,11 +1,9 @@
 {
   "44ecebabd7": "<a href=\"{{0}}\"><strong>▶ Guarda ProTimer in azione · 0:54</strong></a>",
   "98bd0d8757": "ProTimer, timer da palco per eventi dal vivo | Mac e Windows",
-  "05738f5bd2": "Fino a tre timer da palco in un’unica app: inviali ai tuoi schermi o a OBS e controlla lo show con lo Stream Deck XL. Gli installer per Windows e Mac costano {{0}} una tantum.",
   "8539fc5dfc": "Finestra di controllo di ProTimer per i tempi di palco negli eventi dal vivo",
   "cdc100ac98": "Demo di 12 secondi con il countdown di ProTimer per il pubblico, i colori di avviso e le informazioni ORA / PROSSIMO.",
   "875ac39ae3": "Timer da palco open source e countdown per relatori per eventi dal vivo, OBS, proiettori e smartphone.",
-  "d533637ccf": "ProTimer, timer da palco per eventi dal vivo | Mac e Windows",
   "fe0ff31a83": "ProTimer, timer da palco per eventi dal vivo",
   "74213134d0": "Un’unica app per countdown dei relatori, proiettori, monitor di ritorno, OBS, smartphone e scalette, su Mac e Windows.",
   "ef178d1c2d": "Timer da palco e scaletta ProTimer per eventi dal vivo",
@@ -123,7 +121,6 @@
   "250a4c4804": "Ottieni gli installer",
   "a479c9c34e": "Scarica",
   "6499a0d88b": "PROTIMER {{0}} · ULTIMA VERSIONE",
-  "56633b3796": "Acquista ProTimer",
   "f7b38f0719": "Guarda come funziona",
   "8cf00a6fa0": "Windows x64 · Mac con Apple Silicon · Stream Deck XL incluso",
   "571d4de3ae": "PPTBridge SK, Kyron Studio e i plugin per Stream Deck sono disponibili separatamente.",
@@ -193,5 +190,10 @@
   "017eefe215": "Sottopancia e ticker WebM trasparenti creati offline con Kyron Studio.",
   "ec0f106980": "Monitor",
   "e72e88ea61": "Chiesa",
-  "15c674d773": "Talk"
+  "15c674d773": "Talk",
+  "d549e5ba54": "Conto alla rovescia per relatori e monitor di servizio per eventi dal vivo. Usa tre timer, controllali con Stream Deck XL e mostra overlay in OBS. Windows e Mac Apple Silicon.",
+  "fccdb6f10d": "ProTimer – Timer da palco e conto alla rovescia | Windows e Mac",
+  "f131ef9863": "<strong>Saldi invernali itch.io: 30% di sconto fino al 5 gennaio 2027.</strong> <a href=\"{{0}}\">Acquista gli installer scontati su itch.io</a> o <a href=\"{{1}}\">scopri gli otto prodotti del pacchetto da {{2}}</a>.",
+  "46402c3053": "Ottieni ProTimer su itch.io",
+  "294de33afc": "Altre opzioni di download"
 }

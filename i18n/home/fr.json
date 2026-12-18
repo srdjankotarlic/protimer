@@ -1,11 +1,9 @@
 {
   "44ecebabd7": "<a href=\"{{0}}\"><strong>▶ Voir ProTimer en action · 0:54</strong></a>",
   "98bd0d8757": "ProTimer, minuteur de scène pour événements en direct | Mac et Windows",
-  "05738f5bd2": "Jusqu’à trois minuteurs de scène dans une seule app : envoyez-les vers vos écrans ou OBS et pilotez le spectacle avec un Stream Deck XL. Les installateurs Windows et Mac coûtent {{0}} en paiement unique.",
   "8539fc5dfc": "Fenêtre de contrôle de ProTimer pour le minutage de scène",
   "cdc100ac98": "Démo de 12 secondes : compte à rebours ProTimer pour le public, couleurs d’alerte et informations EN COURS / SUIVANT.",
   "875ac39ae3": "Minuteur de scène open source et compte à rebours pour orateurs, pour les événements en direct, OBS, vidéoprojecteurs et smartphones.",
-  "d533637ccf": "ProTimer, minuteur de scène pour événements en direct | Mac et Windows",
   "fe0ff31a83": "ProTimer, minuteur de scène pour événements en direct",
   "74213134d0": "Une seule app pour les comptes à rebours des orateurs, vidéoprojecteurs, écrans de retour, OBS, smartphones et conducteurs, sur Mac et Windows.",
   "ef178d1c2d": "Minuteur de scène et conducteur ProTimer pour événements en direct",
@@ -123,7 +121,6 @@
   "250a4c4804": "Obtenir les installateurs",
   "a479c9c34e": "Télécharger",
   "6499a0d88b": "PROTIMER {{0}} · DERNIÈRE VERSION",
-  "56633b3796": "Acheter ProTimer",
   "f7b38f0719": "Voir comment ça marche",
   "8cf00a6fa0": "Windows x64 · Mac Apple Silicon · Stream Deck XL inclus",
   "571d4de3ae": "PPTBridge SK, Kyron Studio et les plugins Stream Deck sont vendus séparément.",
@@ -193,5 +190,10 @@
   "017eefe215": "Synthés et bandeaux WebM transparents créés hors ligne avec Kyron Studio.",
   "ec0f106980": "Écran",
   "e72e88ea61": "Église",
-  "15c674d773": "Talks"
+  "15c674d773": "Talks",
+  "d549e5ba54": "Compte à rebours pour intervenants et moniteur de retour pour les événements en direct. Utilisez trois minuteries, pilotez-les avec Stream Deck XL et affichez des incrustations dans OBS. Windows et Mac Apple Silicon.",
+  "fccdb6f10d": "ProTimer – Minuterie de scène et compte à rebours | Windows et Mac",
+  "f131ef9863": "<strong>Soldes d’hiver itch.io : 30 % de réduction jusqu’au 5 janvier 2027.</strong> <a href=\"{{0}}\">Achetez les installateurs à tarif réduit sur itch.io</a> ou <a href=\"{{1}}\">découvrez les huit produits du pack à {{2}}</a>.",
+  "46402c3053": "Obtenir ProTimer sur itch.io",
+  "294de33afc": "Autres options de téléchargement"
 }

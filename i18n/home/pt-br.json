@@ -1,11 +1,9 @@
 {
   "44ecebabd7": "<a href=\"{{0}}\"><strong>▶ Veja o ProTimer em ação · 0:54</strong></a>",
   "98bd0d8757": "ProTimer: cronômetro de palco para eventos ao vivo | Mac e Windows",
-  "05738f5bd2": "Até três cronômetros de palco em um só app: envie para suas telas ou para o OBS e controle o evento com o Stream Deck XL. Os instaladores para Windows e Mac custam {{0}} em pagamento único.",
   "8539fc5dfc": "Janela de controle do ProTimer para o tempo de palco em eventos ao vivo",
   "cdc100ac98": "Demo de 12 segundos com a contagem regressiva do ProTimer para o público, cores de alerta e informações de AGORA / PRÓXIMO.",
   "875ac39ae3": "Cronômetro de palco de código aberto e contagem regressiva para palestrantes em eventos ao vivo, OBS, projetores e celulares.",
-  "d533637ccf": "ProTimer: cronômetro de palco para eventos ao vivo | Mac e Windows",
   "fe0ff31a83": "ProTimer: cronômetro de palco para eventos ao vivo",
   "74213134d0": "Um só app para contagem regressiva de palestrantes, projetores, monitores de retorno, OBS, celulares e roteiros de evento, no Mac e no Windows.",
   "ef178d1c2d": "Cronômetro de palco e roteiro do ProTimer para eventos ao vivo",
@@ -123,7 +121,6 @@
   "250a4c4804": "Obter instaladores",
   "a479c9c34e": "Baixar",
   "6499a0d88b": "PROTIMER {{0}} · VERSÃO MAIS RECENTE",
-  "56633b3796": "Comprar ProTimer",
   "f7b38f0719": "Veja como funciona",
   "8cf00a6fa0": "Windows x64 · Mac com Apple Silicon · Stream Deck XL incluído",
   "571d4de3ae": "PPTBridge SK, Kyron Studio e os plugins do Stream Deck são vendidos separadamente.",
@@ -193,5 +190,10 @@
   "017eefe215": "Lower thirds e tickers WebM transparentes criados offline com o Kyron Studio.",
   "ec0f106980": "Monitor",
   "e72e88ea61": "Igreja",
-  "15c674d773": "Palestras"
+  "15c674d773": "Palestras",
+  "d549e5ba54": "Contagem regressiva para palestrantes e monitor de retorno para eventos ao vivo. Use três cronômetros, controle-os com Stream Deck XL e exiba overlays no OBS. Windows e Mac com Apple Silicon.",
+  "fccdb6f10d": "ProTimer – Cronômetro de palco e contagem regressiva | Windows e Mac",
+  "f131ef9863": "<strong>Promoção de inverno do itch.io: 30% de desconto até 5 de janeiro de 2027.</strong> <a href=\"{{0}}\">Adquira os instaladores com desconto no itch.io</a> ou <a href=\"{{1}}\">veja os oito produtos do pacote de {{2}}</a>.",
+  "46402c3053": "Adquira o ProTimer no itch.io",
+  "294de33afc": "Outras opções de download"
 }
