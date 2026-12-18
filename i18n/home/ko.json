@@ -1,11 +1,9 @@
 {
   "44ecebabd7": "<a href=\"{{0}}\"><strong>▶ ProTimer 사용 영상 보기 · 0:54</strong></a>",
   "98bd0d8757": "ProTimer 라이브 행사용 무대 타이머 | Mac·Windows",
-  "05738f5bd2": "최대 3개의 무대 타이머를 하나의 앱에서. 각 디스플레이나 OBS로 보내고 Stream Deck XL로 진행을 제어하세요. Windows와 Mac 설치 파일은 1회 결제 {{0}}입니다.",
   "8539fc5dfc": "라이브 행사 시간 관리를 위한 ProTimer 컨트롤 창",
   "cdc100ac98": "ProTimer의 관객용 카운트다운, 경고 색상, NOW / NEXT 정보를 보여 주는 12초 제품 데모.",
   "875ac39ae3": "라이브 행사, OBS, 프로젝터, 스마트폰을 위한 오픈 소스 무대 타이머 겸 발표자 카운트다운.",
-  "d533637ccf": "ProTimer 라이브 행사용 무대 타이머 | Mac·Windows",
   "fe0ff31a83": "ProTimer 라이브 행사용 무대 타이머",
   "74213134d0": "발표자 카운트다운, 프로젝터, 리턴 모니터, OBS, 스마트폰, 큐시트를 하나의 앱으로. Mac과 Windows 지원.",
   "ef178d1c2d": "ProTimer 무대 타이머와 라이브 행사 큐시트",
@@ -123,7 +121,6 @@
   "250a4c4804": "설치 파일 받기",
   "a479c9c34e": "다운로드",
   "6499a0d88b": "PROTIMER {{0}} · 최신 버전",
-  "56633b3796": "ProTimer 구매",
   "f7b38f0719": "작동 방식 보기",
   "8cf00a6fa0": "Windows x64 · Apple Silicon Mac · Stream Deck XL 포함",
   "571d4de3ae": "PPTBridge SK, Kyron Studio, Stream Deck 플러그인은 별도로 판매합니다.",
@@ -193,5 +190,10 @@
   "017eefe215": "Kyron Studio로 오프라인에서 만드는 투명 WebM 하단 자막과 티커.",
   "ec0f106980": "모니터",
   "e72e88ea61": "교회",
-  "15c674d773": "강연"
+  "15c674d773": "강연",
+  "d549e5ba54": "라이브 이벤트용 발표자 카운트다운과 컨피던스 모니터. 타이머 3개를 Stream Deck XL로 제어하고 OBS에 오버레이를 표시할 수 있습니다. Windows 및 Apple Silicon Mac 지원.",
+  "fccdb6f10d": "ProTimer – 무대 타이머 및 발표자 카운트다운 | Windows 및 Mac",
+  "f131ef9863": "<strong>itch.io 겨울 세일: 2027년 1월 5일까지 30% 할인.</strong> <a href=\"{{0}}\">itch.io에서 할인된 설치 파일 구매</a> 또는 <a href=\"{{1}}\">{{2}}에 8개 제품을 모두 포함한 번들 보기</a>.",
+  "46402c3053": "itch.io에서 ProTimer 구매",
+  "294de33afc": "다른 다운로드 옵션"
 }

@@ -1,11 +1,9 @@
 {
   "44ecebabd7": "<a href=\"{{0}}\"><strong>▶ ProTimer in Aktion ansehen · 0:54</strong></a>",
   "98bd0d8757": "ProTimer Bühnentimer für Live-Events | Mac und Windows",
-  "05738f5bd2": "Bis zu drei Bühnentimer in einer App: auf Ihre Bildschirme oder in OBS schicken und die Show mit dem Stream Deck XL steuern. Die Installer für Windows und Mac kosten einmalig {{0}}.",
   "8539fc5dfc": "ProTimer-Steuerfenster für die Zeitplanung auf der Bühne",
   "cdc100ac98": "Eine 12-sekündige Produktdemo mit dem ProTimer-Countdown fürs Publikum, Warnfarben und JETZT-/NÄCHSTES-Anzeige.",
   "875ac39ae3": "Open-Source-Bühnentimer und Redner-Countdown für Live-Events, OBS, Beamer und Smartphones.",
-  "d533637ccf": "ProTimer Bühnentimer für Live-Events | Mac &amp; Windows",
   "fe0ff31a83": "ProTimer Bühnentimer für Live-Events",
   "74213134d0": "Eine App für Redner-Countdowns, Beamer, Confidence-Monitore, OBS, Smartphones und Ablaufpläne – für Mac und Windows.",
   "ef178d1c2d": "ProTimer Bühnentimer und Ablaufplan für Live-Events",
@@ -123,7 +121,6 @@
   "250a4c4804": "Installer erhalten",
   "a479c9c34e": "Download",
   "6499a0d88b": "PROTIMER {{0}} · AKTUELLE VERSION",
-  "56633b3796": "ProTimer kaufen",
   "f7b38f0719": "So funktioniert es",
   "8cf00a6fa0": "Windows x64 · Mac mit Apple Silicon · Stream Deck XL inklusive",
   "571d4de3ae": "PPTBridge SK, Kyron Studio und die Stream-Deck-Plugins gibt es separat.",
@@ -193,5 +190,10 @@
   "017eefe215": "Transparente WebM-Bauchbinden und Ticker, offline mit Kyron Studio erstellt.",
   "ec0f106980": "Monitor",
   "e72e88ea61": "Kirche",
-  "15c674d773": "Vorträge"
+  "15c674d773": "Vorträge",
+  "d549e5ba54": "Redner-Countdown und Confidence-Monitor für Live-Events. Drei Timer, Steuerung per Stream Deck XL und Overlays in OBS. Windows und Mac mit Apple Silicon.",
+  "fccdb6f10d": "ProTimer – Bühnentimer &amp; Redner-Countdown | Windows &amp; Mac",
+  "f131ef9863": "<strong>itch.io Winter Sale: 30 % Rabatt bis 5. Januar 2027.</strong> <a href=\"{{0}}\">Die reduzierten Installer auf itch.io kaufen</a> oder <a href=\"{{1}}\">alle acht Produkte im Paket für {{2}} ansehen</a>.",
+  "46402c3053": "ProTimer auf itch.io kaufen",
+  "294de33afc": "Weitere Download-Optionen"
 }
