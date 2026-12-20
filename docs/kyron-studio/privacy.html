@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="How Kyron Studio for Windows saves ticker text, imported graphics, fonts, editable projects and video exports.">
+<title>Kyron Studio for Windows | Privacy notice</title>
+<style>
+:root{color-scheme:light dark;--paper:#fcfcfa;--ink:#121f33;--muted:#48566a;--link:#174e9b;--line:#cbd2dd;--soft:#eef3f9;--accent:#f4c534}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{width:min(47rem,100%);padding:clamp(1.25rem,5vw,2.5rem);margin:0 auto 3rem}
+header{border-top:4px solid var(--accent);padding-top:1.4rem}
+header p,footer{font-size:.93rem;color:var(--muted)}
+strong{font-weight:670}
+h1,h2{line-height:1.18;text-wrap:balance;letter-spacing:-.025em}
+h1{margin:.25rem 0;font-size:clamp(2.1rem,7vw,3.15rem)}
+h2{margin:2.2rem 0 .7rem;font-size:1.4rem}
+p{margin:.75rem 0}
+a{color:var(--link);text-decoration-thickness:.08em;text-underline-offset:.15em;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+aside{background:var(--soft);padding:.75rem 1.1rem;margin-top:1.6rem;border-radius:.65rem}
+li+li{margin-top:.4rem}
+code{font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:2rem;padding-top:1.3rem;border-top:1px solid var(--line)}
+@media(prefers-color-scheme:dark){:root{--paper:#101725;--ink:#f2f5fa;--muted:#bdc8d9;--link:#a9ccff;--line:#3d4b60;--soft:#1b293f}}
+@media print{:root{--paper:white;--ink:black;--muted:#222;--link:#222;--soft:#fff}main{width:100%;padding:0}body{font-size:10.5pt}h2{break-after:avoid}aside,li,footer{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<strong>Kyron Studio for Windows</strong>
+<h1>Privacy notice</h1>
+<p>Version 2.0.2 &nbsp;·&nbsp; Srdjan Kotarlic &nbsp;·&nbsp; <time datetime="2026-12-20">20 December 2026</time></p>
+</header>
+
+<p>Kyron Studio creates video graphics on your computer. You can edit, preview and export videos offline without an account. The app does not upload your text, artwork, fonts or projects to the publisher or to a cloud rendering service.</p>
+
+<aside aria-label="Before sharing your work">
+<p><strong>Check an editable project before sharing it.</strong> Project files include the text, settings and artwork used by the project. This can include images that are hidden in the preview. If someone only needs the finished video, send the exported video file.</p>
+</aside>
+
+<section>
+<h2>Work saved on this computer</h2>
+<p>Kyron Studio automatically saves the current text, labels, appearance, motion, image placement and export settings in local application storage. The app also remembers the language you choose and any designs you save. This lets you resume editing when you reopen it.</p>
+<p>The app uses a folder named <code>Kajron Atomic Studio</code> in your Windows user profile for compatibility with earlier versions. Access to this folder relies on the permissions of your Windows account.</p>
+<ul>
+<li><strong>Images.</strong> The app reads artwork you select and stores local PNG copies with names and identifiers in its <code>graphics</code> library. Opening a project can add its embedded artwork to that library.</li>
+<li><strong>Fonts.</strong> The app copies imported fonts and their identifying information to its <code>fonts</code> library for use in the editor. Importing a font does not install it for other applications.</li>
+<li><strong>Projects.</strong> When you save a project, the app writes a JSON file to the location you select. It includes the selected font identifier. The font file itself stays separate.</li>
+</ul>
+</section>
+
+<section>
+<h2>Video exports and diagnostics</h2>
+<p>Kyron Studio uses the included FFmpeg encoder on your PC. During export it writes temporary images of the graphics and text, a temporary video and a working copy in the destination folder. The app attempts to remove temporary files after export or cancellation. An unexpected interruption can leave files behind.</p>
+<p>If encoding fails, the app may save the encoder’s diagnostic output in <code>last-export.log</code>. It can contain file paths and technical information about the export. Review it before sending it to anyone.</p>
+<p>You choose where to save projects and videos. Cloud storage, backup services, media players and streaming applications that you use with those files follow their own settings and privacy practices.</p>
+</section>
+
+<section>
+<h2>Reviewing and removing data</h2>
+<p>You can edit your text, remove a design and remove images from the current layout. Removing a layer or switching to text-only mode can leave imported files in the local library. Saved projects and exported videos remain in the locations you chose until you remove them.</p>
+<p>To clear the local editor data, first save any projects you want to keep and retain your original fonts and images. Quit the app and remove its application data from your Windows user profile. This also removes locally stored designs, imported library copies and unsaved work. Manage source files, saved projects, exported videos and backups separately.</p>
+</section>
+<section>
+<h2>Support and privacy questions</h2>
+<p>You can contact Srdjan Kotarlic, the publisher, through the <a href="https://github.com/srdjankotarlic/kyron-studio/issues">Kyron Studio support forum</a>. Posts and attachments are public. Ask how to contact the publisher privately before sharing any personal or confidential information. Never post access links, QR codes or unredacted logs.</p>
+<p>GitHub handles support posts and requests for pages hosted on GitHub Pages under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Microsoft handles Store purchases, downloads and Windows services under the <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft Privacy Statement</a>.</p>
+</section>
+<footer>Kyron Studio for Windows &nbsp;·&nbsp; Srdjan Kotarlic</footer>
+</main>
+</body>
+</html>
