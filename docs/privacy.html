@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="How ProTimer for Windows handles your schedule, messages, local network access and optional online sharing.">
+<title>ProTimer for Windows | Privacy notice</title>
+<style>
+:root{color-scheme:light dark;--paper:#fcfcfa;--ink:#121f33;--muted:#48566a;--link:#174e9b;--line:#cbd2dd;--soft:#eef3f9;--accent:#f4c534}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{width:min(47rem,100%);padding:clamp(1.25rem,5vw,2.5rem);margin:0 auto 3rem}
+header{border-top:4px solid var(--accent);padding-top:1.4rem}
+header p,footer{font-size:.93rem;color:var(--muted)}
+strong{font-weight:670}
+h1,h2{line-height:1.18;text-wrap:balance;letter-spacing:-.025em}
+h1{margin:.25rem 0;font-size:clamp(2.1rem,7vw,3.15rem)}
+h2{margin:2.2rem 0 .7rem;font-size:1.4rem}
+p{margin:.75rem 0}
+a{color:var(--link);text-decoration-thickness:.08em;text-underline-offset:.15em;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+aside{background:var(--soft);padding:.75rem 1.1rem;margin-top:1.6rem;border-radius:.65rem}
+li+li{margin-top:.4rem}
+code{font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:2rem;padding-top:1.3rem;border-top:1px solid var(--line)}
+@media(prefers-color-scheme:dark){:root{--paper:#101725;--ink:#f2f5fa;--muted:#bdc8d9;--link:#a9ccff;--line:#3d4b60;--soft:#1b293f}}
+@media print{:root{--paper:white;--ink:black;--muted:#222;--link:#222;--soft:#fff}main{width:100%;padding:0}body{font-size:10.5pt}h2{break-after:avoid}aside,li,footer{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<strong>ProTimer for Windows</strong>
+<h1>Privacy notice</h1>
+<p>Version 2.8.2 &nbsp;·&nbsp; Srdjan Kotarlic &nbsp;·&nbsp; <time datetime="2026-12-20">20 December 2026</time></p>
+</header>
+
+<p>You can run timers on your computer without a ProTimer account or an internet connection. ProTimer starts local network services when you open the app. Sharing over the internet is a separate option that is off by default.</p>
+
+<aside aria-label="Before the show">
+<p><strong>Use a trusted production network.</strong> Anyone who can reach the viewing service can read the entire rundown, including notes and messages, even if the timer screen only shows digits. Devices that can reach the OSC input can send commands without a password. Keep sensitive details out of your rundown.</p>
+</aside>
+
+<section>
+<h2>What ProTimer stores on your PC</h2>
+<p>ProTimer saves the running order, item titles, durations, notes, planned start time, language, timer preferences, display assignments and selected local network address in application storage under your Windows user profile. This lets you resume work after closing the app.</p>
+<p>ProTimer uses the text and speaker messages you enter to update screens and connected viewers. Displaying only part of the show on one screen does not limit what the viewing service sends.</p>
+</section>
+
+<section>
+<h2>Connections on your network</h2>
+<p>ProTimer reads local network addresses to provide connection links and QR codes. It starts an HTTP service and an OSC receiver on available network interfaces. Their usual ports are TCP 7878 and UDP 7879. The app may use higher ports if these are busy. These local connections are unencrypted.</p>
+<ul>
+<li><strong>Timer and Backstage.</strong> Viewing does not require a password. Connected clients can receive the timer state, schedule, cue names and notes, on-screen text, messages and timing information.</li>
+<li><strong>Phone and HTTP controls.</strong> Sending commands requires a session token. Anyone with a control link or its QR code can use it. Keep those links private. Quit and reopen ProTimer to replace the token.</li>
+<li><strong>OSC controls.</strong> These commands do not require a token. Restrict network access to devices you trust. Use Windows Firewall to block incoming connections if you do not need them.</li>
+</ul>
+</section>
+
+<section>
+<h2>Optional online sharing</h2>
+<p>If you select <strong>Enable online sharing</strong> under <strong>Connect &amp; share</strong>, ProTimer requests a temporary public link through a <a href="https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/">Cloudflare Quick Tunnel</a>. It may try <a href="https://github.com/localtunnel/localtunnel">LocalTunnel</a> if the first service is unavailable. Use this beta feature only for tests with non-confidential data.</p>
+<p>The provider relays requests between your computer and remote devices. Traffic can include IP addresses, connection details, requested URLs, the show data described above and control tokens or commands when you use remote control. The provider processes traffic under its own terms. See the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a> for information about Cloudflare.</p>
+<p>Anyone with the public viewing address can access the full rundown and notes. Choose <strong>Stop sharing</strong> or quit ProTimer to close the tunnel. Stopping online sharing leaves local network services running until you quit. Previously received copies, browser history and provider logs are outside the app’s control.</p>
+</section>
+
+<section>
+<h2>Stream Deck and audio settings</h2>
+<p>The optional Stream Deck integration exchanges device and plugin information, key assignments, timer status and commands with software on the same computer. ProTimer saves settings in <code>stream-deck.json</code>, including the selected device ID, layouts and drafts, audio preferences and the file path if you choose a custom bell. It reads that audio file locally for playback.</p>
+</section>
+
+<section>
+<h2>Reviewing and removing data</h2>
+<p>You can review, edit or delete rundown entries and clear displayed messages in ProTimer. These actions cannot erase copies that others have already received. To end local access, quit the app.</p>
+<p>Saved data remains under your Windows account until you replace or remove it. To clear all local settings and show data, back up any work you need, quit the app and remove ProTimer’s application data from your Windows profile. Manage exported layouts, original audio files, Stream Deck profiles and external backups separately.</p>
+</section>
+<section>
+<h2>Support and privacy questions</h2>
+<p>You can contact Srdjan Kotarlic, the publisher, through the <a href="https://github.com/srdjankotarlic/protimer/issues">ProTimer support forum</a>. Posts and attachments are public. Ask how to contact the publisher privately before sharing any personal or confidential information. Never post access links, QR codes or unredacted logs.</p>
+<p>GitHub handles support posts and requests for pages hosted on GitHub Pages under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Microsoft handles Store purchases, downloads and Windows services under the <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft Privacy Statement</a>.</p>
+</section>
+<footer>ProTimer for Windows &nbsp;·&nbsp; Srdjan Kotarlic</footer>
+</main>
+</body>
+</html>
