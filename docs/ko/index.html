@@ -295,7 +295,7 @@
     .brand img{width:28px; height:28px;}
   }
 </style>
-<style>#skdesk{background:#10232b;color:white;font:600 14px/1.4 system-ui;display:flex;align-items:center;justify-content:center;gap:9px 22px;flex-wrap:wrap;padding:12px 14px}#skdesk a{color:white;text-decoration:none}#skdesk a:hover{text-decoration:underline}#skdesk a:first-child,#skdesk a[aria-current]{color:#84f5c8}#skdesk a:last-child{color:#10232b;background:#84f5c8;padding:6px 12px;border-radius:8px}@media(max-width:650px){#skdesk{font-size:12px;gap:9px 13px}#skdesk a[aria-current]{display:none}}</style><!-- i18n:style -->
+<!-- i18n:style -->
 <style>
 .i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
 .i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
@@ -313,9 +313,9 @@
 </style>
 <!-- /i18n:style -->
 </head>
-<body id="top"><div id="skdesk" role="navigation" aria-label="제작 도구"><a href="https://srdjankotarlic.github.io/">SK / 모든 도구</a><a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/ko/">PPTBridge SK</a><a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a><a href="https://srdjankotarlic.github.io/prompterdeck/">PrompterDeck</a><a href="https://srdjankotarlic.github.io/protimer/ko/" aria-current="page">ProTimer</a><a href="https://srdjankotarlic.itch.io/protimer?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=protimer">ProTimer 구매 ↗</a></div>
+<body id="top">
 <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
-<aside aria-label="설치 파일 가격" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="../download/">Windows + Mac 공식 설치 파일과 Stream Deck 플러그인<span> · 1회 $1</span></a> · <a style="color:inherit" href="../kyron-studio/ko/">Kyron Studio 구매</a></aside>
+<aside aria-label="설치 파일 가격" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="../download/">Windows + Mac 공식 설치 파일과 Stream Deck 플러그인<span> · 1회 $1</span></a></aside>
 
 <header>
   <nav class="wrap nav" aria-label="주 메뉴">
@@ -351,7 +351,7 @@
     <h1><b>ProTimer</b>로 행사를 제시간에</h1>
     <p class="sub">발표자에게 한눈에 보이는 카운트다운을 주세요. 최대 3개의 타이머를 원하는 디스플레이로 각각 보내고, 큐시트, OBS 오버레이, Stream Deck 제어까지 하나의 앱에서 관리합니다.</p>
     <p class="byline" style="margin:10px 0 0;font-size:15px;opacity:.85">개발자: <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a> (라이브 프로덕션 도구 독립 개발자)</p>
-    <p id="winter-sale-2026" class="support-note"><strong>itch.io 겨울 세일: 2027년 1월 5일까지 30% 할인.</strong> <a href="https://srdjankotarlic.itch.io/protimer?utm_source=protimer&amp;utm_medium=referral&amp;utm_campaign=winter_sale_2026">itch.io에서 할인된 설치 파일 구매</a> 또는 <a href="https://itch.io/s/242110/winter-sale-2026-live-production-tools-games?utm_source=protimer&amp;utm_medium=referral&amp;utm_campaign=winter_sale_2026">$12에 8개 제품을 모두 포함한 번들 보기</a>.</p>
+    <p id="winter-sale-2026" class="support-note"><strong>itch.io 겨울 세일: 2027년 1월 5일까지 30% 할인.</strong> <a href="https://srdjankotarlic.itch.io/protimer?utm_source=protimer&amp;utm_medium=referral&amp;utm_campaign=winter_sale_2026">itch.io에서 할인된 설치 파일 구매</a>.</p>
     <script>if (Date.now() >= Date.parse("2027-01-05T18:00:00Z")) document.getElementById("winter-sale-2026").hidden = true;</script>
     <div class="cta">
       <a class="btn primary" href="https://srdjankotarlic.itch.io/protimer">itch.io에서 ProTimer 구매</a>
@@ -359,8 +359,6 @@
       <a class="btn" href="#start">작동 방식 보기</a>
     </div>
     <small>Windows x64 · Apple Silicon Mac · Stream Deck XL 포함</small>
-    <small>PPTBridge SK, Kyron Studio, Stream Deck 플러그인은 별도로 판매합니다.</small>
-    <small>슬라이드도 운영하나요? <a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a> — 프로젝터용 PowerPoint·PDF 데스크($3)입니다.</small>
     <small><a href="#first-launch">서명되지 않은 빌드를 처음 실행할 때의 도움말</a></small>
     <small><a href="https://alternativeto.net/software/protimer/about/">AlternativeTo에서 ProTimer 보기</a></small>
     <p><a href="../watch/"><strong>▶ ProTimer 사용 영상 보기 · 0:54</strong></a></p>
@@ -535,8 +533,7 @@
     <a href="https://github.com/srdjankotarlic/protimer/blob/main/README.sr.md" lang="sr">Srpski</a> ·
     <a href="https://github.com/srdjankotarlic/protimer/blob/main/SUPPORT.md">지원</a> ·
     <a href="https://github.com/srdjankotarlic/protimer/blob/main/LICENSE">MIT 라이선스</a><br><br>
-    ProTimer — 라이브 제작, OBS, 라이브 행사를 위한 무대 타이머. © 2026<br>
-    라이브 행사에 함께 쓰기 좋은 도구: <a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/ko/">PPTBridge SK - OBS용 PowerPoint·PDF 소스</a>.
+    ProTimer — 라이브 제작, OBS, 라이브 행사를 위한 무대 타이머. © 2026
   </div>
 </footer>
 
