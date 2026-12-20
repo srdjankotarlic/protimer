@@ -6,11 +6,13 @@
 
 **ProTimer is a stage timer app for Windows and Mac. Run up to three countdown timers, stopwatches or clocks and send them to a speaker confidence monitor, a projector, a venue screen or a transparent OBS overlay. Control the show from one window, a Stream Deck XL, Bitfocus Companion, OSC or your phone. It runs locally on your network, with no account and no subscription.**
 
+[Anleitung auf Deutsch – Bühnentimer und OBS-Countdown einrichten](https://srdjankotarlic.github.io/protimer/de/)
+
 By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent developer of live-production tools.
 
 Built for conference operators, church media teams, theatre and event crews, webinar hosts and livestream producers who need speakers to finish on time.
 
-<p align="center"><a href="https://srdjankotarlic.itch.io/protimer"><strong>Buy ProTimer on itch.io · $1 minimum</strong></a> · <a href="https://srdjankotarlic.github.io/protimer/download/">GitHub purchase · $1</a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark · Source code under the MIT License</p>
+<p align="center"><a href="https://srdjankotarlic.itch.io/protimer?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=readme"><strong>Buy ProTimer on itch.io</strong></a> · Regular price $1 once<br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark · Source code under the MIT License</p>
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/watch/"><img src="docs/live-panel.jpg" width="620" alt="Watch the 54-second ProTimer walkthrough · Run a panel, add time and send a speaker cue"><br><strong>▶ Watch the 54-second ProTimer walkthrough · Run a panel, add time and send a speaker cue</strong></a></p>
 
@@ -66,13 +68,9 @@ I now charge **$1 once for the official installers**. That helps me keep time as
 
 ## Download and install
 
-**[Buy on itch.io from $1](https://srdjankotarlic.itch.io/protimer)** for Windows 10/11 x64 or Apple Silicon Mac. No GitHub account is needed. Open the download page after payment or use the link in your receipt. Choose the Windows Setup `.exe` or the Mac `.dmg`. You only need to buy once.
+**[Buy ProTimer on itch.io](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=install)** for Windows 10/11 x64 or Apple Silicon Mac. No GitHub account is needed. Open the download page after payment or use the link in your receipt. Choose the Windows Setup `.exe` or the Mac `.dmg`. You only need to buy once.
 
-**If you prefer GitHub Sponsors**
-
-1. **[Buy ProTimer for $1](https://srdjankotarlic.github.io/protimer/download/)** through GitHub Sponsors using your personal GitHub account.
-2. After payment verification, accept the GitHub invitation with the account you used to pay.
-3. Open [ProTimer downloads](https://github.com/protimer-downloads/protimer-installers) and choose your installer. [Downloads for earlier buyers](https://github.com/protimer-downloads/installers) are available through the original invitation.
+**Already bought through GitHub Sponsors?** Sign in with the personal GitHub account you used to pay. Accept the original invitation, then open [ProTimer downloads](https://github.com/protimer-downloads/protimer-installers) or [downloads for earlier purchases](https://github.com/protimer-downloads/installers). If you get a 404, check the [access instructions](https://srdjankotarlic.github.io/protimer/download/).
 
 **Already running ProTimer?** Download the installer from the store you used. Run Windows Setup in the existing installation folder or replace the Mac app from the DMG.
 
