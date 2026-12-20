@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hide an OBS Countdown Without a Black Screen | ProTimer</title>
+  <meta name="description" content="Keep the camera visible when you hide a countdown in OBS. Compare the OBS eye icon with ProTimer BLACKOUT and test both before your next stream." />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/guides/hide-obs-timer-without-black-screen.html" />
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="stylesheet" href="guide.css" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="How to hide a countdown in OBS and keep the camera visible" />
+  <meta property="og:description" content="Leave the clock on the speaker’s monitor or hide it across shared outputs. Try a five-second rehearsal before going live." />
+  <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/og-banner.jpg" />
+  <style>
+    .demo { margin: 26px 0; padding: 0; border: 0; min-width: 0; }
+    .demo legend { margin-bottom: 8px; font-weight: 700; }
+    .demo input { position: absolute; opacity: 0; }
+    .demo label { display: inline-block; margin: 0 4px 8px 0; padding: 9px 13px;
+      color: var(--dim); border: 1px solid var(--border); border-radius: 8px; cursor: pointer; }
+    .demo input:focus-visible + label, a:focus-visible { outline: 3px solid var(--accent2); outline-offset: 3px; }
+    .demo input:checked + label { background: var(--panel2); color: var(--text); border-color: var(--green); }
+    .sample { display: grid; place-items: center; height: 138px; border-radius: 8px;
+      background: linear-gradient(90deg, #e0e5ea 14%, #e5cb59 14% 28%, #46c7d1 28% 42%,
+        #54c087 42% 56%, #bd75cc 56% 70%, #d95d67 70% 84%, #4168bc 84%); }
+    .sample b { color: #fff; text-shadow: 0 2px 5px #090d14; -webkit-text-stroke: 1.5px #090d14;
+      font: 800 54px/1.2 ui-monospace, monospace; }
+    .next h2 { margin-top: 0; }
+    .demo p { font-size: 15px; color: var(--dim); margin: 8px 0 0; }
+    #keep:checked ~ .sample b, #black:checked ~ .sample b { visibility: hidden; }
+    #black:checked ~ .sample { background: black; box-shadow: inset 0 0 0 1px var(--border); }
+    .demo span { display: none; }
+    #visible:checked ~ p .visible, #keep:checked ~ p .keep, #black:checked ~ p .black { display: inline; }
+    @media (max-width: 500px) { .demo label { display: block; margin-right: 0; } }
+    @media (forced-colors: active) { .demo input { position: static; opacity: 1; } }
+  </style>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <img src="../favicon.png" alt="" /><a class="brand" href="../">ProTimer</a>
+  <nav aria-label="ProTimer"><a href="../obs-stage-timer/">OBS setup</a><a href="./">Guides</a></nav>
+</div></header>
+<main><article class="wrap">
+  <div class="eyebrow">ProTimer · OBS Browser Source</div>
+  <h1>Hide the countdown in OBS and keep the camera visible</h1>
+  <p class="lede">The host is back on camera, but the speaker still needs the clock. Click the eye beside the timer in the OBS Sources list. Click it again to bring the countdown back.</p>
+  <p>This hides that source in the OBS scene while the ProTimer stage display keeps running. If the clock should disappear on the stage display too, use the shared <strong>BLACKOUT</strong> button in ProTimer. Set it up first to avoid a black rectangle over the camera.</p>
+
+  <h2>Set up a transparent blackout</h2>
+  <ol>
+    <li>In ProTimer Control, open <strong>Connect &amp; share</strong>. Under <strong>Timer · audience / OBS</strong>, choose <strong>Copy link</strong>. Keep the private <strong>Phone control</strong> link off the stream.</li>
+    <li>In OBS, add a <strong>Browser</strong> source with that link. Place it above the camera in the <a href="https://obsproject.com/kb/sources-guide">Sources list</a>. Leave the eye on for this test.</li>
+    <li>Back in Control, open <strong>Appearance and warnings</strong>. Enable <strong>Transparent background (OBS)</strong>. The checkerboard in the preview represents transparency.</li>
+    <li>In the <strong>BLACKOUT</strong> menu, select <strong>Hide content · keep background</strong>. The menu sets the mode. Press the <strong>BLACKOUT</strong> button to hide the overlay, then press it again to restore it.</li>
+  </ol>
+
+  <fieldset class="demo" aria-describedby="result">
+    <legend>Compare the modes with transparency on</legend>
+    <input type="radio" name="mode" id="visible" checked /><label for="visible">Timer visible</label>
+    <input type="radio" name="mode" id="keep" /><label for="keep">Hide content · keep background</label>
+    <input type="radio" name="mode" id="black" /><label for="black">Black screen</label>
+    <div class="sample" aria-hidden="true"><b>0:25</b></div>
+    <p id="result" aria-live="polite">Illustration using color bars in place of a camera.
+      <span class="visible">The digits sit over the picture.</span>
+      <span class="keep">The digits disappear and the picture stays visible.</span>
+      <span class="black">A black layer covers the entire Browser Source area.</span>
+    </p>
+  </fieldset>
+
+  <h2>Record a five-second blackout</h2>
+  <p>Start a 30-second countdown and record the OBS scene locally. At <strong>0:25</strong>, press BLACKOUT. Move a hand in front of the camera, wait five seconds and press BLACKOUT again. Stop the recording and play it back.</p>
+  <div class="callout"><strong>What to look for</strong><br />You should see the hand move throughout the gap. The digits should return near <strong>0:20</strong>. Check the speaker’s display too. If it needs to stay visible, use the OBS eye icon instead.</div>
+
+  <h2>Common questions</h2>
+  <h3>Why do both modes look black?</h3>
+  <p>Keeping a solid black background still gives you black. Check that transparency is on and the camera is visible underneath. In ProTimer 2.8.1 and later, the Control preview shows the selected blackout mode.</p>
+  <h3>Can I hide the digits and leave my message on screen?</h3>
+  <p>BLACKOUT also hides ProTimer messages, titles, progress and NOW/NEXT. Put any text that must stay visible in a separate OBS text source above the timer.</p>
+  <h3>Why is the countdown missing after I restore it?</h3>
+  <p>Check both switches. Turn off BLACKOUT in Control and show the Browser Source in OBS. Keep ProTimer running. If the page is still blank, copy the current view-only link again and follow the <a href="../obs-stage-timer/">OBS setup guide</a>.</p>
+
+  <div class="next">
+    <h2>Get ProTimer for your next rehearsal</h2>
+    <p>The regular price is $1 for both installers, a one-time purchase for Windows 10/11 x64 and Apple Silicon Macs. The <a href="https://github.com/srdjankotarlic/protimer">source code</a> is open under the MIT license.</p>
+    <div class="cta-row"><a class="btn primary" href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=guide_obs_blackout">Buy ProTimer on itch.io</a></div>
+    <p>Already own it? Use your itch.io receipt or <a href="../download/">open the installer access page</a>.</p>
+  </div>
+</article></main>
+<footer><div class="wrap">ProTimer by Srdjan Kotarlic · <a href="./">All guides</a></div></footer>
+</body>
+</html>

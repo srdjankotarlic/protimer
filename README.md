@@ -198,6 +198,7 @@ The **Backstage view** shows NOW, NEXT, the schedule and over/under status on an
 
 - [Stage timer for Mac and Windows](https://srdjankotarlic.github.io/protimer/free-stage-timer/)
 - [OBS stage timer and transparent countdown overlay](https://srdjankotarlic.github.io/protimer/obs-stage-timer/)
+- [Hide the countdown in OBS without covering the camera](https://srdjankotarlic.github.io/protimer/guides/hide-obs-timer-without-black-screen.html)
 - [Bitfocus Companion stage timer for Stream Deck](https://srdjankotarlic.github.io/protimer/companion-stage-timer/)
 - [Add an OBS countdown timer with a phone remote](https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html)
 - [Set up a stage timer for conference speakers](https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html)
@@ -222,9 +223,9 @@ The **Backstage view** shows NOW, NEXT, the schedule and over/under status on an
 The desktop output is always a clean frameless window: drag anywhere on it to move it and drag its edges or corners to resize it. At the top of **Control**, pick a monitor and click **Send to screen**, or use the fullscreen button / `F`. Fullscreen is deliberately controlled only from **Control**, so accidental clicks on the audience screen cannot change it.
 
 ### 📺 OBS / NDI / streaming
-The **"Network → OBS · Phone"** panel shows a URL (e.g. `http://192.168.1.50:7878`).
+In **Connect & share → Timer · audience / OBS**, choose **Copy link** for the view-only output. Keep the private phone control link off the stream.
 1. In OBS, add a **Browser Source** and paste that URL.
-2. Enable **"Transparent background"** in ProTimer → the timer becomes a clean overlay over your video.
+2. Move the Browser Source above your camera. In ProTimer, open **Appearance and warnings** and enable **Transparent background (OBS)**.
 3. For **NDI**: run that browser source through OBS and enable OBS NDI output (DistroAV plugin).
 
 Open the same URL on any computer/TV on the network as a confidence monitor.
@@ -300,7 +301,7 @@ Switch between **SR / EN** with the toggle next to the logo, top-left. The choic
 ## Frequently asked questions
 
 ### How do I add a countdown timer to OBS?
-Open ProTimer, copy the Timer URL from **Network → OBS · Phone**, and add it to OBS as a **Browser Source**. Turn on **Transparent background** in ProTimer to place the digits over your scene. [OBS stage timer guide](https://srdjankotarlic.github.io/protimer/obs-stage-timer/).
+In ProTimer, open **Connect & share → Timer · audience / OBS** and copy the view-only link. Add it to OBS as a **Browser Source** above the camera. Turn on **Transparent background (OBS)** in ProTimer. [OBS stage timer guide](https://srdjankotarlic.github.io/protimer/obs-stage-timer/).
 
 ### Can I show the timer on a confidence monitor or projector?
 Yes. Choose a connected display in Control and click **Send to screen**. You can route a different timer to each display, for example Timer 1 to the speaker monitor and Timer 2 to the venue screen.
