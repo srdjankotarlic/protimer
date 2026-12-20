@@ -200,6 +200,7 @@ The **Backstage view** shows NOW, NEXT, the schedule and over/under status on an
 - [Bitfocus Companion stage timer for Stream Deck](https://srdjankotarlic.github.io/protimer/companion-stage-timer/)
 - [Add an OBS countdown timer with a phone remote](https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html)
 - [Set up a stage timer for conference speakers](https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html)
+- Print a one-minute rehearsal for the operator and speaker. [Stage check (English, US Letter)](https://srdjankotarlic.github.io/protimer/crew/stage-check-en.pdf) · [Bühnencheck (Deutsch, A4)](https://srdjankotarlic.github.io/protimer/crew/buehnencheck-de.pdf)
 - [Control ProTimer with Bitfocus Companion and Stream Deck](https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html)
 - [Configure warning colors, overtime, and speaker messages](https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html)
 - [Sample conference rundown CSV](templates/conference-rundown.csv) and [OBS Browser Source checklist](templates/OBS-BROWSER-SOURCE-CHECKLIST.md)
