@@ -6,8 +6,8 @@
 <meta name="google-site-verification" content="8XQrjWTrPu_H5qRAX91drrvps-Gkw1Ywux-kTV5GHx0">
 
 <!-- ===== SEO ===== -->
-<title>ProTimer | Temporizador de escenario y cuenta atrás en OBS para Mac y Windows</title>
-<meta name="description" content="Muestra la cuenta atrás al ponente, envía mensajes al escenario o añade un reloj a OBS. Controla ProTimer desde el móvil o Stream Deck.">
+<title>Temporizador para ponentes y cuenta atrás en OBS | ProTimer</title>
+<meta name="description" content="Muestra tres cuentas atrás en monitores de retorno, envía un mensaje al escenario y superpón un temporizador en OBS. Descarga ProTimer para Windows o Mac.">
 <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/es/">
   <!-- i18n:hreflang -->
   <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/">
@@ -31,8 +31,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ProTimer">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="ProTimer | Temporizador de escenario y cuenta atrás en OBS para Mac y Windows">
-<meta property="og:description" content="Muestra la cuenta atrás al ponente, envía mensajes al escenario o añade un reloj a OBS. Controla ProTimer desde el móvil o Stream Deck.">
+<meta property="og:title" content="Temporizador para ponentes y cuenta atrás en OBS | ProTimer">
+<meta property="og:description" content="Muestra tres cuentas atrás en monitores de retorno, envía un mensaje al escenario y superpón un temporizador en OBS. Descarga ProTimer para Windows o Mac.">
 <meta property="og:url" content="https://srdjankotarlic.github.io/protimer/es/">
 <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
 <meta property="og:image:secure_url" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
@@ -41,8 +41,8 @@
 <meta property="og:image:height" content="968">
 <meta property="og:image:alt" content="Temporizador de escenario y escaleta de ProTimer para eventos en vivo">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ProTimer | Temporizador de escenario y cuenta atrás en OBS para Mac y Windows">
-<meta name="twitter:description" content="Muestra la cuenta atrás al ponente, envía mensajes al escenario o añade un reloj a OBS. Controla ProTimer desde el móvil o Stream Deck.">
+<meta name="twitter:title" content="Temporizador para ponentes y cuenta atrás en OBS | ProTimer">
+<meta name="twitter:description" content="Muestra tres cuentas atrás en monitores de retorno, envía un mensaje al escenario y superpón un temporizador en OBS. Descarga ProTimer para Windows o Mac.">
 <meta name="twitter:image" content="https://srdjankotarlic.github.io/protimer/screenshot-control.png">
 
 <link rel="icon" type="image/png" sizes="192x192" href="../favicon.png">
@@ -295,6 +295,10 @@
     .brand img{width:28px; height:28px;}
   }
 </style>
+<style>.sk-author{max-width:64ch;margin:2.2rem auto;padding:1.2rem 0;border-top:1px solid currentColor;text-align:left;font:inherit}
+.sk-author h2{margin:0 0 .45rem;letter-spacing:-.025em;font:700 1.15rem/1.3 system-ui;color:inherit}
+.sk-author p{margin:0;font-size:1rem;line-height:1.55}.sk-author a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:740px){.sk-author{max-width:calc(100vw - 48px)}}.purchase-help{max-width:780px;margin:1.6rem auto;text-align:left;overflow-wrap:anywhere}.purchase-help details{margin:.7rem 0}.purchase-help a{text-decoration:underline}.purchase-help p{margin-top:.9em}.purchase-help li{margin:.55rem 0}#download{scroll-margin-top:78px}</style>
 <!-- i18n:style -->
 <style>
 .i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
@@ -315,7 +319,7 @@
 </head>
 <body id="top">
 <a class="skip-link" href="#main-content">Saltar al contenido</a>
-<aside aria-label="Precio de los instaladores" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="https://srdjankotarlic.github.io/protimer/#download">Instaladores oficiales para Windows + Mac y plugin de Stream Deck<span> · $1 pago único</span></a></aside>
+<aside aria-label="Precio de los instaladores" style="padding:12px 20px;background:#11281d;color:#eef8f1;text-align:center;font:500 15px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="#download">Instaladores oficiales para Windows + Mac y plugin de Stream Deck<span> · $1 pago único</span></a></aside>
 
 <header>
   <nav class="wrap nav" aria-label="Navegación principal">
@@ -350,12 +354,12 @@
     <div class="version-pill">PROTIMER 2.8.2 · ÚLTIMA VERSIÓN</div>
     <h1><b>ProTimer</b> mantiene tu evento a tiempo</h1>
     <p class="sub">Dale a cada orador una cuenta regresiva que pueda ver. Hasta tres temporizadores, cada uno en las pantallas que elijas, con la escaleta, el overlay de OBS y el control con Stream Deck en una sola app.</p>
-    <p class="byline" style="margin:10px 0 0;font-size:15px;opacity:.85">Por <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, desarrollador independiente de herramientas para producción en vivo</p>
-    <p id="winter-sale-2026" class="support-note"><strong>Rebajas de invierno de itch.io: 30 % de descuento hasta el 5 de enero de 2027.</strong> <a href="https://srdjankotarlic.itch.io/protimer?utm_source=protimer&amp;utm_medium=referral&amp;utm_campaign=winter_sale_2026&amp;utm_content=es_index_1">Consigue los instaladores con descuento en itch.io</a>.</p>
+    <p class="byline" style="margin:10px 0 0;font-size:15px;opacity:.85">App independiente para Windows y Mac · <a href="https://srdjankotarlic.github.io/protimer-for-obs/">¿Buscas el plugin independiente para OBS?</a></p>
+    <p id="winter-sale-2026" class="support-note"><strong>Rebajas de invierno de itch.io: 30 % de descuento hasta el 5 de enero de 2027.</strong> <a href="https://srdjankotarlic.itch.io/protimer?utm_source=protimer&amp;utm_medium=referral&amp;utm_campaign=winter_sale_2026&amp;utm_content=index_1">Consigue los instaladores con descuento en itch.io</a>.</p>
     <script>if (Date.now() >= Date.parse("2027-01-05T18:00:00Z")) document.getElementById("winter-sale-2026").hidden = true;</script>
     <div class="cta">
-      <a class="btn primary" href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=es_index_2">Consigue ProTimer en itch.io</a>
-      <a class="btn" href="https://srdjankotarlic.github.io/protimer/#download">Otras opciones de descarga</a>
+      <a class="btn primary" href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=index_2">Consigue ProTimer en itch.io</a>
+      <a class="btn" href="#download">Instaladores y ayuda</a>
       <a class="btn" href="#start">Mira cómo funciona</a>
     </div>
     <small>Windows x64 · Mac con Apple Silicon · Stream Deck XL incluido</small>
@@ -485,7 +489,7 @@
     <div class="wrap">
       <h2>Preguntas frecuentes</h2>
       <p class="lead">Instalación, OBS, control desde el móvil y precio: las preguntas más comunes.</p>
-      <details open><summary>¿Cómo consigo ProTimer?</summary><p>Consulta la <a href="https://srdjankotarlic.github.io/protimer/#download">página oficial de descarga</a> para ver el precio actual y los pasos de instalación. La app funciona sin suscripción. El código fuente está disponible bajo licencia MIT.</p></details>
+      <details open><summary>¿Cómo consigo ProTimer?</summary><p>Consulta la <a href="#download">sección de instaladores</a> para ver el precio actual y los pasos de instalación. La app funciona sin suscripción. El código fuente está disponible bajo licencia MIT.</p></details>
       <details><summary>¿Funciona con OBS?</summary><p>Sí. ProTimer sirve una página web que añades en OBS como <strong>fuente de navegador</strong>. Activa el fondo transparente y tendrás un overlay de cuenta regresiva limpio sobre tu escena. También puedes enviarlo por NDI a través de OBS.</p></details>
       <details><summary>¿Qué archivo debo descargar?</summary><p>En Mac con Apple Silicon necesitas el DMG. En Windows 10/11 x64, elige el Setup EXE. No descargues los archivos «Source code» ZIP o TAR.GZ de GitHub salvo que vayas a compilar la app tú mismo.</p></details>
       <details><summary>¿Puedo controlarlo desde el móvil?</summary><p>Sí. ProTimer te da una URL de control remoto para cualquier móvil o tableta en la misma wifi, además de un código QR para que otros abran el temporizador en sus propias pantallas.</p></details>
@@ -504,20 +508,47 @@
           <h3>Windows <span class="recommended">RECOMENDADO PARA WINDOWS</span></h3>
           <p>Para Windows 10 u 11 x64. Ejecuta el Setup y sigue las indicaciones del instalador.</p>
           <span class="file-name">ProTimer-Setup-2.8.2.exe</span>
-          <a class="btn primary" href="https://srdjankotarlic.github.io/protimer/#download">Comprar ProTimer para Windows</a>
+          <a class="btn primary" href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=download_windows">Consigue ProTimer para Windows en itch.io</a>
         </article>
         <article class="download-card">
           <h3>macOS</h3>
           <p>Para Mac con Apple Silicon (chip M1 o posterior). Abre el DMG y arrastra ProTimer a Aplicaciones.</p>
           <span class="file-name">ProTimer-2.8.2-arm64.dmg</span>
-          <a class="btn primary" href="https://srdjankotarlic.github.io/protimer/#download">Comprar ProTimer para Mac</a>
+          <a class="btn primary" href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=download_mac">Consigue ProTimer para Mac en itch.io</a>
         </article>
       </div>
-      <p class="download-note"><a href="https://srdjankotarlic.github.io/protimer/#download">Verificar las sumas de comprobación SHA-256</a>.</p>
-      <div class="security-note" id="first-launch"><strong>Versiones sin firmar:</strong> Windows puede mostrar SmartScreen; elige <strong>Más información → Ejecutar de todas formas</strong>. En macOS puede que necesites <strong>Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente</strong>. Continúa solo si el nombre del archivo y el origen de la descarga coinciden con esta página.</div>
+      <p class="download-note" id="bundle-checkout">Una sola compra incluye los dos instaladores y el plugin para Stream Deck XL. Guarda el recibo de itch.io para volver a descargarlos.</p>
+      <div class="security-note" id="first-launch"><strong>Primer inicio</strong> · La app para Windows no está firmada y la de Mac no cuenta con la certificación de Apple. Verifica el instalador y su suma de comprobación SHA-256 antes de ejecutarlo.</div>
+      <div class="faq purchase-help"><details id="previous-purchase"><summary>¿Ya pagaste? Recupera tu descarga</summary>
+<p><strong>itch.io</strong> — Busca el enlace de descarga en tu recibo o <a href="https://itch.io/docs/buying/already-bought?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=docs&amp;utm_content=index_5">recupera tu compra</a>. No necesitas una invitación de GitHub.</p>
+<p><strong>¿Ya lo compraste a través de GitHub Sponsors?</strong> Si la confirmación original incluye un enlace a <code style="overflow-wrap:anywhere">sponsorships?tier_id=692198</code> (pago único de $1), usa la cuenta personal de GitHub con la que pagaste. Revisa las <a href="https://github.com/notifications">notificaciones de GitHub</a> y tu correo. Si una página privada muestra un error 404, comprueba tu invitación antes de volver a pagar.</p>
+<p><a href="https://github.com/protimer-downloads/protimer-installers">Abre las descargas de ProTimer</a> tras aceptar la invitación de GitHub que recibirás una vez verificado el pago.</p>
+<h3>Descargas de compras anteriores</h3>
+<p>La versión anterior de ProTimer también incluye <code>ProTimer-2.8.2-portable.exe</code> y <code>ProTimer-2.8.2-SHA256SUMS.txt</code>.</p>
+<ul>
+<li><a href="https://github.com/protimer-downloads/installers/releases/tag/v2.8.2">Instaladores de ProTimer y plugin para Stream Deck XL</a></li>
+<li><a href="https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win">Instaladores de PPTBridge SK</a></li>
+<li><a href="https://github.com/protimer-downloads/installers/releases/tag/kyron-v2.0.2">Instaladores de Kyron Studio</a></li>
+</ul>
+<ol>
+<li>Tras la verificación, recibirás una invitación para acceder al repositorio de GitHub en modo de solo lectura. Tanto la tramitación como la entrega del correo pueden tardar un poco.</li>
+<li>Acepta la invitación con la misma cuenta personal de GitHub que usaste para pagar.</li>
+<li>Abre las <a href="https://github.com/protimer-downloads/protimer-installers">descargas de ProTimer</a> o, si ya lo habías comprado, ve a <a href="https://github.com/protimer-downloads/installers">compras anteriores</a>. Un error 404 indica que el acceso sigue pendiente, que falta aceptar la invitación o que has iniciado sesión con otra cuenta.</li>
+</ol><p>Si no te llega la invitación, escribe a <a href="mailto:kotagimna@gmail.com">kotagimna@gmail.com</a> e indica tu nombre de usuario de GitHub. Nunca envíes tu contraseña ni un token de acceso.</p></details>
+
+<details id="verify"><summary>Instalación, actualizaciones y sumas de comprobación</summary><ul>
+<li><strong>Windows 10/11 x64</strong> — <code>ProTimer-Setup-2.8.2.exe</code>. </li>
+<li><strong>Mac con Apple Silicon</strong> — <code>ProTimer-2.8.2-arm64.dmg</code>. Cierra ProTimer, abre el DMG y sustituye la app en la carpeta Aplicaciones.</li>
+<li><strong>Stream Deck XL</strong> — El plugin viene incluido en ProTimer y también está disponible como archivo <code>.streamDeckPlugin</code>. Necesitas el software Elgato Stream Deck.</li>
+<li>Usa el archivo <code>SHA256SUMS.txt</code> incluido para verificar las descargas.</li>
+</ul><p>Guarda los instaladores. La app que descargaste funciona sin suscripción. Si ya usas la app, ejecuta el nuevo instalador de Windows en la misma carpeta o sustituye la app en el Mac. Conserva tus datos de usuario. Los actualizadores integrados en versiones anteriores no pueden autenticarse para acceder a estas descargas privadas, así que usa el instalador para actualizar la app manualmente.</p>
+<p>Los instaladores actuales no cuentan con la certificación de Apple ni con la firma Authenticode de Windows. Si el sistema operativo muestra un aviso al abrir la app por primera vez, continúa solo después de comprobar que el instalador procede de la fuente oficial y que la suma de comprobación coincide.</p></details>
+<details><summary>Por qué cobro por los instaladores</summary><p>Empecé a desarrollar ProTimer en mi tiempo libre como un proyecto de código abierto con instaladores gratuitos. A medida que más personas empezaron a usarlo en sus eventos, fui dedicando más tiempo a probar las versiones para Windows y Mac, investigar errores y desarrollar nuevas funciones. El pago único me ayuda a seguir con ese trabajo. El <a href="https://github.com/srdjankotarlic/protimer/blob/main/LICENSE">código fuente con licencia MIT</a> sigue disponible.</p></details>
+<details lang="sr"><summary>Preuzimanje na srpskom</summary><p><strong>1 USD jednokratno</strong> za ProTimer. Kada kupiš preko sajta <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=index_6">itch.io</a>, instalater dobijaš preko stranice za preuzimanje i linka u mejlu, bez GitHub naloga.</p><p>Sačuvaj preuzete fajlove. Program nema pretplatu ni aktivacionu šifru. Ako već imaš ProTimer, zatvori ga i ručno nadogradi postojećim Setup/DMG postupkom. Izvorni kod ostaje besplatan pod MIT licencom.</p></details></div>
       <div class="dl-row"><a class="btn" href="https://github.com/srdjankotarlic/protimer">Ver el código fuente en GitHub</a></div>
     </div>
   </section>
+<section class="sk-author" aria-label="Sobre el desarrollador"><h2>Creado por un director de eventos en vivo</h2><p>Soy <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, director de eventos en vivo. Creé ProTimer para que los ponentes y el equipo de la mesa de control vean la misma cuenta atrás.</p></section>
 </main>
 
 <footer>
