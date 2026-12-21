@@ -19,7 +19,6 @@
   "89b86ab0e6": "Idioma",
   "3ad916144f": "Editor do Kyron Studio com controles de texto, prévia transparente ao vivo e modelos de letreiro",
   "f15660c92a": "Baixar a prévia em vídeo",
-  "7ab551270c": "Por <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, desenvolvedor independente de ferramentas para produção ao vivo",
   "118575ecd0": "App offline que cria letreiros de notícias rolantes e lower thirds transparentes em WebM ou MOV com alfa, ou em MP4, de 720p a 4K.",
   "61a1c35ab7": "Como adiciono um letreiro rolante no OBS?",
   "59a613f554": "Exporte um letreiro WebM ou MOV no Kyron Studio, adicione uma Fonte de mídia no OBS, escolha o arquivo e ative Repetir. Não é preciso fonte de navegador, servidor web nem plugin.",
@@ -78,5 +77,7 @@
   "7b40619714": "Não. Ele cria os vídeos offline, e o arquivo exportado reproduz sem rede.",
   "8fe7f79016": "Não. Os instaladores oficiais para Windows e Mac custam {{0}} uma única vez, sem marca d'água.",
   "44bd411873": "<a class=\"button\" href=\"{{0}}\">itch.io · {{1}}+</a>",
-  "116b8656e8": "Para compras no itch.io, use o link de download no recibo. As etapas abaixo se aplicam a compras no GitHub."
+  "116b8656e8": "Para compras no itch.io, use o link de download no recibo. As etapas abaixo se aplicam a compras no GitHub.",
+  "21a44a12fd": "Criado por um diretor de eventos ao vivo",
+  "af47fedf15": "Sou <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, diretor de eventos ao vivo. Criei o Kyron Studio para que a equipe possa preparar tarjas com fundo transparente antes do evento, mesmo sem internet."
 }

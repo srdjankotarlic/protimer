@@ -19,7 +19,6 @@
   "89b86ab0e6": "Idioma",
   "3ad916144f": "Editor de Kyron Studio con controles de texto, vista previa transparente en vivo y diseños de rótulos",
   "f15660c92a": "Descargar la vista previa en vídeo",
-  "7ab551270c": "Por <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, desarrollador independiente de herramientas para producción en vivo",
   "118575ecd0": "Aplicación sin conexión que genera rótulos de noticias en movimiento y rótulos inferiores transparentes en WebM o MOV con alfa, o en MP4, de 720p a 4K.",
   "61a1c35ab7": "¿Cómo añado un rótulo en movimiento a OBS?",
   "59a613f554": "Exporta un rótulo WebM o MOV desde Kyron Studio, añade una Fuente multimedia en OBS, elige el archivo y activa Bucle. No necesitas fuente de navegador, servidor web ni plugin.",
@@ -78,5 +77,7 @@
   "7b40619714": "No. Genera los vídeos sin conexión, y el archivo exportado se reproduce sin red.",
   "8fe7f79016": "No. Los instaladores oficiales para Windows y Mac cuestan {{0}} una sola vez, sin marca de agua.",
   "44bd411873": "<a class=\"button\" href=\"{{0}}\">itch.io · {{1}}+</a>",
-  "116b8656e8": "Para las compras en itch.io, usa el enlace de descarga de tu recibo. Los pasos siguientes se aplican a las compras en GitHub."
+  "116b8656e8": "Para las compras en itch.io, usa el enlace de descarga de tu recibo. Los pasos siguientes se aplican a las compras en GitHub.",
+  "21a44a12fd": "Creado por un director de eventos en vivo",
+  "af47fedf15": "Soy <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, director de eventos en directo. Creé Kyron Studio para que los equipos puedan preparar rótulos con fondo transparente sin conexión antes del evento."
 }
