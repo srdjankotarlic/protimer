@@ -6,7 +6,7 @@
 
 <p align="center"><strong>Drži događaj u vremenu iz jednog prozora Kontrole.</strong><br>Tajmer za režiju, konferencije i prenose uživo.</p>
 
-<p align="center"><a href="https://srdjankotarlic.github.io/protimer/#download"><strong>Kupi ProTimer · 1 USD jednokratno</strong></a><br>Windows 10/11 x64 · Mac sa Apple Silicon čipom · Uključena integracija za Stream Deck XL<br>Bez pretplate i vodenog žiga</p>
+<p align="center"><a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198"><strong>GitHub Sponsors · 1 USD jednokratno</strong></a> · ili <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=readme_sr">itch.io</a><br>Windows 10/11 x64 · Mac sa Apple Silicon čipom · Uključena integracija za Stream Deck XL<br>Bez pretplate i vodenog žiga</p>
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/watch/"><img src="docs/live-panel.jpg" width="620" alt="Pogledaj ProTimer za 54 sekunde · Vođenje panela, dodavanje vremena i poruke govorniku"><br><strong>▶ Pogledaj ProTimer za 54 sekunde · Vođenje panela, dodavanje vremena i poruke govorniku</strong></a></p>
 
@@ -35,8 +35,10 @@ Zato zvanične instalere sada nudim za **1 USD jednokratno**. Ta uplata mi poma�
 
 ## Preuzimanje
 
-1. **[Kupi ProTimer preko itch.io](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=readme_sr)** za 1 USD jednokratno.
-2. Izaberi fajl za svoj računar na stranici za preuzimanje. Sačuvaj vezu iz potvrde kupovine.
+Jedna uplata pokriva Windows i Mac. Izaberi jednu od dve opcije.
+
+1. **[GitHub Sponsors · 1 USD jednokratno](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198)** — koristi lični GitHub nalog. Prihvati pozivnicu za privatni repozitorijum i [preuzmi ProTimer](https://github.com/protimer-downloads/protimer-installers/releases/latest).
+2. **[itch.io](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=install_sr)** — GitHub nalog nije potreban. Sačuvaj link za preuzimanje iz potvrde o kupovini.
 
 **Ranija kupovina preko GitHub Sponsors** zahteva originalnu pozivnicu na GitHub nalogu sa kojeg si platio. [ProTimer instaleri](https://github.com/protimer-downloads/protimer-installers) i [ranije kupovine](https://github.com/protimer-downloads/installers) ostaju dostupni preko te pozivnice.
 
