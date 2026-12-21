@@ -12,13 +12,13 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent develop
 
 Built for conference operators, church media teams, theatre and event crews, webinar hosts and livestream producers who need speakers to finish on time.
 
-<p align="center"><a href="https://srdjankotarlic.itch.io/protimer?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=readme"><strong>Buy ProTimer on itch.io</strong></a> · Regular price $1 once<br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark · Source code under the MIT License</p>
+<p align="center"><a href="https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=readme"><strong>Buy ProTimer on itch.io</strong></a> · Regular price $1 once<br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark · Source code under the MIT License</p>
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/watch/"><img src="docs/live-panel.jpg" width="620" alt="Watch the 54-second ProTimer walkthrough · Run a panel, add time and send a speaker cue"><br><strong>▶ Watch the 54-second ProTimer walkthrough · Run a panel, add time and send a speaker cue</strong></a></p>
 
 <p align="center">
   <a href="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/srdjankotarlic/protimer/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://srdjankotarlic.github.io/protimer/download/"><img alt="Latest release" src="https://img.shields.io/badge/stable-2.8.2-228b3c"></a>
+  <a href="https://srdjankotarlic.github.io/protimer/#download"><img alt="Latest release" src="https://img.shields.io/badge/stable-2.8.2-228b3c"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-2f81f7"></a>
   <img alt="macOS Apple Silicon" src="https://img.shields.io/badge/macOS-Apple%20Silicon-111827">
   <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-2563eb">
@@ -70,7 +70,7 @@ I now charge **$1 once for the official installers**. That helps me keep time as
 
 **[Buy ProTimer on itch.io](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=install)** for Windows 10/11 x64 or Apple Silicon Mac. No GitHub account is needed. Open the download page after payment or use the link in your receipt. Choose the Windows Setup `.exe` or the Mac `.dmg`. You only need to buy once.
 
-**Already bought through GitHub Sponsors?** Sign in with the personal GitHub account you used to pay. Accept the original invitation, then open [ProTimer downloads](https://github.com/protimer-downloads/protimer-installers) or [downloads for earlier purchases](https://github.com/protimer-downloads/installers). If you get a 404, check the [access instructions](https://srdjankotarlic.github.io/protimer/download/).
+**Already bought through GitHub Sponsors?** Sign in with the personal GitHub account you used to pay. Accept the original invitation, then open [ProTimer downloads](https://github.com/protimer-downloads/protimer-installers) or [downloads for earlier purchases](https://github.com/protimer-downloads/installers). If you get a 404, check the [access instructions](https://srdjankotarlic.github.io/protimer/#download).
 
 **Already running ProTimer?** Download the installer from the store you used. Run Windows Setup in the existing installation folder or replace the Mac app from the DMG.
 
@@ -78,12 +78,12 @@ I now charge **$1 once for the official installers**. That helps me keep time as
 
 | Your computer | GitHub download | Install |
 |---|---|---|
-| Apple Silicon Mac (M1 or newer) | **[Download the macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** | Open the DMG and drag **ProTimer** to Applications. |
-| Windows 10/11 x64 | **[Download the Windows installer](https://srdjankotarlic.github.io/protimer/download/)** | Run Setup and follow the installer. |
+| Apple Silicon Mac (M1 or newer) | **[Download the macOS DMG](https://srdjankotarlic.github.io/protimer/#download)** | Open the DMG and drag **ProTimer** to Applications. |
+| Windows 10/11 x64 | **[Download the Windows installer](https://srdjankotarlic.github.io/protimer/#download)** | Run Setup and follow the installer. |
 
 Both installers include the native Elgato plugin and an editable **XL Full 32 profile**. Install from **Control → Stream Deck** with Elgato Stream Deck 7.6 or newer. [Stream Deck setup](docs/STREAM-DECK.md).
 
-The installers are unchanged files from the verified v2.8.2 build. You can verify a download with the [ProTimer 2.8.2 SHA-256 checksums](https://srdjankotarlic.github.io/protimer/download/).
+The installers are unchanged files from the verified v2.8.2 build. You can verify a download with the [ProTimer 2.8.2 SHA-256 checksums](https://srdjankotarlic.github.io/protimer/#download).
 
 <details>
 <summary><strong>First-launch security warning</strong></summary>
@@ -124,7 +124,7 @@ The current downloads are not Apple-notarized or Windows Authenticode-signed.
 
 ### Stream Deck setup on another computer
 
-Install the same recommended ProTimer download, then **Control → Stream Deck → Install plugin & connect**. Confirm Elgato's installation, wait for connection, select XL and **Activate ProTimer profile**. The plugin/profile comes with ProTimer; no development tools are needed. For plugin-only installation use the [native Stream Deck package](https://srdjankotarlic.github.io/protimer/download/). [English guide](docs/STREAM-DECK.md) · [Srpski](docs/STREAM-DECK.sr.md).
+Install the same recommended ProTimer download, then **Control → Stream Deck → Install plugin & connect**. Confirm Elgato's installation, wait for connection, select XL and **Activate ProTimer profile**. The plugin/profile comes with ProTimer; no development tools are needed. For plugin-only installation use the [native Stream Deck package](https://srdjankotarlic.github.io/protimer/#download). [English guide](docs/STREAM-DECK.md) · [Srpski](docs/STREAM-DECK.sr.md).
 
 Customized layouts and existing settings are preserved. Only untouched starter layouts receive the new T1 LIVE row automatically. To opt in on a customized board, use **Edit layout → Restore defaults → Apply**, or configure individual keys deliberately.
 
@@ -398,7 +398,7 @@ Issues and pull requests are welcome — bug reports, feature ideas, translation
 
 If you use ProTimer on a show, a ⭐ or a quick note about what worked (or didn't) genuinely helps.
 
-Present PDFs or PowerPoint decks in OBS with [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/). Give the audience clean slides and the speaker a separate presenter view. [See installer access](https://srdjankotarlic.github.io/protimer/download/).
+Present PDFs or PowerPoint decks in OBS with [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/). Give the audience clean slides and the speaker a separate presenter view. [See installer access](https://srdjankotarlic.github.io/protimer/#download).
 
 Run every PowerPoint and PDF of the show from one desk with [StageDeck](https://github.com/srdjankotarlic/stagedeck), $3 once and open source. It puts fullscreen slides on the projector and Presenter View on the speaker monitor, with optional Stream Deck XL control.
 
