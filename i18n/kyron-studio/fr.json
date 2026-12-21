@@ -76,8 +76,11 @@
   "af371f5a33": "WebM VP9 et MOV (PNG ou ProRes 4444) conservent un canal alpha. Le MP4 H.264 n'a pas de transparence.",
   "7b40619714": "Non. Il génère les vidéos hors ligne, et le fichier exporté se lit sans connexion réseau.",
   "8fe7f79016": "Non. Les installateurs officiels Windows et Mac coûtent {{0}} une seule fois, sans filigrane.",
-  "44bd411873": "<a class=\"button\" href=\"{{0}}\">itch.io · {{1}}+</a>",
-  "116b8656e8": "Pour les achats sur itch.io, utilisez le lien de téléchargement de votre reçu. Les étapes ci-dessous concernent les achats sur GitHub.",
   "21a44a12fd": "Conçu par un réalisateur d’événements en direct",
-  "af47fedf15": "Je suis <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, réalisateur d’événements en direct. J’ai conçu Kyron Studio pour que les équipes puissent préparer leurs bandeaux transparents hors ligne avant le direct."
+  "af47fedf15": "Je suis <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, réalisateur d’événements en direct. J’ai conçu Kyron Studio pour que les équipes puissent préparer leurs bandeaux transparents hors ligne avant le direct.",
+  "ee31e3261b": "Utilisez votre compte GitHub personnel pour payer via GitHub Sponsors. L’invitation à télécharger les fichiers peut prendre un peu de temps.",
+  "afcf632ea7": "Si vous avez payé via GitHub Sponsors, suivez les étapes ci-dessous. Sur itch.io ou Gumroad, utilisez le lien de téléchargement figurant sur votre reçu.",
+  "de2115b44b": "GitHub Sponsors · {{0}} en une fois",
+  "ee25e13395": "itch.io · {{0}}+ · Téléchargement immédiat après paiement",
+  "5e0e084d9f": "Gumroad"
 }
