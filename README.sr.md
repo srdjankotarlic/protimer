@@ -6,7 +6,7 @@
 
 <p align="center"><strong>Drži događaj u vremenu iz jednog prozora Kontrole.</strong><br>Tajmer za režiju, konferencije i prenose uživo.</p>
 
-<p align="center"><a href="https://srdjankotarlic.github.io/protimer/download/"><strong>Kupi ProTimer · 1 USD jednokratno</strong></a><br>Windows 10/11 x64 · Mac sa Apple Silicon čipom · Uključena integracija za Stream Deck XL<br>Bez pretplate i vodenog žiga</p>
+<p align="center"><a href="https://srdjankotarlic.github.io/protimer/#download"><strong>Kupi ProTimer · 1 USD jednokratno</strong></a><br>Windows 10/11 x64 · Mac sa Apple Silicon čipom · Uključena integracija za Stream Deck XL<br>Bez pretplate i vodenog žiga</p>
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/watch/"><img src="docs/live-panel.jpg" width="620" alt="Pogledaj ProTimer za 54 sekunde · Vođenje panela, dodavanje vremena i poruke govorniku"><br><strong>▶ Pogledaj ProTimer za 54 sekunde · Vođenje panela, dodavanje vremena i poruke govorniku</strong></a></p>
 
@@ -35,22 +35,23 @@ Zato zvanične instalere sada nudim za **1 USD jednokratno**. Ta uplata mi poma�
 
 ## Preuzimanje
 
-1. **[Kupi ProTimer za 1 USD](https://srdjankotarlic.github.io/protimer/download/)** preko GitHub Sponsors sa ličnog GitHub naloga.
-2. Posle provere uplate prihvati GitHub pozivnicu sa istog naloga.
-3. Otvori [ProTimer instalere](https://github.com/protimer-downloads/protimer-installers) i izaberi fajl za svoj računar. [Preuzimanja za ranije kupce](https://github.com/protimer-downloads/installers) dostupna su preko originalne pozivnice.
+1. **[Kupi ProTimer preko itch.io](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=readme_sr)** za 1 USD jednokratno.
+2. Izaberi fajl za svoj računar na stranici za preuzimanje. Sačuvaj vezu iz potvrde kupovine.
 
-**Ako već imaš ProTimer:** posle prihvatanja pozivnice preuzmi instalacioni fajl ručno. Na Windowsu pokreni Setup u postojećem folderu, a na Macu zameni aplikaciju iz DMG-a.
+**Ranija kupovina preko GitHub Sponsors** zahteva originalnu pozivnicu na GitHub nalogu sa kojeg si platio. [ProTimer instaleri](https://github.com/protimer-downloads/protimer-installers) i [ranije kupovine](https://github.com/protimer-downloads/installers) ostaju dostupni preko te pozivnice.
+
+**Ako već imaš ProTimer**, otvori svoj postojeći link za preuzimanje. Na Windowsu pokreni Setup u postojećem folderu, a na Macu zameni aplikaciju iz DMG-a.
 
 Izaberi samo jedan instalacioni fajl. GitHubovi automatski **Source code** ZIP i TAR.GZ fajlovi nisu aplikacija.
 
 | Računar | Preporučeni fajl |
 |---|---|
-| Apple Silicon Mac (M1 ili noviji) | **[Preuzmi macOS DMG](https://srdjankotarlic.github.io/protimer/download/)** |
-| Windows 10/11 x64 | **[Preuzmi Windows Setup](https://srdjankotarlic.github.io/protimer/download/)** |
+| Apple Silicon Mac (M1 ili noviji) | **[Preuzmi macOS DMG](https://srdjankotarlic.github.io/protimer/#download)** |
+| Windows 10/11 x64 | **[Preuzmi Windows Setup](https://srdjankotarlic.github.io/protimer/#download)** |
 
 Oba instalera uključuju Elgato plugin i izmenljiv **XL Full 32 profil**. Instalacija se pokreće iz **Kontrola → Stream Deck** uz Elgato Stream Deck 7.6 ili noviji. [Uputstvo](docs/STREAM-DECK.sr.md).
 
-Svaki instalacioni fajl možeš da proveriš pomoću [ProTimer 2.8.2 SHA-256 checksum liste](https://srdjankotarlic.github.io/protimer/download/).
+Svaki instalacioni fajl možeš da proveriš pomoću [ProTimer 2.8.2 SHA-256 checksum liste](https://srdjankotarlic.github.io/protimer/#download).
 
 > Aplikacija još nije digitalno potpisana. Na Windowsu izaberi **More info → Run anyway** samo za fajl preuzet sa ovog repozitorijuma. Na macOS-u, ako je blokirana, otvori **System Settings → Privacy & Security → Open Anyway**.
 
@@ -77,7 +78,7 @@ Svaki instalacioni fajl možeš da proveriš pomoću [ProTimer 2.8.2 SHA-256 che
 - **LIVE T1 / T1+T2 / T2 i BLACK ON/OFF:** stvarno slanje na ekran i vraćanje slike, bez resetovanja tajmera.
 - **Opcije za oba tajmera:** uključi/isključi treptanje crvenog, prirodno zvonce na nuli i minus posle nule. Dodata je i provera veličine izlaza i odsecanja cifara.
 
-Prilagođeni i sačuvani rasporedi ostaju. Samo netaknut početni raspored automatski dobija novi LIVE red. Na drugom računaru instaliraj istu 2.8.2 verziju i otvori instalaciju plugina iz Kontrole. [Plugin zasebno](https://srdjankotarlic.github.io/protimer/download/).
+Prilagođeni i sačuvani rasporedi ostaju. Samo netaknut početni raspored automatski dobija novi LIVE red. Na drugom računaru instaliraj istu 2.8.2 verziju i otvori instalaciju plugina iz Kontrole. [Plugin zasebno](https://srdjankotarlic.github.io/protimer/#download).
 
 ### Zadržano iz verzije 2.4.1
 

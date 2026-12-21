@@ -9,14 +9,14 @@
 <style>
 *{box-sizing:border-box}body{background:#090b13;color:#f9fbff;margin:auto;padding:24px 5vw 56px;max-width:1360px;font:16px/1.5 system-ui,sans-serif}a{color:#d4ff52;text-underline-offset:4px}header,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header a{font-weight:750;text-decoration:none}.cta{background:#d4ff52;color:#101823;padding:10px 20px;border-radius:30px}h1{line-height:1.1;font-size:clamp(30px,4vw,54px);letter-spacing:-.04em;margin:36px 0 12px}p,footer{color:#beccdb}main{display:grid;grid-template-columns:minmax(0,1fr) 255px;gap:20px;align-items:center;margin:26px 0}video{display:block;width:100%;height:auto;border-radius:16px;background:black}nav{display:grid;gap:6px}button{display:flex;gap:14px;align-items:center;background:#171d2a;color:white;font:inherit;text-align:left;border:1px solid transparent;border-radius:10px;padding:11px;cursor:pointer}button:hover,button[aria-current=true]{border-color:#d4ff52}time{font-variant-numeric:tabular-nums;color:#d4ff52}footer{border-top:1px solid #313947;padding-top:20px}@media(max-width:850px){main{grid-template-columns:1fr}nav{grid-template-columns:repeat(auto-fit,minmax(214px,1fr))}video{position:sticky;top:4px;z-index:1}}
 </style>
-<header><a href="../">← ProTimer</a><a class="cta" href="https://srdjankotarlic.itch.io/protimer">Get ProTimer on itch.io</a></header>
+<header><a href="../">← ProTimer</a><a class="cta" href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=watch_index_1">Get ProTimer on itch.io</a></header>
 <h1>Run a live panel in ProTimer</h1>
 <p>Follow the operator from the opening countdown to the break. Select a chapter to see the controls in action.</p>
 <main>
 <video controls playsinline preload="metadata" width="1920" height="1080" poster="../live-panel.jpg" src="../live-panel.mp4" aria-label="ProTimer panel walkthrough, 54 seconds"><track kind="subtitles" src="sr.vtt" srclang="sr-Latn" label="Srpski"></video>
 <nav aria-label="Chapters"></nav>
 </main>
-<footer><a href="../live-panel.mp4" download>Download MP4 · 1080p</a><a href="https://github.com/srdjankotarlic/protimer#quick-start-60-seconds">Quick start</a><a href="../download/">Installation guide</a></footer>
+<footer><a href="../live-panel.mp4" download>Download MP4 · 1080p</a><a href="https://github.com/srdjankotarlic/protimer#quick-start-60-seconds">Quick start</a><a href="https://srdjankotarlic.github.io/protimer/#download">Installation guide</a></footer>
 <script>
 const player=document.querySelector('video'), chapters=[[0,'Panel overview'],[4,'Build a rundown'],[10,'Now and next'],[14,'Switch speakers'],[20,'Two timers'],[25,'Color warnings'],[31,'Add a minute'],[37,'Send a cue'],[45,'Break screen']]
 const buttons=chapters.map(([sec,name])=>{

@@ -19,7 +19,6 @@
   "89b86ab0e6": "Lingua",
   "3ad916144f": "Editor di Kyron Studio con controlli di testo, anteprima trasparente dal vivo e modelli di crawl",
   "f15660c92a": "Scarica l’anteprima video",
-  "7ab551270c": "Di <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, sviluppatore indipendente di strumenti per la produzione live",
   "118575ecd0": "App offline che crea ticker di notizie scorrevoli e sottopancia trasparenti in WebM o MOV con alfa, oppure in MP4, da 720p a 4K.",
   "61a1c35ab7": "Come aggiungo un ticker scorrevole in OBS?",
   "59a613f554": "Esporta un ticker WebM o MOV da Kyron Studio, aggiungi una Sorgente multimediale in OBS, scegli il file e attiva Ripeti. Non servono sorgente browser, server web o plugin.",
@@ -78,5 +77,7 @@
   "7b40619714": "No. Crea i video offline, e il file esportato si riproduce senza rete.",
   "8fe7f79016": "No. Gli installer ufficiali per Windows e Mac costano {{0}} una tantum, senza filigrana.",
   "44bd411873": "<a class=\"button\" href=\"{{0}}\">itch.io · {{1}}+</a>",
-  "116b8656e8": "Per gli acquisti su itch.io, usa il link di download nella ricevuta. I passaggi seguenti riguardano gli acquisti su GitHub."
+  "116b8656e8": "Per gli acquisti su itch.io, usa il link di download nella ricevuta. I passaggi seguenti riguardano gli acquisti su GitHub.",
+  "21a44a12fd": "Creato da un regista di eventi dal vivo",
+  "af47fedf15": "Sono <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, regista di eventi dal vivo. Ho creato Kyron Studio perché la regia possa preparare i sottopancia trasparenti offline prima della diretta."
 }
