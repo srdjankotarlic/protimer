@@ -24,7 +24,7 @@ const guideFiles = fs.existsSync(guideDir)
 const focusedPages = [
   {
     file: 'docs/download/index.html',
-    canonical: 'https://srdjankotarlic.github.io/protimer/download/'
+    canonical: 'https://srdjankotarlic.github.io/protimer/'
   },
   {
     file: 'docs/index.html',
@@ -82,7 +82,17 @@ const publicText = publicFiles
   .map((file) => fs.readFileSync(path.join(root, file), 'utf8'))
   .join('\n');
 
-const downloadPage = fs.readFileSync(path.join(root, 'docs/download/index.html'), 'utf8');
+// The old URL must preserve the visitor's campaign and land on the actual installer section.
+const redirectPage = fs.readFileSync(path.join(root, 'docs/download/index.html'), 'utf8');
+const downloadPage = fs.readFileSync(path.join(root, 'docs/index.html'), 'utf8');
+if (!redirectPage.includes('location.replace("../"+location.search+"#download")') ||
+    !redirectPage.includes('content="0;url=../#download"') ||
+    !redirectPage.includes('href="../#download"') ||
+    !downloadPage.includes('<section id="download">') ||
+    !downloadPage.includes('https://srdjankotarlic.itch.io/protimer?utm_source=') ||
+    !downloadPage.includes('id="previous-purchase"')) {
+  fail('old download URL must lead to the current installers, checkout and purchase recovery');
+}
 if (!downloadPage.includes('sponsorships?tier_id=692198') || !downloadPage.includes('$1 once') ||
     !downloadPage.includes('personal GitHub account') || !downloadPage.includes('MIT source code') ||
     !downloadPage.includes('protimer-downloads/protimer-installers')) {
@@ -158,6 +168,9 @@ for (const page of htmlPages) {
 }
 
 const sitemap = fs.readFileSync(path.join(root, 'docs/sitemap.xml'), 'utf8');
+if (sitemap.includes('<loc>https://srdjankotarlic.github.io/protimer/download/</loc>')) {
+  fail('sitemap must only list the canonical installer page');
+}
 for (const page of htmlPages) {
   if (!sitemap.includes(`<loc>${page.canonical}</loc>`)) fail(`sitemap is missing ${page.canonical}`);
 }
