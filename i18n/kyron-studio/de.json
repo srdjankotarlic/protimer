@@ -76,8 +76,11 @@
   "af371f5a33": "WebM VP9 und MOV (PNG oder ProRes 4444) behalten einen Alphakanal. MP4 H.264 hat keine Transparenz.",
   "7b40619714": "Nein. Es rendert Videos offline, und die exportierte Datei läuft ohne Netzwerkverbindung.",
   "8fe7f79016": "Nein. Die offiziellen Windows- und Mac-Installer kosten einmalig {{0}}, ohne Wasserzeichen.",
-  "44bd411873": "<a class=\"button\" href=\"{{0}}\">itch.io · {{1}}+</a>",
-  "116b8656e8": "Bei Käufen auf itch.io verwenden Sie den Download-Link in Ihrer Kaufbestätigung. Die folgenden Schritte gelten für Käufe über GitHub.",
   "21a44a12fd": "Von einem Regisseur für Live-Events entwickelt",
-  "af47fedf15": "Ich bin <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a> und führe bei Live-Veranstaltungen Regie. Mit Kyron Studio können Teams vor der Veranstaltung transparente Bauchbinden offline vorbereiten."
+  "af47fedf15": "Ich bin <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a> und führe bei Live-Veranstaltungen Regie. Mit Kyron Studio können Teams vor der Veranstaltung transparente Bauchbinden offline vorbereiten.",
+  "ee31e3261b": "Verwenden Sie für GitHub Sponsors ein persönliches GitHub-Konto. Es kann etwas dauern, bis die Einladung zum Download eintrifft.",
+  "afcf632ea7": "Wenn Sie über GitHub Sponsors bezahlt haben, folgen Sie den Schritten unten. Bei itch.io und Gumroad finden Sie den Download-Link auf Ihrem Kaufbeleg.",
+  "de2115b44b": "GitHub Sponsors · einmalig {{0}}",
+  "ee25e13395": "itch.io · {{0}}+ · Sofortiger Download nach Zahlung",
+  "5e0e084d9f": "Gumroad"
 }

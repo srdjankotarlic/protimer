@@ -12,7 +12,11 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent develop
 
 Built for conference operators, church media teams, theatre and event crews, webinar hosts and livestream producers who need speakers to finish on time.
 
-<p align="center"><a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198"><strong>GitHub Sponsors · $1 once</strong></a> or <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=readme">itch.io</a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark · Source code under the MIT License</p>
+Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included · No subscription · No watermark · Source code under the MIT License
+
+1. **[GitHub Sponsors · $1 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198)** — use your personal GitHub account. Your download invitation may take some time to arrive.
+2. **[itch.io · Instant download](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=readme)** — get your files as soon as payment is confirmed. No GitHub account or invitation needed.
+3. [Gumroad](https://kotagimna.gumroad.com/l/protimer) — another option if neither checkout works for you.
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/watch/"><img src="docs/live-panel.jpg" width="620" alt="Watch the 54-second ProTimer walkthrough · Run a panel, add time and send a speaker cue"><br><strong>▶ Watch the 54-second ProTimer walkthrough · Run a panel, add time and send a speaker cue</strong></a></p>
 
@@ -68,10 +72,11 @@ I now charge **$1 once for the official installers**. That helps me keep time as
 
 ## Download and install
 
-One payment covers Windows and Mac. Choose one of these two options.
+One payment covers Windows and Mac. Choose one option. If you already paid, use your original purchase link or invitation.
 
-1. **[GitHub Sponsors · $1 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198)** — use your personal GitHub account. Accept the private repository invitation, then [download ProTimer](https://github.com/protimer-downloads/protimer-installers/releases/latest).
-2. **[itch.io](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=install)** — no GitHub account needed. Download from the purchase page or the link in your receipt.
+1. **[GitHub Sponsors](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198)** — wait for the invitation and accept it with the personal account you used to pay. Then [open your downloads](https://github.com/protimer-downloads/protimer-installers/releases/latest).
+2. **[itch.io · Instant download](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=install)** — download on the confirmation page immediately after payment or use the link in your receipt.
+3. [Gumroad](https://kotagimna.gumroad.com/l/protimer) — if you use this alternative, keep the download link in your receipt.
 
 Choose the Windows Setup `.exe` or the Apple Silicon Mac `.dmg`.
 

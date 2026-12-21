@@ -76,8 +76,11 @@
   "af371f5a33": "WebM VP9 e MOV (PNG o ProRes 4444) mantengono il canale alfa. MP4 H.264 non ha trasparenza.",
   "7b40619714": "No. Crea i video offline, e il file esportato si riproduce senza rete.",
   "8fe7f79016": "No. Gli installer ufficiali per Windows e Mac costano {{0}} una tantum, senza filigrana.",
-  "44bd411873": "<a class=\"button\" href=\"{{0}}\">itch.io · {{1}}+</a>",
-  "116b8656e8": "Per gli acquisti su itch.io, usa il link di download nella ricevuta. I passaggi seguenti riguardano gli acquisti su GitHub.",
   "21a44a12fd": "Creato da un regista di eventi dal vivo",
-  "af47fedf15": "Sono <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, regista di eventi dal vivo. Ho creato Kyron Studio perché la regia possa preparare i sottopancia trasparenti offline prima della diretta."
+  "af47fedf15": "Sono <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, regista di eventi dal vivo. Ho creato Kyron Studio perché la regia possa preparare i sottopancia trasparenti offline prima della diretta.",
+  "ee31e3261b": "Per GitHub Sponsors usa un account GitHub personale. L’invito per il download potrebbe richiedere un po’ di tempo.",
+  "afcf632ea7": "Se hai pagato tramite GitHub Sponsors, segui i passaggi qui sotto. Per itch.io o Gumroad usa il link per il download nella ricevuta.",
+  "de2115b44b": "GitHub Sponsors · {{0}} una tantum",
+  "ee25e13395": "itch.io · {{0}}+ · Download immediato dopo il pagamento",
+  "5e0e084d9f": "Gumroad"
 }

@@ -17,7 +17,7 @@
   "447c892fe7": "Kyron Studio editor with text controls, a transparent live preview and ticker designs",
   "b1f56fe4e8": "News ticker and lower third maker for OBS and vMix",
   "c714d1c667": "Add your text, branding and client graphics. Export a ready-to-use video for your live show, screen or edit.",
-  "44bd411873": "<a class=\"button\" href=\"{{0}}\">itch.io · {{1}}+</a>",
+  "ee31e3261b": "Use a personal GitHub account for GitHub Sponsors. Your download invitation may take time to arrive.",
   "414aca2be9": "Official Kyron Studio installers for Windows and Mac.",
   "3ff708b5d6": "<a href=\"{{0}}\">Open Kyron Studio downloads</a> · <a href=\"{{1}}\">Open earlier purchases</a>",
   "98b41f8919": "See Kyron Studio in action",
@@ -70,7 +70,7 @@
   "7b40619714": "No. It renders videos offline, and the exported file plays without a network connection.",
   "8fe7f79016": "No. The official Windows and Mac installers cost {{0}} once, with no watermark.",
   "c256e5248e": "After you buy",
-  "116b8656e8": "For itch.io purchases, use the download link in your receipt. The steps below apply to GitHub purchases.",
+  "afcf632ea7": "For GitHub Sponsors, follow the steps below. For itch.io or Gumroad, use the download link in your receipt.",
   "ed0f985033": "Accept the GitHub invitation with the same account. Delivery may take time.",
   "fe6e847688": "Open your installers and choose Windows 10/11 x64 or Mac with Apple Silicon.",
   "64e1b13453": "<a href=\"{{0}}\">Download support</a>",
@@ -78,6 +78,9 @@
   "af47fedf15": "I’m <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, a live event director who built Kyron Studio so crews can prepare transparent lower thirds offline before a show.",
   "534ca7f2f2": "Kyron Studio",
   "89b86ab0e6": "Language",
+  "de2115b44b": "GitHub Sponsors · {{0}} once",
+  "ee25e13395": "itch.io · {{0}}+ · Instant download after payment",
+  "5e0e084d9f": "Gumroad",
   "3ad916144f": "Kyron Studio editor showing text controls, a transparent live preview and ticker designs",
   "f15660c92a": "Download the video preview"
 }
