@@ -6,7 +6,7 @@
 
 <p align="center"><strong>Drži događaj u vremenu iz jednog prozora Kontrole.</strong><br>Tajmer za režiju, konferencije i prenose uživo.</p>
 
-<p align="center"><a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198"><strong>GitHub Sponsors · 1 USD jednokratno</strong></a> · ili <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=readme_sr">itch.io</a><br>Windows 10/11 x64 · Mac sa Apple Silicon čipom · Uključena integracija za Stream Deck XL<br>Bez pretplate i vodenog žiga</p>
+<p align="center"><a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198"><strong>GitHub Sponsors · 1 USD jednokratno</strong></a> ili <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=readme_sr">itch.io</a><br>Windows 10/11 x64 · Mac sa Apple Silicon čipom · Uključena integracija za Stream Deck XL<br>Bez pretplate i vodenog žiga</p>
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/watch/"><img src="docs/live-panel.jpg" width="620" alt="Pogledaj ProTimer za 54 sekunde · Vođenje panela, dodavanje vremena i poruke govorniku"><br><strong>▶ Pogledaj ProTimer za 54 sekunde · Vođenje panela, dodavanje vremena i poruke govorniku</strong></a></p>
 

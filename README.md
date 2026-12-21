@@ -12,7 +12,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent develop
 
 Built for conference operators, church media teams, theatre and event crews, webinar hosts and livestream producers who need speakers to finish on time.
 
-<p align="center"><a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198"><strong>GitHub Sponsors · $1 once</strong></a> · or <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=readme">itch.io</a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark · Source code under the MIT License</p>
+<p align="center"><a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198"><strong>GitHub Sponsors · $1 once</strong></a> or <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=readme">itch.io</a><br>Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included<br>No subscription · No watermark · Source code under the MIT License</p>
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/watch/"><img src="docs/live-panel.jpg" width="620" alt="Watch the 54-second ProTimer walkthrough · Run a panel, add time and send a speaker cue"><br><strong>▶ Watch the 54-second ProTimer walkthrough · Run a panel, add time and send a speaker cue</strong></a></p>
 
@@ -403,9 +403,9 @@ Issues and pull requests are welcome — bug reports, feature ideas, translation
 
 If you use ProTimer on a show, a ⭐ or a quick note about what worked (or didn't) genuinely helps.
 
-Present PDFs or PowerPoint decks in OBS with [PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/). Give the audience clean slides and the speaker a separate presenter view. [See installer access](https://srdjankotarlic.github.io/protimer/#download).
+[PPTBridge SK](https://github.com/srdjankotarlic/pptbridge-sk-obs) displays PDFs and PowerPoint decks in OBS with a separate presenter view.
 
-Run every PowerPoint and PDF of the show from one desk with [StageDeck](https://github.com/srdjankotarlic/stagedeck), $3 once and open source. It puts fullscreen slides on the projector and Presenter View on the speaker monitor, with optional Stream Deck XL control.
+[StageDeck](https://github.com/srdjankotarlic/stagedeck) switches presentations on a projector with optional Stream Deck XL control. Free supports three files per event and Pro supports 32.
 
 ---
 
