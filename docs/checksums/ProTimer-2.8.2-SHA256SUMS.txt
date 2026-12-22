@@ -1,0 +1,7 @@
+060c8b4e13fc3d53ba91f3baf493ee0af3c760c5e68e0e187281d2f6c017edb2  ProTimer-2.8.2-arm64.dmg
+1f1d483979fdc628db8a26c376fee998b9cc840fa669b1f789ff93c6a211183d  ProTimer-Setup-2.8.2.exe
+5d1971d64d3a00621b7fc3a817dd55ba4619f50d3f7e10640ea2501ea3f6cef2  ProTimer-2.8.2-portable.exe
+b63a09e150846ce744daadad0c463c22bb12e26fd7d901fd78831b1ee0022a29  com.srdjankotarlic.protimer.streamDeckPlugin
+060c8b4e13fc3d53ba91f3baf493ee0af3c760c5e68e0e187281d2f6c017edb2  ProTimer-Update-2.8.2-arm64.dmg
+1f1d483979fdc628db8a26c376fee998b9cc840fa669b1f789ff93c6a211183d  ProTimer-Update-2.8.2-x64.exe
+5d1971d64d3a00621b7fc3a817dd55ba4619f50d3f7e10640ea2501ea3f6cef2  ProTimer-Update-2.8.2-portable.exe
