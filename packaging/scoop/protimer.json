@@ -1,12 +1,12 @@
 {
-  "version": "2.5.3",
+  "version": "2.8.2",
   "description": "Stage timer for live events, presentations, OBS and production crews",
   "homepage": "https://srdjankotarlic.github.io/protimer/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/srdjankotarlic/protimer/releases/download/v2.5.3/ProTimer-2.5.3-portable.exe#/ProTimer.exe",
-      "hash": "f40953ae891edd8bc37cd635e1e9d29d9a52da6b886762625473b658521751ea"
+      "url": "https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-portable.exe#/ProTimer.exe",
+      "hash": "5d1971d64d3a00621b7fc3a817dd55ba4619f50d3f7e10640ea2501ea3f6cef2"
     }
   },
   "shortcuts": [

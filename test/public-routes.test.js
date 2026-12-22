@@ -13,7 +13,9 @@ const config = JSON.parse(read('i18n/config.json'));
 const sponsor = 'https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198';
 const itch = 'https://srdjankotarlic.itch.io/protimer';
 const gumroad = 'https://kotagimna.gumroad.com/l/protimer';
-const version = JSON.parse(read('package.json')).version;
+const pkg = JSON.parse(read('package.json'));
+// Prereleases keep the public pages on the last stable downloads.
+const version = pkg.version.includes('-') ? pkg.config.stableVersion : pkg.version;
 const release = 'https://github.com/srdjankotarlic/protimer/releases/download/v' + version + '/';
 const windows = release + 'ProTimer-Setup-' + version + '.exe';
 const mac = release + 'ProTimer-' + version + '-arm64.dmg';

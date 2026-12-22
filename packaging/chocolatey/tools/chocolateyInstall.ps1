@@ -3,8 +3,8 @@ $ErrorActionPreference = 'Stop'
 $packageName = $env:ChocolateyPackageName
 $toolsDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 $appPath = Join-Path $toolsDir 'ProTimer.exe'
-$url64bit = 'https://github.com/srdjankotarlic/protimer/releases/download/v2.5.3/ProTimer-2.5.3-portable.exe'
-$checksum64 = 'f40953ae891edd8bc37cd635e1e9d29d9a52da6b886762625473b658521751ea'
+$url64bit = 'https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-portable.exe'
+$checksum64 = '5d1971d64d3a00621b7fc3a817dd55ba4619f50d3f7e10640ea2501ea3f6cef2'
 
 $downloadArgs = @{
   packageName    = $packageName
