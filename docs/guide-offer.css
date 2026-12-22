@@ -42,7 +42,7 @@
   background: #1a2739;
   font-weight: 650;
 }
-.guide-offer .routes a:first-child {
+.guide-offer .routes a:nth-child(-n+2) {
   background: #1a7033;
   color: #fff;
 }

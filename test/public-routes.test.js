@@ -13,6 +13,10 @@ const config = JSON.parse(read('i18n/config.json'));
 const sponsor = 'https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198';
 const itch = 'https://srdjankotarlic.itch.io/protimer';
 const gumroad = 'https://kotagimna.gumroad.com/l/protimer';
+const version = JSON.parse(read('package.json')).version;
+const release = 'https://github.com/srdjankotarlic/protimer/releases/download/v' + version + '/';
+const windows = release + 'ProTimer-Setup-' + version + '.exe';
+const mac = release + 'ProTimer-' + version + '-arm64.dmg';
 const sitemap = read('docs/sitemap.xml');
 const homes = ['docs/index.html', ...config.languages.map(lang => 'docs/' + lang + '/index.html')];
 const paths = [
@@ -28,11 +32,15 @@ function checkOffers(text, file) {
   const offers = [...text.matchAll(/https:\/\/(?:github\.com\/sponsors\/|srdjankotarlic\.itch\.io\/|kotagimna\.gumroad\.com\/)[^\s"')<>]+/g)]
     .map(m => new URL(m[0].replaceAll('&amp;', '&')))
     .map(url => url.origin === new URL(itch).origin ? url.origin + url.pathname : url.href);
-  assert.deepEqual([...new Set(offers)], [sponsor, itch, gumroad], file);
+  // ProTimer is free: direct downloads first, free store copies second, no checkout.
+  assert.deepEqual([...new Set(offers)], [itch, gumroad], file);
+  assert.ok(text.includes(windows), file + ' Windows download');
+  assert.ok(text.includes(mac), file + ' Mac download');
+  assert.doesNotMatch(text, /[·>] ?(?:GitHub Sponsors · )?\$1 once|\$0\.70/, file);
 }
 
-test('ProTimer purchase links and short demos on the landing pages and all localized guides', () => {
-  for (const file of ['README.md', 'README.sr.md', '.github/FUNDING.yml']) checkOffers(read(file), file);
+test('free ProTimer downloads and short demos on the landing pages and all localized guides', () => {
+  for (const file of ['README.md', 'README.sr.md']) checkOffers(read(file), file);
   for (const file of paths) {
     const html = read(file);
     checkOffers(html, file);
@@ -50,7 +58,8 @@ test('ProTimer purchase links and short demos on the landing pages and all local
       assert.match(html, /crew\/buehnencheck-de\.pdf/);
       const app = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/)[1])
         ['@graph'].find(node => node['@type'] === 'SoftwareApplication');
-      assert.equal(app.offers.price, '1');
+      assert.equal(app.offers.price, '0');
+      assert.match(html, /https:\/\/srdjankotarlic\.github\.io\/stagedeck\//);
       assert.equal(app.offers.priceCurrency, 'USD');
       assert.equal(app.downloadUrl, app.url + '#download');
     }
@@ -124,7 +133,7 @@ test('carry campaign context to product pages and itch only, leave other links a
   }
 });
 
-test('both READMEs retain working purchase, badge and installer anchors', () => {
+test('both READMEs retain working download, badge and installer anchors', () => {
   for (const file of ['README.md', 'README.sr.md']) {
     const md = read(file);
     const headings = [...md.matchAll(/^#+ (.+)$/gm)].map(m => m[1].toLowerCase().replace(/[^\p{L}\d -]/gu, '').replaceAll(' ', '-'));
