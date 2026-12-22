@@ -54,6 +54,9 @@ const ST_START = '<!-- i18n:style -->';
 const ST_END = '<!-- /i18n:style -->';
 const HL_START = '<!-- i18n:hreflang -->';
 const HL_END = '<!-- /i18n:hreflang -->';
+const { version, config: appConfig } = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
+const VERSION = version.includes('-') ? appConfig.stableVersion : version;
+const RELEASE = `https://github.com/srdjankotarlic/protimer/releases/download/v${VERSION}`;
 const OFFER_START = '<!-- i18n:offer -->';
 const OFFER_END = '<!-- /i18n:offer -->';
 const SM_START = '<!-- i18n:sitemap -->';
@@ -293,7 +296,7 @@ function injectBetween(html, start, end, content, insertFn) {
   return insertFn(html, content);
 }
 
-// Reuse the localized purchase terms from the product page. Links and the demo
+// Reuse the localized download text from the product page. Links and the demo
 // render in static HTML, including for readers with JavaScript disabled.
 function guideOffer(html, file, lang) {
   if (!html.includes(OFFER_START)) return html;
@@ -315,11 +318,13 @@ function guideOffer(html, file, lang) {
     </details>
     <p class="platforms">ProTimer · Windows x64 · Apple Silicon Mac</p>
     <div class="routes">
-      <a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198">${label('GitHub Sponsors · {{0}} once').replace('{{0}}', '$1')}</a>
-      <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=${key}">${label('itch.io · Instant download after payment')}</a>
+      <a href="${RELEASE}/ProTimer-Setup-${VERSION}.exe">${label('Free download for Windows')}</a>
+      <a href="${RELEASE}/ProTimer-${VERSION}-arm64.dmg">${label('Free download for Mac')}</a>
+      <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=${key}">itch.io</a>
       <a href="https://kotagimna.gumroad.com/l/protimer">Gumroad</a>
     </div>
-    <p>${label('Use a personal GitHub account for GitHub Sponsors. Your download invitation may take time to arrive.')}</p>
+    <p>${label('Free for Windows and Mac. No payment, account or subscription.')}</p>
+    <p>${label('Showing slides too?')} <a href="https://srdjankotarlic.github.io/stagedeck/?utm_source=protimer&amp;utm_medium=referral&amp;utm_campaign=stagedeck&amp;utm_content=${key}">StageDeck</a> · <a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/?utm_source=protimer&amp;utm_medium=referral&amp;utm_campaign=pptbridge&amp;utm_content=${key}">PPTBridge SK</a></p>
   </aside>
   ${OFFER_END}`;
   return injectBetween(html, OFFER_START, OFFER_END, body);

@@ -14,9 +14,11 @@ Built for conference operators, church media teams, theatre and event crews, web
 
 Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included · No subscription · No watermark · Source code under the MIT License
 
-1. **[GitHub Sponsors · $1 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198)** — use your personal GitHub account. Your download invitation may take some time to arrive.
-2. **[itch.io · Instant download](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=readme)** — get your files as soon as payment is confirmed. No GitHub account or invitation needed.
-3. [Gumroad](https://kotagimna.gumroad.com/l/protimer) — another option if neither checkout works for you.
+## Free download
+
+**[Windows · Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe)** · **[Mac · DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg)** · [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-portable.exe)
+
+No payment or account needed. Also on [itch.io](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=readme) and [Gumroad](https://kotagimna.gumroad.com/l/protimer).
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/watch/"><img src="docs/live-panel.jpg" width="620" alt="Watch the 54-second ProTimer walkthrough · Run a panel, add time and send a speaker cue"><br><strong>▶ Watch the 54-second ProTimer walkthrough · Run a panel, add time and send a speaker cue</strong></a></p>
 
@@ -68,41 +70,44 @@ Windows 10/11 x64 · Apple Silicon Mac · Stream Deck XL integration included ·
 
 I started ProTimer as an open-source side project and offered the installers as free downloads. As more people started using it, keeping it running well took more of my own time. There's testing on Windows and Mac, investigating bug reports, and working out how new features fit into real shows.
 
-I now charge **$1 once for the official installers**. That helps me keep time aside for maintenance, testing and development. Thanks to everyone who tried the early versions, reported bugs or sent ideas. The source in this repository remains available under the [MIT License](LICENSE).
+**The Windows and Mac installers are free again.** I want more crews to try ProTimer at their own shows and tell me what to improve. Thanks to everyone who bought it, tried the early versions, reported bugs or sent ideas. If ProTimer helps you, please [share your feedback](https://github.com/srdjankotarlic/protimer/discussions) or star this repository. The source remains available under the [MIT License](LICENSE).
 
 ## Download and install
 
-One payment covers Windows and Mac. Choose one option. If you already paid, use your original purchase link or invitation.
-
-1. **[GitHub Sponsors](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198)** — wait for the invitation and accept it with the personal account you used to pay. Then [open your downloads](https://github.com/protimer-downloads/protimer-installers/releases/latest).
-2. **[itch.io · Instant download](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=install)** — download on the confirmation page immediately after payment or use the link in your receipt.
-3. [Gumroad](https://kotagimna.gumroad.com/l/protimer) — if you use this alternative, keep the download link in your receipt.
+1. **GitHub:** [Windows Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe) or [Mac DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg). All files are on the [latest release](https://github.com/srdjankotarlic/protimer/releases/latest).
+2. **[itch.io](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=install)**
+3. [Gumroad](https://kotagimna.gumroad.com/l/protimer)
 
 Choose the Windows Setup `.exe` or the Apple Silicon Mac `.dmg`.
 
-**Already bought through GitHub Sponsors?** Sign in with the personal GitHub account you used to pay. Accept the original invitation, then open [ProTimer downloads](https://github.com/protimer-downloads/protimer-installers) or [downloads for earlier purchases](https://github.com/protimer-downloads/installers). If you get a 404, check the [access instructions](https://srdjankotarlic.github.io/protimer/#previous-purchase).
+**Already paid?** Your earlier purchase links still work, and you can use the free downloads above. For GitHub Sponsors, sign in with the personal GitHub account you used to pay. Accept the original invitation, then open [ProTimer downloads](https://github.com/protimer-downloads/protimer-installers) or [downloads for earlier purchases](https://github.com/protimer-downloads/installers). If you get a 404, check the [access instructions](https://srdjankotarlic.github.io/protimer/#previous-purchase).
 
-**Already running ProTimer?** Download the installer from the store you used. Run Windows Setup in the existing installation folder or replace the Mac app from the DMG.
+**Already running ProTimer?** In version 2.7 or newer, choose **Check for updates** in Control. With an older version, run the new Windows Setup in the existing installation folder or replace the Mac app from the DMG.
 
 > **Download one recommended installer for your computer.** GitHub's automatic `Source code` ZIP and TAR.GZ files are for developers and will not install ProTimer.
 
 | Your computer | Official installer options | Install |
 |---|---|---|
-| Apple Silicon Mac (M1 or newer) | **[macOS DMG](https://srdjankotarlic.github.io/protimer/#mac)** | Open the DMG and drag **ProTimer** to Applications. |
-| Windows 10/11 x64 | **[Windows Setup](https://srdjankotarlic.github.io/protimer/#windows)** | Run Setup and follow the installer. |
+| Apple Silicon Mac (M1 or newer) | **[macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg)** | Open the DMG and drag **ProTimer** to Applications. |
+| Windows 10/11 x64 | **[Windows Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe)** | Run Setup and follow the installer. |
 
 Both installers include the native Elgato plugin and an editable **XL Full 32 profile**. Install from **Control → Stream Deck** with Elgato Stream Deck 7.6 or newer. [Stream Deck setup](docs/STREAM-DECK.md).
 
-Compare the checksum for the installer you downloaded with the matching entry in the included SHA256SUMS.txt. [ProTimer 2.8.2 installation and verification](https://srdjankotarlic.github.io/protimer/#verify).
+Compare the checksum for the installer you downloaded with the matching entry in [SHA256SUMS.txt](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-SHA256SUMS.txt). [ProTimer 2.8.2 installation and verification](https://srdjankotarlic.github.io/protimer/#verify).
 
 <details>
 <summary><strong>First-launch security warning</strong></summary>
 
 The current downloads are not Apple-notarized or Windows Authenticode-signed.
 
-Use your original itch.io or Gumroad receipt, or your GitHub Sponsors invitation. Check the file and its checksum before running it. If you are unsure about a warning, [contact support](SUPPORT.md).
+Download ProTimer only from the links above. Check the file and its checksum before running it. If you are unsure about a warning, [contact support](SUPPORT.md).
 
 </details>
+
+## Showing slides too?
+
+- **[StageDeck](https://srdjankotarlic.github.io/stagedeck/?utm_source=protimer&utm_medium=referral&utm_campaign=stagedeck&utm_content=readme)** cues PowerPoint and PDF presentations and gives the speaker a separate view. Free for up to three presentations per event.
+- **[PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/?utm_source=protimer&utm_medium=referral&utm_campaign=pptbridge&utm_content=readme)** puts PowerPoint and PDF slides in OBS while speaker notes stay on another screen.
 
 ## New in ProTimer 2.8.2
 
@@ -133,7 +138,7 @@ Use your original itch.io or Gumroad receipt, or your GitHub Sponsors invitation
 
 ### Stream Deck setup on another computer
 
-Install the same recommended ProTimer download, then **Control → Stream Deck → Install plugin & connect**. Confirm Elgato's installation, wait for connection, select XL and **Activate ProTimer profile**. The plugin/profile comes with ProTimer; no development tools are needed. For the separate Stream Deck plugin file, open [your original downloads](https://srdjankotarlic.github.io/protimer/#previous-purchase). [English guide](docs/STREAM-DECK.md) · [Srpski](docs/STREAM-DECK.sr.md).
+Install the same recommended ProTimer download, then **Control → Stream Deck → Install plugin & connect**. Confirm Elgato's installation, wait for connection, select XL and **Activate ProTimer profile**. The plugin/profile comes with ProTimer; no development tools are needed. A separate [Stream Deck plugin file](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/com.srdjankotarlic.protimer.streamDeckPlugin) is also available. [English guide](docs/STREAM-DECK.md) · [Srpski](docs/STREAM-DECK.sr.md).
 
 Customized layouts and existing settings are preserved. Only untouched starter layouts receive the new T1 LIVE row automatically. To opt in on a customized board, use **Edit layout → Restore defaults → Apply**, or configure individual keys deliberately.
 
@@ -327,7 +332,7 @@ Yes. Type a message such as "5 minutes left" or "Wrap up" in Control or on the p
 Windows 10/11 x64 and Apple Silicon Macs (M1 or newer). Any phone, tablet or computer on the same network can open the view-only timer, backstage schedule or remote control in a browser.
 
 ### Is ProTimer free?
-The source code is free and open under the MIT License, so developers can build it themselves. The ready-to-install Windows and Mac installers cost $1 once, with no subscription and no watermark.
+Yes. The Windows and Mac installers are free, with no account, subscription or watermark. The source code is open under the MIT License.
 
 ---
 

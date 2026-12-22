@@ -94,10 +94,10 @@ if (!redirectPage.includes('location.replace("../" + location.search') ||
     !downloadPage.includes('id="previous-purchase"')) {
   fail('old download URL must lead to the current installers, checkout and purchase recovery');
 }
-if (!downloadPage.includes('sponsorships?tier_id=692198') || !downloadPage.includes('$1 once') ||
-    !downloadPage.includes('personal GitHub account') || !downloadPage.includes('MIT source code') ||
+if (!downloadPage.includes('"price": "0"') || !downloadPage.includes(`/releases/download/v${version}/ProTimer-Setup-${version}.exe`) ||
+    !downloadPage.includes(`/releases/download/v${version}/ProTimer-${version}-arm64.dmg`) || !downloadPage.includes('MIT source code') ||
     !downloadPage.includes('protimer-downloads/protimer-installers')) {
-  fail('installer download page must explain the exact one-time tier, account requirement and MIT source');
+  fail('installer download page must offer the free direct downloads, MIT source and help for earlier buyers');
 }
 
 const proTimerReleaseDownloads =

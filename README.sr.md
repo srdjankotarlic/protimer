@@ -8,9 +8,11 @@
 
 Windows 10/11 x64 · Mac sa Apple Silicon čipom · Uključena integracija za Stream Deck XL · Bez pretplate i vodenog žiga
 
-1. **[GitHub Sponsors · 1 USD jednokratno](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198)** — koristi lični GitHub nalog. Pozivnica za preuzimanje može da kasni.
-2. **[itch.io · Preuzmi odmah](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=readme_sr)** — preuzimanje je dostupno čim uplata bude potvrđena, bez čekanja pozivnice.
-3. [Gumroad](https://kotagimna.gumroad.com/l/protimer) — ako ti prve dve opcije ne odgovaraju.
+## Besplatno preuzimanje
+
+**[Windows · Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe)** · **[Mac · DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg)** · [Windows portable](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-portable.exe)
+
+Bez plaćanja i naloga. Dostupno i na [itch.io](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=readme_sr) i [Gumroad](https://kotagimna.gumroad.com/l/protimer).
 
 <p align="center"><a href="https://srdjankotarlic.github.io/protimer/watch/"><img src="docs/live-panel.jpg" width="620" alt="Pogledaj ProTimer za 54 sekunde · Vođenje panela, dodavanje vremena i poruke govorniku"><br><strong>▶ Pogledaj ProTimer za 54 sekunde · Vođenje panela, dodavanje vremena i poruke govorniku</strong></a></p>
 
@@ -31,36 +33,37 @@ Windows 10/11 x64 · Mac sa Apple Silicon čipom · Uključena integracija za St
 - **Reaguj dok program ide.** Prati rundown, dodaj govorniku vreme i pripremi sledeće odbrojavanje dok trenutno još radi.
 - **Poveži ga sa opremom koju koristiš.** Prikaži odbrojavanje na monitoru za govornika ili preko OBS-a i upravljaj njime sa Stream Deck XL-a.
 
-## Zašto sam uveo naplatu
+## Zašto je ProTimer besplatan
 
-ProTimer sam započeo kao projekat otvorenog koda u slobodno vreme. U početku su instaleri bili besplatni. Kako je više ljudi počelo da koristi program, sve više svog vremena ulažem u testiranje na Windowsu i Macu, proveru prijavljenih grešaka i razvoj funkcija koje pomažu na događajima uživo.
-
-Zato zvanične instalere sada nudim za **1 USD jednokratno**. Ta uplata mi pomaže da nastavim da održavam, testiram i razvijam ProTimer. Hvala svima koji su ga probali, prijavili grešku ili poslali predlog. Izvorni kod u ovom repozitorijumu dostupan je pod [MIT licencom](LICENSE).
+ProTimer sam započeo kao projekat otvorenog koda u slobodno vreme. **Instaleri za Windows i Mac su ponovo besplatni.** Želim da ga više ekipa isproba na svojim događajima i kaže mi šta da popravim. Hvala svima koji su ga kupili, probali, prijavili grešku ili poslali predlog. Ako ti pomaže, [podeli utisak](https://github.com/srdjankotarlic/protimer/discussions) ili dodaj zvezdicu ovom repozitorijumu. Izvorni kod je dostupan pod [MIT licencom](LICENSE).
 
 ## Preuzimanje
 
-Jedna uplata pokriva Windows i Mac. Izaberi samo jednu opciju. Ako si već platio, nema potrebe za novom kupovinom.
-
-1. **[GitHub Sponsors](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198)** — sačekaj pozivnicu i prihvati je sa naloga kojim si platio. Zatim [otvori preuzimanja](https://github.com/protimer-downloads/protimer-installers/releases/latest).
-2. **[itch.io · Preuzmi odmah](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=install_sr)** — otvori stranicu za preuzimanje posle potvrde uplate ili koristi link iz potvrde o kupovini.
-3. [Gumroad](https://kotagimna.gumroad.com/l/protimer) — ako ti prve dve opcije ne odgovaraju, link za preuzimanje dobićeš u potvrdi o kupovini.
+1. **GitHub:** [Windows Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe) ili [Mac DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg). Svi fajlovi su u [najnovijem izdanju](https://github.com/srdjankotarlic/protimer/releases/latest).
+2. **[itch.io](https://srdjankotarlic.itch.io/protimer?utm_source=github&utm_medium=referral&utm_campaign=protimer&utm_content=install_sr)**
+3. [Gumroad](https://kotagimna.gumroad.com/l/protimer)
 
 **Ranija kupovina preko GitHub Sponsors** zahteva originalnu pozivnicu na GitHub nalogu sa kojeg si platio. [ProTimer instaleri](https://github.com/protimer-downloads/protimer-installers) i [ranije kupovine](https://github.com/protimer-downloads/installers) ostaju dostupni preko te pozivnice.
 
-**Ako već imaš ProTimer**, otvori svoj postojeći link za preuzimanje. Na Windowsu pokreni Setup u postojećem folderu, a na Macu zameni aplikaciju iz DMG-a.
+**Ako već imaš ProTimer 2.7 ili noviji**, izaberi **Proveri ažuriranje** u Kontroli. Za stariju verziju, na Windowsu pokreni Setup u postojećem folderu, a na Macu zameni aplikaciju iz DMG-a.
 
 Izaberi samo jedan instalacioni fajl. GitHubovi automatski **Source code** ZIP i TAR.GZ fajlovi nisu aplikacija.
 
 | Računar | Preporučeni fajl |
 |---|---|
-| Apple Silicon Mac (M1 ili noviji) | **[macOS DMG](https://srdjankotarlic.github.io/protimer/#mac)** |
-| Windows 10/11 x64 | **[Windows Setup](https://srdjankotarlic.github.io/protimer/#windows)** |
+| Apple Silicon Mac (M1 ili noviji) | **[macOS DMG](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-arm64.dmg)** |
+| Windows 10/11 x64 | **[Windows Setup](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-Setup-2.8.2.exe)** |
 
 Oba instalera uključuju Elgato plugin i izmenljiv **XL Full 32 profil**. Instalacija se pokreće iz **Kontrola → Stream Deck** uz Elgato Stream Deck 7.6 ili noviji. [Uputstvo](docs/STREAM-DECK.sr.md).
 
-Uporedi kontrolni zbir instalera sa odgovarajućim zapisom u priloženom fajlu SHA256SUMS.txt. [Instalacija i provera za ProTimer 2.8.2](https://srdjankotarlic.github.io/protimer/#verify).
+Uporedi kontrolni zbir instalera sa odgovarajućim zapisom u fajlu [SHA256SUMS.txt](https://github.com/srdjankotarlic/protimer/releases/download/v2.8.2/ProTimer-2.8.2-SHA256SUMS.txt). [Instalacija i provera za ProTimer 2.8.2](https://srdjankotarlic.github.io/protimer/#verify).
 
-> Aplikacija još nije digitalno potpisana. Koristi originalni link iz potvrde kupovine ili GitHub pozivnicu. Ako nisi siguran šta znači upozorenje, [javi se podršci](SUPPORT.md).
+> Aplikacija još nije digitalno potpisana. Preuzimaj ProTimer samo sa linkova iznad. Ako nisi siguran šta znači upozorenje, [javi se podršci](SUPPORT.md).
+
+## Puštaš i prezentacije?
+
+- **[StageDeck](https://srdjankotarlic.github.io/stagedeck/?utm_source=protimer&utm_medium=referral&utm_campaign=stagedeck&utm_content=readme_sr)** pušta PowerPoint i PDF prezentacije i govorniku daje poseban prikaz. Besplatan je za najviše tri prezentacije po događaju.
+- **[PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/?utm_source=protimer&utm_medium=referral&utm_campaign=pptbridge&utm_content=readme_sr)** prikazuje PowerPoint i PDF slajdove u OBS-u, a beleške govornika ostaju na drugom ekranu.
 
 ## Novo u verziji 2.8.2
 

@@ -5,9 +5,9 @@
 - [Download the latest version](https://srdjankotarlic.github.io/protimer/#download)
 - [Start in 60 seconds](README.md#quick-start-60-seconds)
 - [Open the full operator guide](README.md#how-to-use)
-- [Read the latest release notes](docs/RELEASE-NOTES-2.5.1.md)
+- [Read the latest release notes](docs/RELEASE-NOTES-2.8.2.md)
 
-ProTimer is an open-source project with community support. Use the official download page for current installer pricing and access.
+ProTimer is an open-source project with community support. The Windows and Mac installers are free on the official download page.
 
 ## Ask for help or report a bug
 
