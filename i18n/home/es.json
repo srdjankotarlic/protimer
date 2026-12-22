@@ -205,12 +205,14 @@
   "f32d5a3b17": "Soporte",
   "1268d8430d": "Licencia MIT",
   "873bb4d32d": "ProTimer: temporizador de escenario para producciones en vivo, OBS y eventos en vivo. © 2026",
-  "e6fc80392c": "<a href=\"{{0}}\">Rebajas de invierno de itch.io · Ahorra un 30 % hasta el 5 de enero de 2027. Descarga inmediata tras el pago.</a>",
   "37a28f0987": "Una sola compra incluye los dos instaladores y el plugin para Stream Deck XL. Usa tu cuenta personal de GitHub para pagar con GitHub Sponsors. La invitación para descargar los archivos puede tardar en llegar.",
   "699d1fe466": "<strong>Gumroad</strong> — Usa el enlace de descarga del recibo.",
   "8e2e125983": "<strong>1 USD jednokratno</strong> za ProTimer. Za <a href=\"{{0}}\">GitHub Sponsors</a> koristi lični GitHub nalog. Pozivnica za preuzimanje može da kasni. Preko <a href=\"{{1}}\">itch.io</a> možeš da preuzmeš instalere odmah nakon potvrde uplate, bez GitHub naloga. Ako kupiš preko platforme <a href=\"{{2}}\">Gumroad</a>, link za preuzimanje je u potvrdi o kupovini.",
   "de2115b44b": "GitHub Sponsors · pago único de {{0}}",
   "e4444c1911": "itch.io · Descarga inmediata tras el pago",
   "5e0e084d9f": "Gumroad",
-  "ee31e3261b": "Usa tu cuenta personal de GitHub para pagar con GitHub Sponsors. La invitación para descargar los archivos puede tardar en llegar."
+  "ee31e3261b": "Usa tu cuenta personal de GitHub para pagar con GitHub Sponsors. La invitación para descargar los archivos puede tardar en llegar.",
+  "baf38db538": "<a href=\"{{0}}\">Rebajas de invierno en itch.io · {{1}} hasta el 5 de enero de 2027 a las 18:00 UTC. Descarga inmediata tras el pago.</a>",
+  "e720f03d3f": "<a href=\"{{0}}\" lang=\"en\">Stage check (English PDF)</a> · <a href=\"{{1}}\" lang=\"de\">Bühnencheck (Deutsch PDF)</a>",
+  "2ae08e8e65": "¿Buscas el complemento de PowerPoint? <a href=\"{{0}}\">PPTBridge SK para OBS</a>"
 }

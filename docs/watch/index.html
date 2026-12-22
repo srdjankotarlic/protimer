@@ -4,6 +4,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Run a live panel with ProTimer · 54-second walkthrough</title>
 <meta name="description" content="See the operator controls and the speaker display. Run a panel, time two speakers, add a minute and send a silent cue.">
+<link rel="canonical" href="https://srdjankotarlic.github.io/protimer/watch/">
+<meta property="og:url" content="https://srdjankotarlic.github.io/protimer/watch/">
+<meta property="og:type" content="video.other">
+<meta property="og:title" content="Run a live panel with ProTimer · 54-second walkthrough">
+<script defer src="../checkout.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Run a live panel with ProTimer",
+  "description": "See the operator controls and the speaker display. Run a panel, time two speakers, add a minute and send a silent cue.",
+  "thumbnailUrl": "https://srdjankotarlic.github.io/protimer/live-panel.jpg",
+  "contentUrl": "https://srdjankotarlic.github.io/protimer/live-panel.mp4",
+  "uploadDate": "2026-12-13T18:43:20+01:00",
+  "duration": "PT54S"
+}
+</script>
 <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/live-panel.jpg">
 <link rel="icon" href="../favicon.png">
 <style>
@@ -12,6 +29,7 @@
 <header><a href="../">← ProTimer</a><a class="cta" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198">GitHub Sponsors · $1 once</a>
 <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=watch_index_1">itch.io · Instant download after payment</a>
 <a href="https://kotagimna.gumroad.com/l/protimer">Gumroad</a></header>
+<p>GitHub download invitations can take time. For immediate access after payment, use itch.io.</p>
 <h1>Run a live panel in ProTimer</h1>
 <p>Follow the operator from the opening countdown to the break. Select a chapter to see the controls in action.</p>
 <main>
@@ -29,7 +47,7 @@ const buttons=chapters.map(([sec,name])=>{
  document.querySelector('nav').append(b)
  return b
 })
-function update(){buttons.forEach((b,i)=>b.setAttribute('aria-current',String(player.currentTime>=chapters[i][0]&&player.currentTime<(chapters[i+1]?.[0]??50))))}
+function update(){buttons.forEach((b,i)=>b.setAttribute('aria-current',String(player.currentTime>=chapters[i][0]&&player.currentTime<(chapters[i+1]?.[0]??54))))}
 player.addEventListener('timeupdate',update)
 update()
 </script>

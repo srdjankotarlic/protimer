@@ -53,14 +53,14 @@ Izaberi samo jedan instalacioni fajl. GitHubovi automatski **Source code** ZIP i
 
 | Računar | Preporučeni fajl |
 |---|---|
-| Apple Silicon Mac (M1 ili noviji) | **[Preuzmi macOS DMG](https://srdjankotarlic.github.io/protimer/#download)** |
-| Windows 10/11 x64 | **[Preuzmi Windows Setup](https://srdjankotarlic.github.io/protimer/#download)** |
+| Apple Silicon Mac (M1 ili noviji) | **[macOS DMG](https://srdjankotarlic.github.io/protimer/#mac)** |
+| Windows 10/11 x64 | **[Windows Setup](https://srdjankotarlic.github.io/protimer/#windows)** |
 
 Oba instalera uključuju Elgato plugin i izmenljiv **XL Full 32 profil**. Instalacija se pokreće iz **Kontrola → Stream Deck** uz Elgato Stream Deck 7.6 ili noviji. [Uputstvo](docs/STREAM-DECK.sr.md).
 
-Svaki instalacioni fajl možeš da proveriš pomoću [ProTimer 2.8.2 SHA-256 checksum liste](https://srdjankotarlic.github.io/protimer/#download).
+Uporedi kontrolni zbir instalera sa odgovarajućim zapisom u priloženom fajlu SHA256SUMS.txt. [Instalacija i provera za ProTimer 2.8.2](https://srdjankotarlic.github.io/protimer/#verify).
 
-> Aplikacija još nije digitalno potpisana. Na Windowsu izaberi **More info → Run anyway** samo za fajl preuzet sa ovog repozitorijuma. Na macOS-u, ako je blokirana, otvori **System Settings → Privacy & Security → Open Anyway**.
+> Aplikacija još nije digitalno potpisana. Koristi originalni link iz potvrde kupovine ili GitHub pozivnicu. Ako nisi siguran šta znači upozorenje, [javi se podršci](SUPPORT.md).
 
 ## Novo u verziji 2.8.2
 
@@ -85,7 +85,7 @@ Svaki instalacioni fajl možeš da proveriš pomoću [ProTimer 2.8.2 SHA-256 che
 - **LIVE T1 / T1+T2 / T2 i BLACK ON/OFF:** stvarno slanje na ekran i vraćanje slike, bez resetovanja tajmera.
 - **Opcije za oba tajmera:** uključi/isključi treptanje crvenog, prirodno zvonce na nuli i minus posle nule. Dodata je i provera veličine izlaza i odsecanja cifara.
 
-Prilagođeni i sačuvani rasporedi ostaju. Samo netaknut početni raspored automatski dobija novi LIVE red. Na drugom računaru instaliraj istu 2.8.2 verziju i otvori instalaciju plugina iz Kontrole. [Plugin zasebno](https://srdjankotarlic.github.io/protimer/#download).
+Prilagođeni i sačuvani rasporedi ostaju. Samo netaknut početni raspored automatski dobija novi LIVE red. Na drugom računaru instaliraj istu 2.8.2 verziju i otvori instalaciju plugina iz Kontrole. Zaseban fajl za Stream Deck potraži među [svojim preuzimanjima](https://srdjankotarlic.github.io/protimer/#previous-purchase).
 
 ### Zadržano iz verzije 2.4.1
 

@@ -79,7 +79,7 @@ footer a { color: var(--dim); }
 
 @media (max-width: 680px) {
   body { font-size: 16px; }
-  .site-header nav a:not(:last-child) { display: none; }
+  .site-header nav > a:not(:last-child) { display: none; }
   main { padding-top: 38px; }
   h1 { font-size: 32px; overflow-wrap: anywhere; }
   .lede { font-size: 18px; }

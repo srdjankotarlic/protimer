@@ -80,28 +80,27 @@ One payment covers Windows and Mac. Choose one option. If you already paid, use 
 
 Choose the Windows Setup `.exe` or the Apple Silicon Mac `.dmg`.
 
-**Already bought through GitHub Sponsors?** Sign in with the personal GitHub account you used to pay. Accept the original invitation, then open [ProTimer downloads](https://github.com/protimer-downloads/protimer-installers) or [downloads for earlier purchases](https://github.com/protimer-downloads/installers). If you get a 404, check the [access instructions](https://srdjankotarlic.github.io/protimer/#download).
+**Already bought through GitHub Sponsors?** Sign in with the personal GitHub account you used to pay. Accept the original invitation, then open [ProTimer downloads](https://github.com/protimer-downloads/protimer-installers) or [downloads for earlier purchases](https://github.com/protimer-downloads/installers). If you get a 404, check the [access instructions](https://srdjankotarlic.github.io/protimer/#previous-purchase).
 
 **Already running ProTimer?** Download the installer from the store you used. Run Windows Setup in the existing installation folder or replace the Mac app from the DMG.
 
 > **Download one recommended installer for your computer.** GitHub's automatic `Source code` ZIP and TAR.GZ files are for developers and will not install ProTimer.
 
-| Your computer | GitHub download | Install |
+| Your computer | Official installer options | Install |
 |---|---|---|
-| Apple Silicon Mac (M1 or newer) | **[Download the macOS DMG](https://srdjankotarlic.github.io/protimer/#download)** | Open the DMG and drag **ProTimer** to Applications. |
-| Windows 10/11 x64 | **[Download the Windows installer](https://srdjankotarlic.github.io/protimer/#download)** | Run Setup and follow the installer. |
+| Apple Silicon Mac (M1 or newer) | **[macOS DMG](https://srdjankotarlic.github.io/protimer/#mac)** | Open the DMG and drag **ProTimer** to Applications. |
+| Windows 10/11 x64 | **[Windows Setup](https://srdjankotarlic.github.io/protimer/#windows)** | Run Setup and follow the installer. |
 
 Both installers include the native Elgato plugin and an editable **XL Full 32 profile**. Install from **Control → Stream Deck** with Elgato Stream Deck 7.6 or newer. [Stream Deck setup](docs/STREAM-DECK.md).
 
-The installers are unchanged files from the verified v2.8.2 build. You can verify a download with the [ProTimer 2.8.2 SHA-256 checksums](https://srdjankotarlic.github.io/protimer/#download).
+Compare the checksum for the installer you downloaded with the matching entry in the included SHA256SUMS.txt. [ProTimer 2.8.2 installation and verification](https://srdjankotarlic.github.io/protimer/#verify).
 
 <details>
 <summary><strong>First-launch security warning</strong></summary>
 
 The current downloads are not Apple-notarized or Windows Authenticode-signed.
 
-- On macOS, confirm the DMG came from this repository. If Gatekeeper blocks the app, use **System Settings -> Privacy & Security -> Open Anyway**.
-- On Windows, SmartScreen may show **Unknown publisher**. Continue only for the installer downloaded from this repository.
+Use your original itch.io or Gumroad receipt, or your GitHub Sponsors invitation. Check the file and its checksum before running it. If you are unsure about a warning, [contact support](SUPPORT.md).
 
 </details>
 
@@ -134,7 +133,7 @@ The current downloads are not Apple-notarized or Windows Authenticode-signed.
 
 ### Stream Deck setup on another computer
 
-Install the same recommended ProTimer download, then **Control → Stream Deck → Install plugin & connect**. Confirm Elgato's installation, wait for connection, select XL and **Activate ProTimer profile**. The plugin/profile comes with ProTimer; no development tools are needed. For plugin-only installation use the [native Stream Deck package](https://srdjankotarlic.github.io/protimer/#download). [English guide](docs/STREAM-DECK.md) · [Srpski](docs/STREAM-DECK.sr.md).
+Install the same recommended ProTimer download, then **Control → Stream Deck → Install plugin & connect**. Confirm Elgato's installation, wait for connection, select XL and **Activate ProTimer profile**. The plugin/profile comes with ProTimer; no development tools are needed. For the separate Stream Deck plugin file, open [your original downloads](https://srdjankotarlic.github.io/protimer/#previous-purchase). [English guide](docs/STREAM-DECK.md) · [Srpski](docs/STREAM-DECK.sr.md).
 
 Customized layouts and existing settings are preserved. Only untouched starter layouts receive the new T1 LIVE row automatically. To opt in on a customized board, use **Edit layout → Restore defaults → Apply**, or configure individual keys deliberately.
 

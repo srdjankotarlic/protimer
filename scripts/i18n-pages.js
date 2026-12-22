@@ -54,6 +54,8 @@ const ST_START = '<!-- i18n:style -->';
 const ST_END = '<!-- /i18n:style -->';
 const HL_START = '<!-- i18n:hreflang -->';
 const HL_END = '<!-- /i18n:hreflang -->';
+const OFFER_START = '<!-- i18n:offer -->';
+const OFFER_END = '<!-- /i18n:offer -->';
 const SM_START = '<!-- i18n:sitemap -->';
 const SM_END = '<!-- /i18n:sitemap -->';
 
@@ -291,8 +293,41 @@ function injectBetween(html, start, end, content, insertFn) {
   return insertFn(html, content);
 }
 
+// Reuse the localized purchase terms from the product page. Links and the demo
+// render in static HTML, including for readers with JavaScript disabled.
+function guideOffer(html, file, lang) {
+  if (!html.includes(OFFER_START)) return html;
+  const strings = JSON.parse(read(`i18n/home/${lang}.json`));
+  const label = (english) => {
+    const text = strings[hash(english)];
+    if (!text) fail(`Missing guide offer text in ${lang}: ${english}`);
+    return esc(text);
+  };
+  const base = path.posix.relative(path.posix.dirname(file), 'docs');
+  const key = file.replace(/^docs\//, '').replace(/\.html$/, '').replaceAll('/', '_');
+  const body = `${OFFER_START}
+  <aside class="guide-offer">
+    <details id="demo">
+      <summary>ProTimer · ${label('See how it works')} (0:12)</summary>
+      <video controls muted playsinline preload="none" width="1280" height="720"
+        poster="${base}/screenshot-output.png" src="${base}/demo.mp4"
+        aria-label="${label('A 12-second product demo showing the ProTimer audience countdown, warning colors and NOW / NEXT information.')}"></video>
+    </details>
+    <p class="platforms">ProTimer · Windows x64 · Apple Silicon Mac</p>
+    <div class="routes">
+      <a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198">${label('GitHub Sponsors · {{0}} once').replace('{{0}}', '$1')}</a>
+      <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=${key}">${label('itch.io · Instant download after payment')}</a>
+      <a href="https://kotagimna.gumroad.com/l/protimer">Gumroad</a>
+    </div>
+    <p>${label('Use a personal GitHub account for GitHub Sponsors. Your download invitation may take time to arrive.')}</p>
+  </aside>
+  ${OFFER_END}`;
+  return injectBetween(html, OFFER_START, OFFER_END, body);
+}
+
 // Adds hreflang, switcher and its style to a page (English or translated).
 function decorate(html, group, lang, file) {
+  html = guideOffer(html, file, lang);
   // hreflang
   html = html.replace(/[ \t]*<link rel="alternate" hreflang="[^"]*" href="[^"]*"\s*\/?>\n?/g, (line) =>
     html.includes(HL_START) ? line : '');
@@ -326,6 +361,7 @@ function decorate(html, group, lang, file) {
 
 // The English page carries generated blocks; translations start without them.
 function stripGenerated(html) {
+  if (html.includes(OFFER_START)) html = injectBetween(html, OFFER_START, OFFER_END, OFFER_START + OFFER_END);
   for (const [a, b] of [[HL_START, HL_END], [SW_START, SW_END], [ST_START, ST_END]]) {
     html = html.replace(new RegExp(`[ \\t]*${a}[\\s\\S]*?${b}\\n?`), '');
   }
@@ -348,7 +384,16 @@ function translatePage(group, lang, translations) {
   // JSON-LD first (ranges), then HTML units; replace from the end.
   const edits = [];
   for (const block of collectJsonLd(html)) {
-    const out = JSON.stringify(block.json, (k, v) => (v && v.__unit ? restore(tr(v.__unit), v.__unit.values) : v), 2);
+    const out = JSON.stringify(block.json, (k, v) => {
+      if (v && v.__unit) return restore(tr(v.__unit), v.__unit.values);
+      if (group.id !== 'kyron-studio' && typeof v === 'string' && ['url', '@id', 'item', 'downloadUrl'].includes(k)) {
+        const [page] = v.split('#');
+        if (page === group.url || page === config.groups.find(g => g.id === 'home').url) {
+          return langUrl(page, lang) + v.slice(page.length);
+        }
+      }
+      return v;
+    }, 2);
     const inLang = out.replace(/"inLanguage": "en"/g, `"inLanguage": "${LANGS[lang].hreflang}"`);
     edits.push({ start: block.start, end: block.end, text: `\n${inLang}\n` });
   }
@@ -433,7 +478,7 @@ function buildSitemap(sitemap) {
       if (re.test(xml)) {
         xml = xml.replace(re, (_, body) => `${body}\n${alternates(g, '    ')}\n  </url>`);
       } else {
-        extra.push(`  <url>\n    <loc>${loc}</loc>\n    <lastmod>${config.lastmod}</lastmod>\n${alternates(g, '    ')}\n  </url>`);
+        extra.push(`  <url>\n    <loc>${loc}</loc>\n    <lastmod>${g.lastmod || config.lastmod}</lastmod>\n${alternates(g, '    ')}\n  </url>`);
       }
     }
   }
@@ -471,6 +516,7 @@ function outputs() {
       files.set(file, translatePage(group, lang, translations));
     }
   }
+  for (const file of config.englishGuides) files.set(file, guideOffer(read(file), file, 'en'));
   for (const sitemap of new Set(config.groups.map((g) => g.sitemap || config.sitemap))) {
     files.set(sitemap, buildSitemap(sitemap));
   }

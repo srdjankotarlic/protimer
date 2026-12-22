@@ -34,6 +34,8 @@
     @media (max-width: 500px) { .demo label { display: block; margin-right: 0; } }
     @media (forced-colors: active) { .demo input { position: static; opacity: 1; } }
   </style>
+<link rel="stylesheet" href="../guide-offer.css">
+<script defer src="../checkout.js"></script>
 </head>
 <body>
 <header class="site-header"><div class="wrap">
@@ -44,6 +46,23 @@
   <div class="eyebrow">ProTimer · OBS Browser Source</div>
   <h1>Hide the countdown in OBS and keep the camera visible</h1>
   <p class="lede">The host is back on camera, but the speaker still needs the clock. Click the eye beside the timer in the OBS Sources list. Click it again to bring the countdown back.</p>
+  <!-- i18n:offer -->
+  <aside class="guide-offer">
+    <details id="demo">
+      <summary>ProTimer · See how it works (0:12)</summary>
+      <video controls muted playsinline preload="none" width="1280" height="720"
+        poster="../screenshot-output.png" src="../demo.mp4"
+        aria-label="A 12-second product demo showing the ProTimer audience countdown, warning colors and NOW / NEXT information."></video>
+    </details>
+    <p class="platforms">ProTimer · Windows x64 · Apple Silicon Mac</p>
+    <div class="routes">
+      <a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198">GitHub Sponsors · $1 once</a>
+      <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=guides_hide-obs-timer-without-black-screen">itch.io · Instant download after payment</a>
+      <a href="https://kotagimna.gumroad.com/l/protimer">Gumroad</a>
+    </div>
+    <p>Use a personal GitHub account for GitHub Sponsors. Your download invitation may take time to arrive.</p>
+  </aside>
+  <!-- /i18n:offer -->
   <p>This hides that source in the OBS scene while the ProTimer stage display keeps running. If the clock should disappear on the stage display too, use the shared <strong>BLACKOUT</strong> button in ProTimer. Set it up first to avoid a black rectangle over the camera.</p>
 
   <h2>Set up a transparent blackout</h2>

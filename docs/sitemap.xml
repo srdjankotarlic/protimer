@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://srdjankotarlic.github.io/protimer/screenshot-control.png</image:loc>
     </image:image>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/"/>
@@ -43,11 +43,11 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/hide-obs-timer-without-black-screen.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html"/>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html"/>
@@ -77,7 +77,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html"/>
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html"/>
@@ -107,15 +107,15 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/confidence-monitor-software.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/presentation-timer.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/church-countdown-timer.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/obs-lower-thirds.html</loc>
@@ -123,7 +123,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/free-stage-timer/</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://srdjankotarlic.github.io/protimer/screenshot-control.png</image:loc>
       <image:caption>ProTimer stage timer control for live events</image:caption>
@@ -140,7 +140,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/obs-stage-timer/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://srdjankotarlic.github.io/protimer/screenshot-output.png</image:loc>
       <image:caption>ProTimer countdown output for an OBS Browser Source</image:caption>
@@ -157,7 +157,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/companion-stage-timer/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://srdjankotarlic.github.io/protimer/screenshot-backstage.png</image:loc>
       <image:caption>ProTimer Companion and Stream Deck setup guide</image:caption>
@@ -174,7 +174,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/press/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image>
@@ -206,10 +206,17 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/"/>
   </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/watch/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://srdjankotarlic.github.io/protimer/privacy.html</loc>
+  </url>
   <!-- i18n:sitemap -->
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/de/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
@@ -222,7 +229,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/es/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
@@ -235,7 +242,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/fr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
@@ -248,7 +255,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/it/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
@@ -261,7 +268,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/pt-br/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
@@ -274,7 +281,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/ja/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
@@ -287,7 +294,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/ko/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/es/"/>
@@ -398,7 +405,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/free-stage-timer/de/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/es/"/>
@@ -411,7 +418,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/free-stage-timer/es/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/es/"/>
@@ -424,7 +431,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/free-stage-timer/fr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/es/"/>
@@ -437,7 +444,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/free-stage-timer/it/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/es/"/>
@@ -450,7 +457,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/free-stage-timer/pt-br/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/es/"/>
@@ -463,7 +470,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/free-stage-timer/ja/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/es/"/>
@@ -476,7 +483,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/free-stage-timer/ko/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/free-stage-timer/es/"/>
@@ -489,7 +496,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/obs-stage-timer/de/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/es/"/>
@@ -502,7 +509,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/obs-stage-timer/es/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/es/"/>
@@ -515,7 +522,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/obs-stage-timer/fr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/es/"/>
@@ -528,7 +535,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/obs-stage-timer/it/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/es/"/>
@@ -541,7 +548,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/obs-stage-timer/pt-br/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/es/"/>
@@ -554,7 +561,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/obs-stage-timer/ja/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/es/"/>
@@ -567,7 +574,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/obs-stage-timer/ko/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/obs-stage-timer/es/"/>
@@ -580,7 +587,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/companion-stage-timer/de/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/es/"/>
@@ -593,7 +600,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/companion-stage-timer/es/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/es/"/>
@@ -606,7 +613,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/companion-stage-timer/fr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/es/"/>
@@ -619,7 +626,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/companion-stage-timer/it/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/es/"/>
@@ -632,7 +639,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/companion-stage-timer/pt-br/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/es/"/>
@@ -645,7 +652,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/companion-stage-timer/ja/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/es/"/>
@@ -658,7 +665,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/companion-stage-timer/ko/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/companion-stage-timer/es/"/>
@@ -671,7 +678,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/de/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/"/>
@@ -684,7 +691,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/es/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/"/>
@@ -697,7 +704,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/fr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/"/>
@@ -710,7 +717,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/it/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/"/>
@@ -723,7 +730,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/pt-br/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/"/>
@@ -736,7 +743,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/ja/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/"/>
@@ -749,7 +756,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/ko/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/"/>
@@ -762,7 +769,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/de/obs-countdown-timer-phone-remote.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/obs-countdown-timer-phone-remote.html"/>
@@ -775,7 +782,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/es/obs-countdown-timer-phone-remote.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/obs-countdown-timer-phone-remote.html"/>
@@ -788,7 +795,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/fr/obs-countdown-timer-phone-remote.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/obs-countdown-timer-phone-remote.html"/>
@@ -801,7 +808,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/it/obs-countdown-timer-phone-remote.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/obs-countdown-timer-phone-remote.html"/>
@@ -814,7 +821,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/pt-br/obs-countdown-timer-phone-remote.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/obs-countdown-timer-phone-remote.html"/>
@@ -827,7 +834,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/ja/obs-countdown-timer-phone-remote.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/obs-countdown-timer-phone-remote.html"/>
@@ -840,7 +847,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/ko/obs-countdown-timer-phone-remote.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/obs-countdown-timer-phone-remote.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/obs-countdown-timer-phone-remote.html"/>
@@ -853,7 +860,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/de/conference-stage-timer-setup.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/conference-stage-timer-setup.html"/>
@@ -866,7 +873,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/es/conference-stage-timer-setup.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/conference-stage-timer-setup.html"/>
@@ -879,7 +886,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/fr/conference-stage-timer-setup.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/conference-stage-timer-setup.html"/>
@@ -892,7 +899,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/it/conference-stage-timer-setup.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/conference-stage-timer-setup.html"/>
@@ -905,7 +912,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/pt-br/conference-stage-timer-setup.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/conference-stage-timer-setup.html"/>
@@ -918,7 +925,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/ja/conference-stage-timer-setup.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/conference-stage-timer-setup.html"/>
@@ -931,7 +938,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/ko/conference-stage-timer-setup.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/conference-stage-timer-setup.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/conference-stage-timer-setup.html"/>
@@ -944,7 +951,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/de/bitfocus-companion-stage-timer.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/bitfocus-companion-stage-timer.html"/>
@@ -957,7 +964,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/es/bitfocus-companion-stage-timer.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/bitfocus-companion-stage-timer.html"/>
@@ -970,7 +977,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/fr/bitfocus-companion-stage-timer.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/bitfocus-companion-stage-timer.html"/>
@@ -983,7 +990,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/it/bitfocus-companion-stage-timer.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/bitfocus-companion-stage-timer.html"/>
@@ -996,7 +1003,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/pt-br/bitfocus-companion-stage-timer.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/bitfocus-companion-stage-timer.html"/>
@@ -1009,7 +1016,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/ja/bitfocus-companion-stage-timer.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/bitfocus-companion-stage-timer.html"/>
@@ -1022,7 +1029,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/ko/bitfocus-companion-stage-timer.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/bitfocus-companion-stage-timer.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/bitfocus-companion-stage-timer.html"/>
@@ -1035,7 +1042,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/de/warning-colors-overtime-speaker-messages.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/warning-colors-overtime-speaker-messages.html"/>
@@ -1048,7 +1055,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/es/warning-colors-overtime-speaker-messages.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/warning-colors-overtime-speaker-messages.html"/>
@@ -1061,7 +1068,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/fr/warning-colors-overtime-speaker-messages.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/warning-colors-overtime-speaker-messages.html"/>
@@ -1074,7 +1081,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/it/warning-colors-overtime-speaker-messages.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/warning-colors-overtime-speaker-messages.html"/>
@@ -1087,7 +1094,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/pt-br/warning-colors-overtime-speaker-messages.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/warning-colors-overtime-speaker-messages.html"/>
@@ -1100,7 +1107,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/ja/warning-colors-overtime-speaker-messages.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/warning-colors-overtime-speaker-messages.html"/>
@@ -1113,7 +1120,7 @@
   </url>
   <url>
     <loc>https://srdjankotarlic.github.io/protimer/guides/ko/warning-colors-overtime-speaker-messages.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/protimer/guides/de/warning-colors-overtime-speaker-messages.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/protimer/guides/es/warning-colors-overtime-speaker-messages.html"/>

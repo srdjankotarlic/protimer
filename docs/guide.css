@@ -423,7 +423,7 @@ footer p {
 }
 
 @media (max-width: 850px) {
-  .nav-links a:not(.button) {
+  .nav-links > a:not(.button) {
     display: none;
   }
 
