@@ -19,6 +19,8 @@
   <!-- /i18n:hreflang -->
   <link rel="icon" type="image/png" href="../../favicon.png" />
   <link rel="stylesheet" href="../guide.css" />
+<link rel="stylesheet" href="../../guide-offer.css">
+<script defer src="../../checkout.js"></script>
 <!-- i18n:style -->
 <style>
 .i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
@@ -41,6 +43,23 @@
   <div class="eyebrow">Stream Deck e controle do show</div>
   <h1>Importe o pacote do módulo ProTimer no Companion 4</h1>
   <p class="lede">O módulo dedicado do ProTimer dá ao Companion ações nomeadas, status ao vivo, variáveis do timer e presets iniciais. O Generic HTTP continua sendo uma alternativa útil sem instalação.</p>
+  <!-- i18n:offer -->
+  <aside class="guide-offer">
+    <details id="demo">
+      <summary>ProTimer · Veja como funciona (0:12)</summary>
+      <video controls muted playsinline preload="none" width="1280" height="720"
+        poster="../../screenshot-output.png" src="../../demo.mp4"
+        aria-label="Demo de 12 segundos com a contagem regressiva do ProTimer para o público, cores de alerta e informações de AGORA / PRÓXIMO."></video>
+    </details>
+    <p class="platforms">ProTimer · Windows x64 · Apple Silicon Mac</p>
+    <div class="routes">
+      <a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198">GitHub Sponsors · pagamento único de $1</a>
+      <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=guides_pt-br_bitfocus-companion-stage-timer">itch.io · Download imediato após o pagamento</a>
+      <a href="https://kotagimna.gumroad.com/l/protimer">Gumroad</a>
+    </div>
+    <p>Use uma conta pessoal do GitHub para pagar pelo GitHub Sponsors. O convite para baixar os arquivos pode demorar um pouco para chegar.</p>
+  </aside>
+  <!-- /i18n:offer -->
   <div class="meta"><span>Bitfocus Companion</span><span>Stream Deck</span><span>Feedback ao vivo</span></div>
   <h2>Pegue os dados de conexão</h2>
   <ol><li>Abra o painel <strong>Network - OBS / Phone</strong> do ProTimer.</li><li>Encontre a linha API e anote o IP do computador, a porta e o valor depois de <code>t=</code>.</li><li>Mantenha o ProTimer e o Companion na mesma rede confiável.</li></ol>

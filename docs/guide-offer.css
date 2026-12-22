@@ -1,0 +1,68 @@
+/* A compact, in-page preview so the reader can stay in the guide. */
+.guide-offer {
+  max-width: 820px;
+  margin: 20px auto 26px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--panel);
+  font-size: 15px;
+  line-height: 1.45;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.guide-offer details { scroll-margin-top: 85px; }
+.guide-offer summary {
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 700;
+}
+.guide-offer video {
+  display: block;
+  width: 100%;
+  max-width: 580px;
+  height: auto;
+  margin: 12px auto;
+  border-radius: 8px;
+}
+.guide-offer .routes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 8px;
+}
+.guide-offer .routes a {
+  display: grid;
+  place-items: center;
+  padding: 9px 12px;
+  min-height: 44px;
+  border-radius: 9px;
+  color: var(--text);
+  text-align: center;
+  background: #1a2739;
+  font-weight: 650;
+}
+.guide-offer .routes a:first-child {
+  background: #1a7033;
+  color: #fff;
+}
+.guide-offer .routes a:hover, .guide-offer summary:hover {
+  text-decoration: underline;
+}
+.guide-offer p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--dim);
+}
+.guide-offer p.platforms { margin-top: 8px; }
+.i18n-lang-menu { max-height: 70vh; overflow: auto; }
+@media (max-width: 680px) {
+  .nav .nav-links, .site-header nav { gap: 9px; }
+  .nav .nav-links .i18n-lang > summary { font-size: 0; gap: 0; padding: 10px; }
+  .nav .nav-links .i18n-lang-menu { position: fixed; top: 70px; right: 14px; }
+  .wrap { overflow-wrap: anywhere; }
+  .hero { padding-top: 32px; }
+}
+@media (max-width: 580px) {
+  .guide-offer .routes a { width: 100%; }
+}

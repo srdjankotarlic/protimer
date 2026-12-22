@@ -205,12 +205,14 @@
   "f32d5a3b17": "지원",
   "1268d8430d": "MIT 라이선스",
   "873bb4d32d": "ProTimer — 라이브 제작, OBS, 라이브 행사를 위한 무대 타이머. © 2026",
-  "e6fc80392c": "<a href=\"{{0}}\">itch.io 겨울 세일 · 2027년 1월 5일까지 30% 할인됩니다. 결제 후 즉시 다운로드할 수 있습니다.</a>",
   "37a28f0987": "한 번 구매하면 Windows와 Mac용 설치 파일을 모두 받을 수 있으며 Stream Deck XL 플러그인도 포함됩니다. GitHub Sponsors에서는 개인 GitHub 계정으로 결제하세요. 다운로드 초대장이 도착하기까지 시간이 걸릴 수 있습니다.",
   "699d1fe466": "<strong>Gumroad</strong> — 영수증에 있는 다운로드 링크를 이용하세요.",
   "8e2e125983": "<strong>1 USD jednokratno</strong> za ProTimer. Za <a href=\"{{0}}\">GitHub Sponsors</a> koristi lični GitHub nalog. Pozivnica za preuzimanje može da kasni. Preko <a href=\"{{1}}\">itch.io</a> možeš da preuzmeš instalere odmah nakon potvrde uplate, bez GitHub naloga. Ako kupiš preko platforme <a href=\"{{2}}\">Gumroad</a>, link za preuzimanje je u potvrdi o kupovini.",
   "de2115b44b": "GitHub Sponsors · {{0}} 일시불",
   "e4444c1911": "itch.io · 결제 후 즉시 다운로드",
   "5e0e084d9f": "Gumroad",
-  "ee31e3261b": "GitHub Sponsors에서는 개인 GitHub 계정으로 결제하세요. 다운로드 초대장이 도착하기까지 시간이 걸릴 수 있습니다."
+  "ee31e3261b": "GitHub Sponsors에서는 개인 GitHub 계정으로 결제하세요. 다운로드 초대장이 도착하기까지 시간이 걸릴 수 있습니다.",
+  "baf38db538": "<a href=\"{{0}}\">itch.io 겨울 할인 · 2027년 1월 5일 18:00 UTC까지 {{1}}. 결제 후 즉시 다운로드할 수 있습니다.</a>",
+  "e720f03d3f": "<a href=\"{{0}}\" lang=\"en\">Stage check (English PDF)</a> · <a href=\"{{1}}\" lang=\"de\">Bühnencheck (Deutsch PDF)</a>",
+  "2ae08e8e65": "PowerPoint 플러그인을 찾으시나요? <a href=\"{{0}}\">OBS용 PPTBridge SK</a>"
 }

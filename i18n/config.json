@@ -17,7 +17,8 @@
       "url": "https://srdjankotarlic.github.io/protimer/",
       "switcherAnchor": "    <a class=\"btn primary\" href=\"#download\">",
       "extraCss": ".nav .i18n-lang{flex-shrink:0}\n.nav .i18n-lang>summary{padding:7px 10px;font-size:14px}\n@media(max-width:560px){.nav .i18n-lang>summary{padding:6px 8px;font-size:0;gap:0}.nav .i18n-lang>summary svg{width:16px;height:16px}}",
-      "translatedCss": ".nav a.lnk,.nav .btn{white-space:nowrap}\n@media(max-width:1240px){.nav a.lnk{display:none}.mobile-nav{display:block}}"
+      "translatedCss": ".nav a.lnk,.nav .btn{white-space:nowrap}\n@media(max-width:1240px){.nav a.lnk{display:none}.mobile-nav{display:block}}",
+      "lastmod": "2026-12-22"
     },
     {
       "id": "kyron-studio",
@@ -33,56 +34,64 @@
       "source": "docs/free-stage-timer/index.html",
       "url": "https://srdjankotarlic.github.io/protimer/free-stage-timer/",
       "switcherAnchor": "      <a class=\"button primary\"",
-      "extraCss": ".nav-links .i18n-lang{flex-shrink:0}"
+      "extraCss": ".nav-links .i18n-lang{flex-shrink:0}",
+      "lastmod": "2026-12-22"
     },
     {
       "id": "obs-stage-timer",
       "source": "docs/obs-stage-timer/index.html",
       "url": "https://srdjankotarlic.github.io/protimer/obs-stage-timer/",
       "switcherAnchor": "      <a class=\"button primary\"",
-      "extraCss": ".nav-links .i18n-lang{flex-shrink:0}"
+      "extraCss": ".nav-links .i18n-lang{flex-shrink:0}",
+      "lastmod": "2026-12-22"
     },
     {
       "id": "companion-stage-timer",
       "source": "docs/companion-stage-timer/index.html",
       "url": "https://srdjankotarlic.github.io/protimer/companion-stage-timer/",
       "switcherAnchor": "      <a class=\"button primary\"",
-      "extraCss": ".nav-links .i18n-lang{flex-shrink:0}"
+      "extraCss": ".nav-links .i18n-lang{flex-shrink:0}",
+      "lastmod": "2026-12-22"
     },
     {
       "id": "guides",
       "source": "docs/guides/index.html",
       "url": "https://srdjankotarlic.github.io/protimer/guides/",
       "switcherAnchor": "</nav></div></header>",
-      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}",
+      "lastmod": "2026-12-22"
     },
     {
       "id": "guide-obs-countdown-timer-phone-remote",
       "source": "docs/guides/obs-countdown-timer-phone-remote.html",
       "url": "https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html",
       "switcherAnchor": "</nav></div></header>",
-      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}",
+      "lastmod": "2026-12-22"
     },
     {
       "id": "guide-conference-stage-timer-setup",
       "source": "docs/guides/conference-stage-timer-setup.html",
       "url": "https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html",
       "switcherAnchor": "</nav></div></header>",
-      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}",
+      "lastmod": "2026-12-22"
     },
     {
       "id": "guide-bitfocus-companion-stage-timer",
       "source": "docs/guides/bitfocus-companion-stage-timer.html",
       "url": "https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html",
       "switcherAnchor": "</nav></div></header>",
-      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}",
+      "lastmod": "2026-12-22"
     },
     {
       "id": "guide-warning-colors-overtime-speaker-messages",
       "source": "docs/guides/warning-colors-overtime-speaker-messages.html",
       "url": "https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html",
       "switcherAnchor": "</nav></div></header>",
-      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}",
+      "lastmod": "2026-12-22"
     }
   ],
   "externalLocalized": [
@@ -96,5 +105,12 @@
   ],
   "skipUnits": [
     "http://&lt;protimer-ip&gt;:7878/cmd?type=start&amp;t=&lt;token&gt; http://&lt;protimer-ip&gt;:7878/cmd?type=go&amp;t=&lt;token&gt; http://&lt;protimer-ip&gt;:7878/cmd?type=adjust&amp;value=-60&amp;t=&lt;token&gt;"
+  ],
+  "englishGuides": [
+    "docs/guides/church-countdown-timer.html",
+    "docs/guides/confidence-monitor-software.html",
+    "docs/guides/hide-obs-timer-without-black-screen.html",
+    "docs/guides/presentation-timer.html",
+    "docs/press/index.html"
   ]
 }

@@ -33,6 +33,8 @@
 .site-header .i18n-lang{margin-left:auto}
 </style>
 <!-- /i18n:style -->
+<link rel="stylesheet" href="../guide-offer.css">
+<script defer src="../checkout.js"></script>
 </head>
 <body>
 <header class="site-header"><div class="wrap"><img src="../favicon.png" alt="" /><a class="brand" href="../">ProTimer</a><nav><a href="./">Guides</a><a href="../#features">Features</a><a href="https://github.com/srdjankotarlic/protimer">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>English</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="bitfocus-companion-stage-timer.html" aria-current="page">English</a><a hreflang="de" lang="de" href="de/bitfocus-companion-stage-timer.html">Deutsch</a><a hreflang="es" lang="es" href="es/bitfocus-companion-stage-timer.html">Español</a><a hreflang="fr" lang="fr" href="fr/bitfocus-companion-stage-timer.html">Français</a><a hreflang="it" lang="it" href="it/bitfocus-companion-stage-timer.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="pt-br/bitfocus-companion-stage-timer.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="ja/bitfocus-companion-stage-timer.html">日本語</a><a hreflang="ko" lang="ko" href="ko/bitfocus-companion-stage-timer.html">한국어</a></div></details><!-- /i18n:switcher -->
@@ -41,6 +43,23 @@
   <div class="eyebrow">Stream Deck and show control</div>
   <h1>Import the ProTimer module package in Companion 4</h1>
   <p class="lede">The dedicated ProTimer module gives Companion named actions, live status, timer variables, and starter presets. Generic HTTP remains a useful zero-install fallback.</p>
+  <!-- i18n:offer -->
+  <aside class="guide-offer">
+    <details id="demo">
+      <summary>ProTimer · See how it works (0:12)</summary>
+      <video controls muted playsinline preload="none" width="1280" height="720"
+        poster="../screenshot-output.png" src="../demo.mp4"
+        aria-label="A 12-second product demo showing the ProTimer audience countdown, warning colors and NOW / NEXT information."></video>
+    </details>
+    <p class="platforms">ProTimer · Windows x64 · Apple Silicon Mac</p>
+    <div class="routes">
+      <a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692198">GitHub Sponsors · $1 once</a>
+      <a href="https://srdjankotarlic.itch.io/protimer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=protimer&amp;utm_content=guides_bitfocus-companion-stage-timer">itch.io · Instant download after payment</a>
+      <a href="https://kotagimna.gumroad.com/l/protimer">Gumroad</a>
+    </div>
+    <p>Use a personal GitHub account for GitHub Sponsors. Your download invitation may take time to arrive.</p>
+  </aside>
+  <!-- /i18n:offer -->
   <div class="meta"><span>Bitfocus Companion</span><span>Stream Deck</span><span>Live feedback</span></div>
   <h2>Get the connection details</h2>
   <ol><li>Open ProTimer's <strong>Network - OBS / Phone</strong> panel.</li><li>Find the API row and note the computer IP, port, and the value after <code>t=</code>.</li><li>Keep ProTimer and Companion on the same trusted network.</li></ol>

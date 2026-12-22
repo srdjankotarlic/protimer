@@ -85,7 +85,8 @@ const publicText = publicFiles
 // The old URL must preserve the visitor's campaign and land on the actual installer section.
 const redirectPage = fs.readFileSync(path.join(root, 'docs/download/index.html'), 'utf8');
 const downloadPage = fs.readFileSync(path.join(root, 'docs/index.html'), 'utf8');
-if (!redirectPage.includes('location.replace("../"+location.search+"#download")') ||
+if (!redirectPage.includes('location.replace("../" + location.search') ||
+    !redirectPage.includes('anchors.includes(location.hash) ? location.hash : "#download"') ||
     !redirectPage.includes('content="0;url=../#download"') ||
     !redirectPage.includes('href="../#download"') ||
     !downloadPage.includes('<section id="download">') ||
