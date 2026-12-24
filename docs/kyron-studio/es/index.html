@@ -12,7 +12,7 @@
   <meta property="og:title" content="Kyron Studio: creador de rótulos de noticias y rótulos inferiores para OBS y vMix">
   <meta property="og:description" content="Crea rótulos de noticias en movimiento y rótulos inferiores transparentes sin conexión en Windows y Mac. Exporta WebM o MOV con alfa, o MP4, de 720p a 4K.">
   <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png">
-  <meta property="og:image:alt" content="Editor de Kyron Studio con controles de texto, vista previa transparente en directo y diseños de rótulos">
+  <meta property="og:image:alt" content="Editor de Kyron Studio con controles de texto y un rótulo LIVE sobre la imagen de un ferri en la vista previa en directo">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@SKotarlic">
   <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/kyron-studio/es/">
@@ -51,6 +51,15 @@
         "priceCurrency": "USD",
         "url": "https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312"
       }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Kyron Studio: from three lines of text to a ticker over live footage",
+      "description": "Se escriben tres líneas en Kyron Studio, se elige un diseño y se guarda el vídeo. Después, los gráficos exportados aparecen sobre imágenes de un ferri, una regata y el escenario de una conferencia.",
+      "thumbnailUrl": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-demo.jpg",
+      "uploadDate": "2026-12-24T12:00:00+01:00",
+      "duration": "PT30S",
+      "contentUrl": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-demo-1080p.mp4"
     },
     {
       "@type": "FAQPage",
@@ -100,6 +109,7 @@
   ]
 }
 </script>
+  <link rel="icon" type="image/png" href="../icon.png">
   <link rel="stylesheet" href=".././style.css">
 <!-- i18n:style -->
 <style>
@@ -116,36 +126,59 @@
 <script defer src="https://srdjankotarlic.github.io/measure.js" data-site="85478251-37a9-4b6a-b9f1-23c482b2c2d3"></script>
 </head>
 <body>
-  <main>
-    <header><strong>Kyron Studio</strong><nav aria-label="Idioma"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Español</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="../sr/">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="./" aria-current="page">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
-    <h1>Creador de rótulos de noticias y rótulos inferiores para OBS y vMix</h1>
-    <p class="lead">Añade tu texto, tu marca y los gráficos del cliente. Exporta un vídeo listo para tu evento en vivo, una pantalla o tu edición.</p>
-    <div class="checkout">
-      <a class="button" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312">GitHub Sponsors · pago único de $5</a>
-      <a href="https://srdjankotarlic.itch.io/kyron-studio?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=kyron&amp;utm_content=kyron_studio_index_1">itch.io · $5+ · Descarga inmediata tras el pago</a>
-      <a href="https://kotagimna.gumroad.com/l/kyron-studio">Gumroad</a>
-    </div>
-    <p>Usa tu cuenta personal de GitHub para pagar con GitHub Sponsors. La invitación para descargar los archivos puede tardar en llegar.</p>
-    <p>Instaladores oficiales de Kyron Studio para Windows y Mac.</p>
-    <p><a href="https://github.com/protimer-downloads/kyron-installers/releases/tag/kyron-v2.0.2">Abrir las descargas de Kyron Studio</a> · <a href="https://github.com/protimer-downloads/installers/releases/tag/kyron-v2.0.2">Abrir compras anteriores</a></p>
-    <p><a href="https://www.producthunt.com/posts/kyron-studio?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-kyron-studio"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1346241&amp;theme=dark" alt="Kyron Studio on Product Hunt" width="250" height="54"></a></p>
-    <section id="demo" aria-labelledby="demo-title">
-      <h2 id="demo-title">Kyron Studio en acción</h2>
-      <figure><img src="../demo/kyron-studio-interface.png" width="1600" alt="Editor de Kyron Studio con controles de texto, vista previa transparente en vivo y diseños de rótulos" loading="lazy"><figcaption>El editor de escritorio con controles de texto, fuente y diseño.</figcaption></figure>
-      <figure><video controls playsinline preload="metadata" width="960" height="540" poster="../demo/kyron-ticker-demo.gif"><source src="../demo/kyron-ticker-demo.mp4" type="video/mp4"><a href="../demo/kyron-ticker-demo.mp4">Descargar la vista previa en vídeo</a></video><figcaption>Un rótulo LIVE en movimiento sobre un fondo de ejemplo, renderizado con Kyron Studio.</figcaption></figure>
-      <p><a href="../demo/kyron-transparent-sample.mov" download>Probar el ejemplo MOV transparente</a> · <a href="https://github.com/srdjankotarlic/kyron-studio/blob/main/docs/VMIX.md">Guía de configuración de vMix (en inglés)</a></p>
-      <p>El ejemplo es de 960 × 540 a 12 FPS. Las exportaciones de producción admiten tamaños personalizados y más fotogramas por segundo. El MOV conserva la transparencia. Comprueba la reproducción y el soporte de canal alfa en tu instalación de vMix antes de salir al aire.</p>
-    </section>
-    <section><h2>Del texto al vídeo</h2><ul><li>Crea un rótulo en movimiento o un rótulo inferior estático.</li><li>Elige entre 15 estilos o usa tus propios logotipos, gráficos y fuentes.</li><li>Exporta WebM y MOV transparentes o MP4 compacto.</li></ul></section>
-    <section><h2>Qué se crea con Kyron Studio</h2><ul><li><strong>Rótulo de noticias para directos:</strong> una línea de titulares o patrocinadores en movimiento en la parte inferior de una emisión de OBS o vMix.</li><li><strong>Rótulos inferiores transparentes:</strong> nombres y cargos de ponentes para conferencias, cultos, pódcasts y seminarios web, con tu logotipo.</li><li><strong>Barras de última hora y deportes:</strong> diseños editables listos de Breaking, News, Sports y Business.</li><li><strong>Pantallas de recintos y LED:</strong> un texto en bucle para vestíbulos, escenarios y señalización de eventos.</li><li><strong>Edición de vídeo:</strong> una superposición MOV transparente para Premiere Pro, DaVinci Resolve o Final Cut Pro.</li></ul></section>
-    <section><h2>Funciones</h2><ul><li>15 diseños editables: Text only, Studio, Live, News, Breaking, Sports, Business, Rounded, Glass, Outline, Gradient, Diagonal, Double stripe, Neon y Minimal.</li><li>Desplazamiento a la izquierda o a la derecha, o texto fijo, con vista previa en directo del ciclo completo.</li><li>Importa logotipos y gráficos de clientes en PNG, JPG, WebP y SVG, con hasta 12 capas de imagen.</li><li>Importa tus propias fuentes TTF, OTF, WOFF y WOFF2.</li><li>Modo solo texto: letras sobre un fondo totalmente transparente.</li><li>720p, 1080p, 1440p, 4K o tamaños personalizados a 25, 30, 50 o 60 FPS.</li><li>Guarda proyectos y hasta 12 diseños propios, y ábrelos en Windows o Mac.</li><li>Funciona sin conexión. Sin marca de agua y sin suscripción.</li></ul></section>
-    <section><h2>Formatos de exportación</h2><ul><li><strong>WebM VP9 con alfa:</strong> superposiciones transparentes ligeras para OBS Studio.</li><li><strong>MOV PNG con alfa:</strong> gráficos sin pérdida para vMix y editores de vídeo.</li><li><strong>MOV ProRes 4444 con alfa:</strong> flujos de edición que requieren ProRes.</li><li><strong>MP4 H.264:</strong> un vídeo ligero con fondo opaco.</li></ul></section>
-    <section><h2>Añadir un rótulo a OBS Studio</h2><ol><li>Abre Fuentes, haz clic en + y elige Fuente multimedia.</li><li>Activa Archivo local y selecciona tu WebM o MOV exportado.</li><li>Activa Bucle.</li><li>Coloca la fuente por encima de tus cámaras, en la parte inferior del lienzo.</li></ol><p>No necesitas fuente de navegador, servidor web ni plugin.</p></section>
-    <section><h2>Añadir un rótulo inferior a vMix</h2><ol><li>Haz clic en Add Input, elige Video y selecciona el MOV exportado.</li><li>Activa Loop en los ajustes de la entrada.</li><li>Coloca la entrada en un canal de overlay sobre tu programa.</li></ol></section>
-    <section><h2>Requisitos del sistema</h2><ul><li>Windows 10 u 11, 64 bits.</li><li>macOS 13 o posterior en un Mac con Apple Silicon.</li><li>El motor de vídeo está incluido. No se necesita conexión a internet para generar vídeos.</li></ul></section>
-    <section><h2>Preguntas frecuentes</h2><h3>¿Cómo añado un rótulo en movimiento a OBS?</h3><p>Exporta un rótulo WebM o MOV, añade una Fuente multimedia en OBS, elige el archivo y activa Bucle. No necesitas fuente de navegador, servidor web ni plugin.</p><h3>¿Cómo uso un rótulo inferior en vMix?</h3><p>Añade el MOV exportado como entrada de vídeo, activa Loop y colócalo en un canal de overlay sobre tu programa.</p><h3>¿Qué formato conserva la transparencia?</h3><p>WebM VP9 y MOV (PNG o ProRes 4444) conservan el canal alfa. MP4 H.264 no tiene transparencia.</p><h3>¿Kyron Studio necesita internet?</h3><p>No. Genera los vídeos sin conexión, y el archivo exportado se reproduce sin red.</p><h3>¿Es una suscripción?</h3><p>No. Los instaladores oficiales para Windows y Mac cuestan $5 una sola vez, sin marca de agua.</p></section>
-    <section><h2>Después de comprar</h2><p>Si pagaste con GitHub Sponsors, sigue los pasos que se indican a continuación. Si pagaste en itch.io o Gumroad, usa el enlace de descarga del recibo.</p><ol><li>Acepta la invitación de GitHub con la misma cuenta. La entrega puede tardar un poco.</li><li>Abre tus instaladores y elige Windows 10/11 x64 o Mac con Apple Silicon.</li></ol><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">Ayuda con la descarga</a></p></section>
-    <section><h2>Creado por un director de eventos en vivo</h2><p>Soy <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, director de eventos en directo. Creé Kyron Studio para que los equipos puedan preparar rótulos con fondo transparente sin conexión antes del evento.</p></section>
-  </main>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="bar wrap"><a class="brand" href="./"><img src="../icon.png" width="28" height="28" alt="">Kyron Studio</a><nav aria-label="Idioma"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Español</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="../sr/">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="./" aria-current="page">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
+<main id="main">
+<section class="open wrap" aria-labelledby="intro">
+  <h1 id="intro">Creador de rótulos de noticias y rótulos inferiores para OBS y vMix</h1>
+  <p class="lead">Escribe tus líneas, elige un diseño y guarda un vídeo en bucle con fondo transparente. Colócalo sobre tus cámaras en OBS o vMix. Todo se hace en tu propio ordenador, antes del evento.</p>
+  <div class="checkout">
+    <a class="button solid" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312">GitHub Sponsors · pago único de $5</a>
+    <a class="button" href="https://srdjankotarlic.itch.io/kyron-studio?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=kyron&amp;utm_content=kyron_studio_index_1">itch.io · $5+ · Descarga inmediata tras el pago</a>
+    <a class="button" href="https://kotagimna.gumroad.com/l/kyron-studio">Gumroad</a>
+  </div>
+  <p class="note">Usa tu cuenta personal de GitHub para pagar con GitHub Sponsors. La invitación para descargar los archivos puede tardar en llegar.</p>
+  <figure><img src="../demo/kyron-studio-interface-1600.webp" srcset="../demo/kyron-studio-interface-1600.webp 1600w, ../demo/kyron-studio-interface-3200.webp 3200w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1600" height="1000" fetchpriority="high" alt="Editor de Kyron Studio con controles de texto y un rótulo LIVE sobre la imagen de un ferri en la vista previa en directo"><figcaption>El editor de escritorio con controles de texto, fuente y diseño.</figcaption></figure>
+</section>
+<section class="part wrap" id="demo" aria-labelledby="demo-title">
+  <figure><video id="loop" controls muted loop playsinline preload="none" width="1920" height="1080" poster="../demo/kyron-ticker-still-1600.webp" aria-label="Un rótulo LIVE en movimiento sobre un ferri que sale del puerto"><source src="../demo/kyron-ticker-demo.mp4" type="video/mp4"><a href="../demo/kyron-ticker-demo.mp4">Descargar la vista previa en vídeo</a></video></figure>
+  <div class="say"><h2 id="demo-title">Kyron Studio en acción</h2><div>
+    <p>Un rótulo LIVE guardado en Kyron Studio como MOV transparente y colocado sobre imágenes de un ferri que sale del puerto. La etiqueta se queda fija y el texto vuelve a empezar sin saltos.</p>
+    <p><a href="../demo/kyron-transparent-sample.mov" download>Probar el ejemplo MOV transparente</a> · <a href="https://github.com/srdjankotarlic/kyron-studio/blob/main/docs/VMIX.md">Guía de configuración de vMix (en inglés)</a></p>
+    <p>El ejemplo es de 960 × 540 a 12 FPS. Las exportaciones de producción admiten tamaños personalizados y más fotogramas por segundo. El MOV conserva la transparencia. Comprueba la reproducción y el soporte de canal alfa en tu instalación de vMix antes de salir al aire.</p>
+  </div></div>
+</section>
+<section class="part wrap">
+  <figure><video controls playsinline preload="none" width="1920" height="1080" poster="../demo/kyron-studio-demo.jpg" aria-label="Kyron Studio, desde escribir el texto hasta el rótulo terminado"><source src="../demo/kyron-studio-demo-1080p.mp4" type="video/mp4"></video></figure>
+  <div class="say"><h2>Del texto al vídeo</h2><div>
+    <p>Tres líneas escritas, un diseño elegido, el vídeo guardado y el resultado sobre imágenes reales. 30 segundos, sin sonido.</p>
+    <ul><li>Crea un rótulo en movimiento o un rótulo inferior estático.</li><li>Elige entre 15 estilos o usa tus propios logotipos, gráficos y fuentes.</li><li>Exporta WebM y MOV transparentes o MP4 compacto.</li></ul>
+  </div></div>
+</section>
+<section class="part wrap">
+  <div class="pair"><figure><img src="../demo/kyron-sports-ticker-1600.webp" width="1600" height="900" loading="lazy" alt="Un rótulo REGATTA con el diseño Sports sobre veleros en una regata"></figure><figure><img src="../demo/kyron-lower-third-1600.webp" width="1600" height="900" loading="lazy" alt="Un rótulo inferior con nombre, sala y hora sobre el escenario de una conferencia"></figure></div>
+  <div class="say"><h2>Qué se crea con Kyron Studio</h2><div><ul><li><strong>Rótulo de noticias para directos:</strong> una línea de titulares o patrocinadores en movimiento en la parte inferior de una emisión de OBS o vMix.</li><li><strong>Rótulos inferiores transparentes:</strong> nombres y cargos de ponentes para conferencias, cultos, pódcasts y seminarios web, con tu logotipo.</li><li><strong>Barras de última hora y deportes:</strong> diseños editables listos de Breaking, News, Sports y Business.</li><li><strong>Pantallas de recintos y LED:</strong> un texto en bucle para vestíbulos, escenarios y señalización de eventos.</li><li><strong>Edición de vídeo:</strong> una superposición MOV transparente para Premiere Pro, DaVinci Resolve o Final Cut Pro.</li></ul></div></div>
+</section>
+<section class="part wrap">
+  <figure class="crop"><img src="../demo/kyron-designs-1540.webp" srcset="../demo/kyron-designs-1540.webp 1540w, ../demo/kyron-designs-3080.webp 3080w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1540" height="1282" loading="lazy" alt="La misma línea de texto en los 15 diseños de rótulos de Kyron Studio"></figure>
+  <div class="say"><h2>Funciones</h2><div><ul><li>15 diseños editables: Text only, Studio, Live, News, Breaking, Sports, Business, Rounded, Glass, Outline, Gradient, Diagonal, Double stripe, Neon y Minimal.</li><li>Desplazamiento a la izquierda o a la derecha, o texto fijo, con vista previa en directo del ciclo completo.</li><li>Importa logotipos y gráficos de clientes en PNG, JPG, WebP y SVG, con hasta 12 capas de imagen.</li><li>Importa tus propias fuentes TTF, OTF, WOFF y WOFF2.</li><li>Modo solo texto: letras sobre un fondo totalmente transparente.</li><li>720p, 1080p, 1440p, 4K o tamaños personalizados a 25, 30, 50 o 60 FPS.</li><li>Guarda proyectos y hasta 12 diseños propios, y ábrelos en Windows o Mac.</li><li>Funciona sin conexión. Sin marca de agua y sin suscripción.</li></ul></div></div>
+</section>
+<section class="part wrap">
+  <figure class="crop"><img src="../demo/kyron-export-1600.webp" srcset="../demo/kyron-export-1600.webp 1600w, ../demo/kyron-export-3200.webp 3200w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1600" height="1080" loading="lazy" alt="El panel de exportación de Kyron Studio con el formato, el tamaño, los fotogramas por segundo y los botones MP4, MOV y WebM"></figure>
+  <div class="say"><h2>Formatos de exportación</h2><div><ul><li><strong>WebM VP9 con alfa:</strong> superposiciones transparentes ligeras para OBS Studio.</li><li><strong>MOV PNG con alfa:</strong> gráficos sin pérdida para vMix y editores de vídeo.</li><li><strong>MOV ProRes 4444 con alfa:</strong> flujos de edición que requieren ProRes.</li><li><strong>MP4 H.264:</strong> un vídeo ligero con fondo opaco.</li></ul></div></div>
+</section>
+<section class="row wrap"><h2>Añadir un rótulo a OBS Studio</h2><div><ol><li>Abre Fuentes, haz clic en + y elige Fuente multimedia.</li><li>Activa Archivo local y selecciona tu WebM o MOV exportado.</li><li>Activa Bucle.</li><li>Coloca la fuente por encima de tus cámaras, en la parte inferior del lienzo.</li></ol><p>No necesitas fuente de navegador, servidor web ni plugin.</p></div></section>
+<section class="row wrap"><h2>Añadir un rótulo inferior a vMix</h2><div><ol><li>Haz clic en Add Input, elige Video y selecciona el MOV exportado.</li><li>Activa Loop en los ajustes de la entrada.</li><li>Coloca la entrada en un canal de overlay sobre tu programa.</li></ol></div></section>
+<section class="row wrap"><h2>Requisitos del sistema</h2><div><ul><li>Windows 10 u 11, 64 bits.</li><li>macOS 13 o posterior en un Mac con Apple Silicon.</li><li>El motor de vídeo está incluido. No se necesita conexión a internet para generar vídeos.</li></ul></div></section>
+<section class="row wrap"><h2>Preguntas frecuentes</h2><div><h3>¿Cómo añado un rótulo en movimiento a OBS?</h3><p>Exporta un rótulo WebM o MOV, añade una Fuente multimedia en OBS, elige el archivo y activa Bucle. No necesitas fuente de navegador, servidor web ni plugin.</p><h3>¿Cómo uso un rótulo inferior en vMix?</h3><p>Añade el MOV exportado como entrada de vídeo, activa Loop y colócalo en un canal de overlay sobre tu programa.</p><h3>¿Qué formato conserva la transparencia?</h3><p>WebM VP9 y MOV (PNG o ProRes 4444) conservan el canal alfa. MP4 H.264 no tiene transparencia.</p><h3>¿Kyron Studio necesita internet?</h3><p>No. Genera los vídeos sin conexión, y el archivo exportado se reproduce sin red.</p><h3>¿Es una suscripción?</h3><p>No. Los instaladores oficiales para Windows y Mac cuestan $5 una sola vez, sin marca de agua.</p></div></section>
+<section class="row wrap"><h2>Después de comprar</h2><div><p>Si pagaste con GitHub Sponsors, sigue los pasos que se indican a continuación. Si pagaste en itch.io o Gumroad, usa el enlace de descarga del recibo.</p><ol><li>Acepta la invitación de GitHub con la misma cuenta. La entrega puede tardar un poco.</li><li>Abre tus instaladores y elige Windows 10/11 x64 o Mac con Apple Silicon.</li></ol><p>Instaladores oficiales de Kyron Studio para Windows y Mac.</p><p><a href="https://github.com/protimer-downloads/kyron-installers/releases/tag/kyron-v2.0.2">Abrir las descargas de Kyron Studio</a> · <a href="https://github.com/protimer-downloads/installers/releases/tag/kyron-v2.0.2">Abrir compras anteriores</a></p><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">Ayuda con la descarga</a></p></div></section>
+<section class="row wrap"><h2>Creado por un director de eventos en vivo</h2><div><p>Soy <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, director de eventos en directo. Creé Kyron Studio para que los equipos puedan preparar rótulos con fondo transparente sin conexión antes del evento.</p><p>También hago <a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a> para las diapositivas de los ponentes, <a href="https://srdjankotarlic.github.io/prompterdeck/">PrompterDeck</a> para leer un guion ante la cámara y <a href="https://srdjankotarlic.github.io/protimer/es/">ProTimer</a> para el reloj del escenario.</p><p><a href="https://www.producthunt.com/posts/kyron-studio?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-kyron-studio"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1346241&amp;theme=dark" alt="Kyron Studio on Product Hunt" width="250" height="54" loading="lazy"></a></p></div></section>
+</main>
+<footer class="foot"><div class="wrap"><p>Las imágenes muestran las pantallas y las exportaciones de Kyron Studio. Los textos que aparecen son inventados. Vídeos: Nick Hawkes, Boris Hamer y Henri Mathieu-Saint-Laurent en <a href="https://www.pexels.com/license/">Pexels</a>.</p></div></footer>
+<script>
+// The ticker starts when it is on screen, without the player bar that would cover it. A click or the Tab key brings the bar back.
+(function(v){if(!v||!window.IntersectionObserver||matchMedia('(prefers-reduced-motion:reduce)').matches)return;v.controls=false;v.tabIndex=0;v.onclick=v.onfocus=function(){v.controls=true};
+new IntersectionObserver(function(e){e[0].isIntersecting?v.play().catch(function(){v.controls=true}):v.pause()},{threshold:.35}).observe(v)})(document.getElementById('loop'));
+</script>
 </body>
 </html>

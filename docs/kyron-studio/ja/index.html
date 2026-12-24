@@ -12,7 +12,7 @@
   <meta property="og:title" content="Kyron Studio：OBS・vMix 用ニュースティッカー＆ロワーサード作成ツール">
   <meta property="og:description" content="スクロールするニュースティッカーと透過ロワーサードを Windows と Mac でオフライン作成。アルファ付き WebM・MOV または MP4 を 720p〜4K で書き出せます。">
   <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png">
-  <meta property="og:image:alt" content="テキスト設定、透過ライブプレビュー、ティッカーデザインを表示した Kyron Studio エディター">
+  <meta property="og:image:alt" content="テキスト設定と、ライブプレビューのフェリーの写真に重ねた LIVE ティッカーを表示した Kyron Studio エディター">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@SKotarlic">
   <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ja/">
@@ -51,6 +51,15 @@
         "priceCurrency": "USD",
         "url": "https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312"
       }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Kyron Studio: from three lines of text to a ticker over live footage",
+      "description": "Kyron Studio で 3 行のテキストを入力し、デザインを選んで動画を保存します。続いて、書き出したグラフィックをフェリー、ヨットレース、カンファレンスのステージの映像に重ねて見せます。",
+      "thumbnailUrl": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-demo.jpg",
+      "uploadDate": "2026-12-24T12:00:00+01:00",
+      "duration": "PT30S",
+      "contentUrl": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-demo-1080p.mp4"
     },
     {
       "@type": "FAQPage",
@@ -100,6 +109,7 @@
   ]
 }
 </script>
+  <link rel="icon" type="image/png" href="../icon.png">
   <link rel="stylesheet" href=".././style.css">
 <!-- i18n:style -->
 <style>
@@ -116,36 +126,59 @@
 <script defer src="https://srdjankotarlic.github.io/measure.js" data-site="85478251-37a9-4b6a-b9f1-23c482b2c2d3"></script>
 </head>
 <body>
-  <main>
-    <header><strong>Kyron Studio</strong><nav aria-label="言語"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>日本語</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="../sr/">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="./" aria-current="page">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
-    <h1>OBS・vMix 用ニュースティッカー＆ロワーサード作成ツール</h1>
-    <p class="lead">テキスト、ブランド、クライアントのグラフィックを追加して、ライブ本番やスクリーン、編集でそのまま使える動画を書き出せます。</p>
-    <div class="checkout">
-      <a class="button" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312">GitHub Sponsors · $5（買い切り）</a>
-      <a href="https://srdjankotarlic.itch.io/kyron-studio?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=kyron&amp;utm_content=kyron_studio_index_1">itch.io · $5+ · お支払い後すぐにダウンロード</a>
-      <a href="https://kotagimna.gumroad.com/l/kyron-studio">Gumroad</a>
-    </div>
-    <p>GitHub Sponsors では個人の GitHub アカウントをご利用ください。ダウンロード用の招待が届くまでに時間がかかる場合があります。</p>
-    <p>Windows と Mac 向けの Kyron Studio 公式インストーラー。</p>
-    <p><a href="https://github.com/protimer-downloads/kyron-installers/releases/tag/kyron-v2.0.2">Kyron Studio のダウンロードを開く</a> · <a href="https://github.com/protimer-downloads/installers/releases/tag/kyron-v2.0.2">以前の購入分を開く</a></p>
-    <p><a href="https://www.producthunt.com/posts/kyron-studio?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-kyron-studio"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1346241&amp;theme=dark" alt="Kyron Studio on Product Hunt" width="250" height="54"></a></p>
-    <section id="demo" aria-labelledby="demo-title">
-      <h2 id="demo-title">Kyron Studio の動作を見る</h2>
-      <figure><img src="../demo/kyron-studio-interface.png" width="1600" alt="テキスト設定、透過ライブプレビュー、ティッカーのデザインを表示した Kyron Studio エディター" loading="lazy"><figcaption>テキスト、フォント、デザインを設定できるデスクトップエディター。</figcaption></figure>
-      <figure><video controls playsinline preload="metadata" width="960" height="540" poster="../demo/kyron-ticker-demo.gif"><source src="../demo/kyron-ticker-demo.mp4" type="video/mp4"><a href="../demo/kyron-ticker-demo.mp4">プレビュー動画をダウンロード</a></video><figcaption>サンプル背景の上を流れる LIVE ティッカー。Kyron Studio でレンダリング。</figcaption></figure>
-      <p><a href="../demo/kyron-transparent-sample.mov" download>透過 MOV のサンプルを試す</a> · <a href="https://github.com/srdjankotarlic/kyron-studio/blob/main/docs/VMIX.md">vMix セットアップガイド（英語）</a></p>
-      <p>サンプルは 960 × 540、12 FPS です。本番用の書き出しでは任意のサイズと高いフレームレートに対応します。MOV は透過を保持します。オンエア前に、お使いの vMix で再生とアルファチャンネルの対応を確認してください。</p>
-    </section>
-    <section><h2>テキストから動画へ</h2><ul><li>流れるティッカーや静止テロップを作成できます。</li><li>15 種類のスタイルから選ぶか、自分のロゴ、アートワーク、フォントを使えます。</li><li>透過 WebM・MOV、または軽量な MP4 で書き出せます。</li></ul></section>
-    <section><h2>Kyron Studio で作れるもの</h2><ul><li><strong>ライブ配信のニュースティッカー：</strong>OBS や vMix の配信画面の下部に流れる見出しやスポンサー表示。</li><li><strong>透過ロワーサード：</strong>カンファレンス、礼拝、ポッドキャスト、ウェビナー向けの登壇者名と肩書き。ロゴも入れられます。</li><li><strong>速報・スポーツ用バー：</strong>すぐ使える編集可能な Breaking、News、Sports、Business デザイン。</li><li><strong>会場・LED スクリーン：</strong>ロビー、ステージ、イベントサイン用のループするテキスト。</li><li><strong>動画編集：</strong>Premiere Pro、DaVinci Resolve、Final Cut Pro 用の透過 MOV オーバーレイ。</li></ul></section>
-    <section><h2>機能</h2><ul><li>編集可能な 15 デザイン：Text only、Studio、Live、News、Breaking、Sports、Business、Rounded、Glass、Outline、Gradient、Diagonal、Double stripe、Neon、Minimal。</li><li>左右へのスクロールまたは固定表示。テキスト一周分をライブプレビューで確認できます。</li><li>PNG、JPG、WebP、SVG のロゴやクライアント素材を読み込み、最大 12 枚の画像レイヤーを使用可能。</li><li>TTF、OTF、WOFF、WOFF2 の独自フォントを読み込めます。</li><li>テキストのみモード：完全に透明な背景の上に文字だけを表示。</li><li>720p、1080p、1440p、4K またはカスタムサイズ、25／30／50／60 FPS。</li><li>プロジェクトと最大 12 個の自作デザインを保存し、Windows でも Mac でも開けます。</li><li>オフラインで動作。透かしもサブスクリプションもありません。</li></ul></section>
-    <section><h2>書き出し形式</h2><ul><li><strong>アルファ付き WebM VP9：</strong>OBS Studio 向けの軽量な透過オーバーレイ。</li><li><strong>アルファ付き MOV PNG：</strong>vMix や動画編集ソフト向けのロスレス素材。</li><li><strong>アルファ付き MOV ProRes 4444：</strong>ProRes が必要な編集ワークフロー向け。</li><li><strong>MP4 H.264：</strong>不透明な背景の軽量な動画。</li></ul></section>
-    <section><h2>OBS Studio にティッカーを追加する</h2><ol><li>ソースを開き、＋をクリックしてメディアソースを選びます。</li><li>「ローカルファイル」をオンにし、書き出した WebM または MOV を選択します。</li><li>「ループ」をオンにします。</li><li>ソースをカメラより上のレイヤーに置き、画面下部に配置します。</li></ol><p>ブラウザソース、Web サーバー、プラグインは不要です。</p></section>
-    <section><h2>vMix にロワーサードを追加する</h2><ol><li>Add Input をクリックし、Video を選んで書き出した MOV を選択します。</li><li>入力の設定で Loop をオンにします。</li><li>入力を番組の上のオーバーレイチャンネルに載せます。</li></ol></section>
-    <section><h2>動作環境</h2><ul><li>Windows 10 または 11（64 ビット）。</li><li>Apple シリコン搭載 Mac の macOS 13 以降。</li><li>動画エンジンを同梱。書き出しにインターネット接続は不要です。</li></ul></section>
-    <section><h2>よくある質問</h2><h3>OBS にスクロールするティッカーを追加するには？</h3><p>WebM または MOV のティッカーを書き出し、OBS でメディアソースを追加してファイルを選び、「ループ」をオンにします。ブラウザソース、Web サーバー、プラグインは不要です。</p><h3>vMix でロワーサードを使うには？</h3><p>書き出した MOV をビデオ入力として追加し、Loop をオンにして、番組の上のオーバーレイチャンネルに載せます。</p><h3>透過を保持できる形式は？</h3><p>WebM VP9 と MOV（PNG または ProRes 4444）はアルファチャンネルを保持します。MP4 H.264 は透過なしです。</p><h3>Kyron Studio にインターネット接続は必要ですか？</h3><p>いいえ。オフラインで動画を書き出せ、書き出したファイルもネットワークなしで再生できます。</p><h3>サブスクリプションですか？</h3><p>いいえ。Windows と Mac の公式インストーラーは買い切りで $5、透かしはありません。</p></section>
-    <section><h2>購入後の流れ</h2><p>GitHub Sponsors で購入した場合は以下の手順に従ってください。itch.io または Gumroad で購入した場合は領収書のダウンロードリンクをご利用ください。</p><ol><li>同じアカウントで GitHub からの招待を承認してください。届くまで時間がかかる場合があります。</li><li>インストーラーを開き、Windows 10/11 x64 か Apple Silicon Mac を選びます。</li></ol><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">ダウンロードのサポート</a></p></section>
-    <section><h2>ライブイベントのディレクターが開発</h2><p>ライブイベントのディレクターを務める <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a> です。本番前に制作チームが背景の透けるテロップをオフラインで準備できるように Kyron Studio を作りました。</p></section>
-  </main>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="bar wrap"><a class="brand" href="./"><img src="../icon.png" width="28" height="28" alt="">Kyron Studio</a><nav aria-label="言語"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>日本語</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="../sr/">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="./" aria-current="page">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
+<main id="main">
+<section class="open wrap" aria-labelledby="intro">
+  <h1 id="intro">OBS・vMix 用ニュースティッカー＆ロワーサード作成ツール</h1>
+  <p class="lead">テキストを入力し、デザインを選んで、背景が透明なループ動画として保存。OBS や vMix でカメラ映像の上に重ねて使えます。作業はすべて自分のパソコンで、本番前に済ませられます。</p>
+  <div class="checkout">
+    <a class="button solid" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312">GitHub Sponsors · $5（買い切り）</a>
+    <a class="button" href="https://srdjankotarlic.itch.io/kyron-studio?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=kyron&amp;utm_content=kyron_studio_index_1">itch.io · $5+ · お支払い後すぐにダウンロード</a>
+    <a class="button" href="https://kotagimna.gumroad.com/l/kyron-studio">Gumroad</a>
+  </div>
+  <p class="note">GitHub Sponsors では個人の GitHub アカウントをご利用ください。ダウンロード用の招待が届くまでに時間がかかる場合があります。</p>
+  <figure><img src="../demo/kyron-studio-interface-1600.webp" srcset="../demo/kyron-studio-interface-1600.webp 1600w, ../demo/kyron-studio-interface-3200.webp 3200w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1600" height="1000" fetchpriority="high" alt="テキスト設定と、ライブプレビューのフェリーの写真に重ねた LIVE ティッカーを表示した Kyron Studio エディター"><figcaption>テキスト、フォント、デザインを設定できるデスクトップエディター。</figcaption></figure>
+</section>
+<section class="part wrap" id="demo" aria-labelledby="demo-title">
+  <figure><video id="loop" controls muted loop playsinline preload="none" width="1920" height="1080" poster="../demo/kyron-ticker-still-1600.webp" aria-label="港を出るフェリーの映像の上を流れる LIVE ティッカー"><source src="../demo/kyron-ticker-demo.mp4" type="video/mp4"><a href="../demo/kyron-ticker-demo.mp4">プレビュー動画をダウンロード</a></video></figure>
+  <div class="say"><h2 id="demo-title">Kyron Studio の動作を見る</h2><div>
+    <p>Kyron Studio から透過 MOV で保存した LIVE ティッカーを、港を出るフェリーの映像に重ねたものです。ラベルは固定されたまま、テキストは途切れずに繰り返し流れます。</p>
+    <p><a href="../demo/kyron-transparent-sample.mov" download>透過 MOV のサンプルを試す</a> · <a href="https://github.com/srdjankotarlic/kyron-studio/blob/main/docs/VMIX.md">vMix セットアップガイド（英語）</a></p>
+    <p>サンプルは 960 × 540、12 FPS です。本番用の書き出しでは任意のサイズと高いフレームレートに対応します。MOV は透過を保持します。オンエア前に、お使いの vMix で再生とアルファチャンネルの対応を確認してください。</p>
+  </div></div>
+</section>
+<section class="part wrap">
+  <figure><video controls playsinline preload="none" width="1920" height="1080" poster="../demo/kyron-studio-demo.jpg" aria-label="テキスト入力からティッカーの完成までの Kyron Studio"><source src="../demo/kyron-studio-demo-1080p.mp4" type="video/mp4"></video></figure>
+  <div class="say"><h2>テキストから動画へ</h2><div>
+    <p>3 行のテキストを入力し、デザインを選び、動画を保存して、実際の映像に重ねるまで。30 秒、音声なし。</p>
+    <ul><li>流れるティッカーや静止テロップを作成できます。</li><li>15 種類のスタイルから選ぶか、自分のロゴ、アートワーク、フォントを使えます。</li><li>透過 WebM・MOV、または軽量な MP4 で書き出せます。</li></ul>
+  </div></div>
+</section>
+<section class="part wrap">
+  <div class="pair"><figure><img src="../demo/kyron-sports-ticker-1600.webp" width="1600" height="900" loading="lazy" alt="ヨットレースの映像に重ねた、Sports デザインの REGATTA ティッカー"></figure><figure><img src="../demo/kyron-lower-third-1600.webp" width="1600" height="900" loading="lazy" alt="カンファレンスのステージに重ねた、登壇者名と会場、時刻のロワーサード"></figure></div>
+  <div class="say"><h2>Kyron Studio で作れるもの</h2><div><ul><li><strong>ライブ配信のニュースティッカー：</strong>OBS や vMix の配信画面の下部に流れる見出しやスポンサー表示。</li><li><strong>透過ロワーサード：</strong>カンファレンス、礼拝、ポッドキャスト、ウェビナー向けの登壇者名と肩書き。ロゴも入れられます。</li><li><strong>速報・スポーツ用バー：</strong>すぐ使える編集可能な Breaking、News、Sports、Business デザイン。</li><li><strong>会場・LED スクリーン：</strong>ロビー、ステージ、イベントサイン用のループするテキスト。</li><li><strong>動画編集：</strong>Premiere Pro、DaVinci Resolve、Final Cut Pro 用の透過 MOV オーバーレイ。</li></ul></div></div>
+</section>
+<section class="part wrap">
+  <figure class="crop"><img src="../demo/kyron-designs-1540.webp" srcset="../demo/kyron-designs-1540.webp 1540w, ../demo/kyron-designs-3080.webp 3080w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1540" height="1282" loading="lazy" alt="同じテキストを Kyron Studio の 15 種類のティッカーデザインすべてで表示した一覧"></figure>
+  <div class="say"><h2>機能</h2><div><ul><li>編集可能な 15 デザイン：Text only、Studio、Live、News、Breaking、Sports、Business、Rounded、Glass、Outline、Gradient、Diagonal、Double stripe、Neon、Minimal。</li><li>左右へのスクロールまたは固定表示。テキスト一周分をライブプレビューで確認できます。</li><li>PNG、JPG、WebP、SVG のロゴやクライアント素材を読み込み、最大 12 枚の画像レイヤーを使用可能。</li><li>TTF、OTF、WOFF、WOFF2 の独自フォントを読み込めます。</li><li>テキストのみモード：完全に透明な背景の上に文字だけを表示。</li><li>720p、1080p、1440p、4K またはカスタムサイズ、25／30／50／60 FPS。</li><li>プロジェクトと最大 12 個の自作デザインを保存し、Windows でも Mac でも開けます。</li><li>オフラインで動作。透かしもサブスクリプションもありません。</li></ul></div></div>
+</section>
+<section class="part wrap">
+  <figure class="crop"><img src="../demo/kyron-export-1600.webp" srcset="../demo/kyron-export-1600.webp 1600w, ../demo/kyron-export-3200.webp 3200w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1600" height="1080" loading="lazy" alt="形式、フレームサイズ、フレームレートの設定と MP4・MOV・WebM の保存ボタンがある Kyron Studio の書き出しパネル"></figure>
+  <div class="say"><h2>書き出し形式</h2><div><ul><li><strong>アルファ付き WebM VP9：</strong>OBS Studio 向けの軽量な透過オーバーレイ。</li><li><strong>アルファ付き MOV PNG：</strong>vMix や動画編集ソフト向けのロスレス素材。</li><li><strong>アルファ付き MOV ProRes 4444：</strong>ProRes が必要な編集ワークフロー向け。</li><li><strong>MP4 H.264：</strong>不透明な背景の軽量な動画。</li></ul></div></div>
+</section>
+<section class="row wrap"><h2>OBS Studio にティッカーを追加する</h2><div><ol><li>ソースを開き、＋をクリックしてメディアソースを選びます。</li><li>「ローカルファイル」をオンにし、書き出した WebM または MOV を選択します。</li><li>「ループ」をオンにします。</li><li>ソースをカメラより上のレイヤーに置き、画面下部に配置します。</li></ol><p>ブラウザソース、Web サーバー、プラグインは不要です。</p></div></section>
+<section class="row wrap"><h2>vMix にロワーサードを追加する</h2><div><ol><li>Add Input をクリックし、Video を選んで書き出した MOV を選択します。</li><li>入力の設定で Loop をオンにします。</li><li>入力を番組の上のオーバーレイチャンネルに載せます。</li></ol></div></section>
+<section class="row wrap"><h2>動作環境</h2><div><ul><li>Windows 10 または 11（64 ビット）。</li><li>Apple シリコン搭載 Mac の macOS 13 以降。</li><li>動画エンジンを同梱。書き出しにインターネット接続は不要です。</li></ul></div></section>
+<section class="row wrap"><h2>よくある質問</h2><div><h3>OBS にスクロールするティッカーを追加するには？</h3><p>WebM または MOV のティッカーを書き出し、OBS でメディアソースを追加してファイルを選び、「ループ」をオンにします。ブラウザソース、Web サーバー、プラグインは不要です。</p><h3>vMix でロワーサードを使うには？</h3><p>書き出した MOV をビデオ入力として追加し、Loop をオンにして、番組の上のオーバーレイチャンネルに載せます。</p><h3>透過を保持できる形式は？</h3><p>WebM VP9 と MOV（PNG または ProRes 4444）はアルファチャンネルを保持します。MP4 H.264 は透過なしです。</p><h3>Kyron Studio にインターネット接続は必要ですか？</h3><p>いいえ。オフラインで動画を書き出せ、書き出したファイルもネットワークなしで再生できます。</p><h3>サブスクリプションですか？</h3><p>いいえ。Windows と Mac の公式インストーラーは買い切りで $5、透かしはありません。</p></div></section>
+<section class="row wrap"><h2>購入後の流れ</h2><div><p>GitHub Sponsors で購入した場合は以下の手順に従ってください。itch.io または Gumroad で購入した場合は領収書のダウンロードリンクをご利用ください。</p><ol><li>同じアカウントで GitHub からの招待を承認してください。届くまで時間がかかる場合があります。</li><li>インストーラーを開き、Windows 10/11 x64 か Apple Silicon Mac を選びます。</li></ol><p>Windows と Mac 向けの Kyron Studio 公式インストーラー。</p><p><a href="https://github.com/protimer-downloads/kyron-installers/releases/tag/kyron-v2.0.2">Kyron Studio のダウンロードを開く</a> · <a href="https://github.com/protimer-downloads/installers/releases/tag/kyron-v2.0.2">以前の購入分を開く</a></p><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">ダウンロードのサポート</a></p></div></section>
+<section class="row wrap"><h2>ライブイベントのディレクターが開発</h2><div><p>ライブイベントのディレクターを務める <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a> です。本番前に制作チームが背景の透けるテロップをオフラインで準備できるように Kyron Studio を作りました。</p><p>ほかに、登壇者のスライド用の <a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a>、カメラの前で原稿を読むための <a href="https://srdjankotarlic.github.io/prompterdeck/">PrompterDeck</a>、ステージの時計になる <a href="https://srdjankotarlic.github.io/protimer/ja/">ProTimer</a> も作っています。</p><p><a href="https://www.producthunt.com/posts/kyron-studio?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-kyron-studio"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1346241&amp;theme=dark" alt="Kyron Studio on Product Hunt" width="250" height="54" loading="lazy"></a></p></div></section>
+</main>
+<footer class="foot"><div class="wrap"><p>画像は Kyron Studio の実際の画面と書き出し結果です。表示されているテキストは架空のものです。映像：Nick Hawkes、Boris Hamer、Henri Mathieu-Saint-Laurent（<a href="https://www.pexels.com/license/">Pexels</a>）。</p></div></footer>
+<script>
+// The ticker starts when it is on screen, without the player bar that would cover it. A click or the Tab key brings the bar back.
+(function(v){if(!v||!window.IntersectionObserver||matchMedia('(prefers-reduced-motion:reduce)').matches)return;v.controls=false;v.tabIndex=0;v.onclick=v.onfocus=function(){v.controls=true};
+new IntersectionObserver(function(e){e[0].isIntersecting?v.play().catch(function(){v.controls=true}):v.pause()},{threshold:.35}).observe(v)})(document.getElementById('loop'));
+</script>
 </body>
 </html>

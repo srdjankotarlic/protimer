@@ -1,17 +1,34 @@
-:root{color-scheme:dark;background:#101416;color:#f3f4ef;font:17px/1.6 system-ui,sans-serif}
-body{margin:0}
-main{max-width:850px;margin:auto;padding:clamp(24px,7vw,90px)}
-header,nav,.checkout{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-header{justify-content:space-between;padding-bottom:20px;border-bottom:1px solid #3c4641}
-nav a[aria-current=page]{font-weight:700;color:#f3f4ef}
-h1{font-size:clamp(40px,7vw,76px);font-weight:750;letter-spacing:-.045em;line-height:1.04;margin:48px 0 24px;max-width:14ch}
-.lead{font-size:clamp(19px,3vw,24px);max-width:36ch}
-a{color:#c5ff8a;text-underline-offset:4px}
-a:focus-visible{outline:2px solid white;outline-offset:5px}
-.button{display:inline-block;border-radius:8px;background:#c5ff8a;color:#111914;padding:12px 20px;text-decoration:none;font-weight:750}
-section{margin-top:36px;padding-top:12px;border-top:1px solid #3c4641}
-li+li{margin-top:8px}
-
-figure{margin:24px 0}
-figure img,figure video{display:block;max-width:100%;height:auto;border:1px solid #3c4641;border-radius:8px}
-figcaption{color:#b7c3be;font-size:.9rem;margin-top:10px}
+/* Kyron Studio: a black page, off-white text and the app's own pictures on the same black. */
+:root{color-scheme:dark;--bg:#0c0c0c;--text:#f5f5f7;--sub:#a8a8ad;--line:#303033;font:18px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid #fff;outline-offset:4px}
+img,video{display:block;max-width:100%;height:auto}h1,h2,h3,p,figure,ul,ol{margin:0}
+h1,h2,h3{font-weight:500;letter-spacing:-.015em;line-height:1.1;text-wrap:balance}strong{font-weight:500}
+h1{font-size:clamp(36px,5.3vw,76px);line-height:1.04;max-width:17em}h2{font-size:clamp(28px,3.1vw,44px)}h3{font-size:20px;letter-spacing:0;line-height:1.3}
+.wrap{width:min(1320px,100% - 64px);margin-inline:auto}
+.skip{position:absolute;left:20px;top:12px;padding:8px 16px;transform:translateY(-200%);background:#fff;color:#111;z-index:60}.skip:focus{transform:none}
+.bar{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px 28px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:20px;font-weight:500}.brand img{width:28px;height:28px}
+.button{display:inline-flex;align-items:center;min-height:52px;padding:12px 24px;text-decoration:none;font-weight:500;border:1px solid #6e6e73}.button:hover{border-color:#fff}
+.solid{background:#f5f5f7;border-color:#f5f5f7;color:#111}.solid:hover{background:#fff}
+.checkout{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px}.note{color:var(--sub);font-size:16px;margin-top:16px}
+:lang(ja) :is(h1,h2,h3){word-break:auto-phrase}:lang(ko) :is(h1,h2,h3,p,li){word-break:keep-all}
+/* opening */
+.open{padding-top:64px;text-align:center}.open h1{margin-inline:auto}.lead{max-width:34em;margin:22px auto 0;color:var(--sub);font-size:21px;text-wrap:pretty}
+.open figure{padding-bottom:88px}.open img{width:100%}figcaption{color:var(--sub);font-size:16px;margin-top:-8px}
+/* one picture, one thing it does */
+.part{padding-bottom:120px;scroll-margin-top:20px}.part figure img,.part figure video{width:100%}.part figure video{background:#161617}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.say{display:grid;grid-template-columns:1fr 1.35fr;gap:16px 72px;margin-top:36px;color:var(--sub)}.say h2,.say strong{color:var(--text)}.say p,.say li{max-width:40em}.say p+p,.say p+ul{margin-top:.9em}
+ul,ol{padding-left:1.15em}li{padding:4px 0}
+/* plain facts */
+.row{display:grid;grid-template-columns:1fr 1.35fr;gap:24px 72px;padding-block:64px;border-top:1px solid var(--line);scroll-margin-top:8px}
+.row p,.row li{max-width:40em}.row p+p,.row ul+p,.row ol+p,.row p+ol,.row h3+p{margin-top:.9em}.row p+h3{margin-top:1.6em}.row h3+p{margin-top:.4em;color:var(--sub)}
+.foot{border-top:1px solid var(--line);color:var(--sub);font-size:15px;padding-block:32px 56px}.foot p{max-width:62em}
+@media(max-width:860px){:root{font-size:17px}.wrap{width:calc(100% - 40px)}.say,.row,.pair{grid-template-columns:minmax(0,1fr)}
+.open{padding-top:26px;text-align:left}.lead{font-size:18px;margin-inline:0}.checkout{justify-content:flex-start}.open figure,.part .crop{overflow:hidden;margin-right:-20px}.open figure{padding-bottom:56px}.open img,.part .crop img{width:640px;max-width:none;margin-left:-34px}
+.part{padding-bottom:80px}.say{margin-top:24px}.row{padding-block:48px}}
+@media(max-width:480px){.checkout .button{width:100%;justify-content:center;text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

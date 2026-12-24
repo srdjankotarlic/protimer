@@ -12,7 +12,7 @@
   <meta property="og:title" content="Kyron Studio: OBS·vMix용 뉴스 티커 및 로어 서드 제작 도구">
   <meta property="og:description" content="스크롤 뉴스 티커와 투명 로어 서드를 Windows와 Mac에서 오프라인으로 만드세요. 알파가 있는 WebM·MOV 또는 MP4를 720p~4K로 내보낼 수 있습니다.">
   <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png">
-  <meta property="og:image:alt" content="텍스트 설정, 투명 실시간 미리보기, 티커 디자인이 보이는 Kyron Studio 편집기">
+  <meta property="og:image:alt" content="텍스트 설정과 실시간 미리보기 속 여객선 사진 위의 LIVE 티커가 보이는 Kyron Studio 편집기">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@SKotarlic">
   <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/">
@@ -51,6 +51,15 @@
         "priceCurrency": "USD",
         "url": "https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312"
       }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Kyron Studio: from three lines of text to a ticker over live footage",
+      "description": "Kyron Studio에 세 줄을 입력하고 디자인을 골라 영상을 저장합니다. 이어서 내보낸 그래픽을 여객선, 요트 경기, 컨퍼런스 무대 영상 위에 올려 보여 줍니다.",
+      "thumbnailUrl": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-demo.jpg",
+      "uploadDate": "2026-12-24T12:00:00+01:00",
+      "duration": "PT30S",
+      "contentUrl": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-demo-1080p.mp4"
     },
     {
       "@type": "FAQPage",
@@ -100,6 +109,7 @@
   ]
 }
 </script>
+  <link rel="icon" type="image/png" href="../icon.png">
   <link rel="stylesheet" href=".././style.css">
 <!-- i18n:style -->
 <style>
@@ -116,36 +126,59 @@
 <script defer src="https://srdjankotarlic.github.io/measure.js" data-site="85478251-37a9-4b6a-b9f1-23c482b2c2d3"></script>
 </head>
 <body>
-  <main>
-    <header><strong>Kyron Studio</strong><nav aria-label="언어"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>한국어</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="../sr/">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="./" aria-current="page">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
-    <h1>OBS·vMix용 뉴스 티커 및 로어 서드 제작 도구</h1>
-    <p class="lead">텍스트, 브랜드, 클라이언트 그래픽을 넣고, 라이브 행사나 화면, 편집에 바로 쓸 수 있는 영상으로 내보내세요.</p>
-    <div class="checkout">
-      <a class="button" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312">GitHub Sponsors · $5 일시불</a>
-      <a href="https://srdjankotarlic.itch.io/kyron-studio?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=kyron&amp;utm_content=kyron_studio_index_1">itch.io · $5+ · 결제 후 즉시 다운로드</a>
-      <a href="https://kotagimna.gumroad.com/l/kyron-studio">Gumroad</a>
-    </div>
-    <p>GitHub Sponsors에서는 개인 GitHub 계정으로 결제하세요. 다운로드 초대장이 도착하기까지 시간이 걸릴 수 있습니다.</p>
-    <p>Windows와 Mac용 Kyron Studio 공식 설치 파일.</p>
-    <p><a href="https://github.com/protimer-downloads/kyron-installers/releases/tag/kyron-v2.0.2">Kyron Studio 다운로드 열기</a> · <a href="https://github.com/protimer-downloads/installers/releases/tag/kyron-v2.0.2">이전 구매 열기</a></p>
-    <p><a href="https://www.producthunt.com/posts/kyron-studio?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-kyron-studio"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1346241&amp;theme=dark" alt="Kyron Studio on Product Hunt" width="250" height="54"></a></p>
-    <section id="demo" aria-labelledby="demo-title">
-      <h2 id="demo-title">Kyron Studio 실제 작동 보기</h2>
-      <figure><img src="../demo/kyron-studio-interface.png" width="1600" alt="텍스트 설정, 투명 실시간 미리보기, 티커 디자인을 보여 주는 Kyron Studio 편집기" loading="lazy"><figcaption>텍스트, 글꼴, 디자인을 조절하는 데스크톱 편집기.</figcaption></figure>
-      <figure><video controls playsinline preload="metadata" width="960" height="540" poster="../demo/kyron-ticker-demo.gif"><source src="../demo/kyron-ticker-demo.mp4" type="video/mp4"><a href="../demo/kyron-ticker-demo.mp4">미리보기 영상 내려받기</a></video><figcaption>샘플 배경 위로 흐르는 LIVE 티커. Kyron Studio로 렌더링했습니다.</figcaption></figure>
-      <p><a href="../demo/kyron-transparent-sample.mov" download>투명 MOV 샘플 사용해 보기</a> · <a href="https://github.com/srdjankotarlic/kyron-studio/blob/main/docs/VMIX.md">vMix 설정 가이드(영어)</a></p>
-      <p>샘플은 960 × 540, 12 FPS입니다. 실제 제작용 내보내기는 원하는 크기와 더 높은 프레임 레이트를 지원합니다. MOV는 투명도를 유지합니다. 방송 전에 사용하는 vMix에서 재생과 알파 채널 지원을 확인하세요.</p>
-    </section>
-    <section><h2>텍스트에서 영상까지</h2><ul><li>흐르는 티커나 고정 하단 자막을 만드세요.</li><li>15가지 스타일 중에서 고르거나 직접 가진 로고, 그래픽, 글꼴을 사용하세요.</li><li>투명 WebM·MOV 또는 용량이 작은 MP4로 내보내세요.</li></ul></section>
-    <section><h2>Kyron Studio로 만드는 것</h2><ul><li><strong>라이브 방송 뉴스 티커:</strong> OBS나 vMix 방송 화면 하단을 흐르는 헤드라인 또는 스폰서 문구.</li><li><strong>투명 로어 서드:</strong> 컨퍼런스, 예배, 팟캐스트, 웨비나용 발표자 이름과 직함. 로고도 넣을 수 있습니다.</li><li><strong>속보 및 스포츠 바:</strong> 바로 쓸 수 있는 편집 가능한 Breaking, News, Sports, Business 디자인.</li><li><strong>행사장 및 LED 스크린:</strong> 로비, 무대, 행사 사이니지용 반복 텍스트.</li><li><strong>영상 편집:</strong> Premiere Pro, DaVinci Resolve, Final Cut Pro용 투명 MOV 오버레이.</li></ul></section>
-    <section><h2>기능</h2><ul><li>편집 가능한 15가지 디자인: Text only, Studio, Live, News, Breaking, Sports, Business, Rounded, Glass, Outline, Gradient, Diagonal, Double stripe, Neon, Minimal.</li><li>왼쪽 또는 오른쪽 스크롤, 또는 고정 텍스트. 전체 텍스트 한 바퀴를 실시간 미리보기로 확인할 수 있습니다.</li><li>PNG, JPG, WebP, SVG 로고와 고객 아트워크를 가져와 최대 12개의 이미지 레이어로 사용.</li><li>TTF, OTF, WOFF, WOFF2 글꼴을 직접 가져올 수 있습니다.</li><li>텍스트 전용 모드: 완전히 투명한 배경 위에 글자만 표시.</li><li>720p, 1080p, 1440p, 4K 또는 사용자 지정 크기, 25/30/50/60 FPS.</li><li>프로젝트와 최대 12개의 나만의 디자인을 저장하고 Windows나 Mac에서 열 수 있습니다.</li><li>오프라인으로 작동합니다. 워터마크도 구독도 없습니다.</li></ul></section>
-    <section><h2>내보내기 형식</h2><ul><li><strong>알파 포함 WebM VP9:</strong> OBS Studio용 가벼운 투명 오버레이.</li><li><strong>알파 포함 MOV PNG:</strong> vMix와 영상 편집기용 무손실 그래픽.</li><li><strong>알파 포함 MOV ProRes 4444:</strong> ProRes가 필요한 편집 워크플로.</li><li><strong>MP4 H.264:</strong> 불투명한 배경의 가벼운 영상.</li></ul></section>
-    <section><h2>OBS Studio에 티커 추가하기</h2><ol><li>소스를 열고 +를 클릭한 다음 미디어 소스를 선택합니다.</li><li>로컬 파일을 켜고 내보낸 WebM 또는 MOV를 선택합니다.</li><li>반복을 켭니다.</li><li>소스를 카메라보다 위에 두고 화면 하단에 배치합니다.</li></ol><p>브라우저 소스, 웹 서버, 플러그인은 필요 없습니다.</p></section>
-    <section><h2>vMix에 로어 서드 추가하기</h2><ol><li>Add Input을 클릭하고 Video를 선택한 뒤 내보낸 MOV를 고릅니다.</li><li>입력 설정에서 Loop를 켭니다.</li><li>입력을 프로그램 위의 오버레이 채널에 올립니다.</li></ol></section>
-    <section><h2>시스템 요구 사항</h2><ul><li>Windows 10 또는 11, 64비트.</li><li>Apple Silicon Mac의 macOS 13 이상.</li><li>비디오 엔진이 포함되어 있습니다. 영상을 만들 때 인터넷 연결이 필요 없습니다.</li></ul></section>
-    <section><h2>자주 묻는 질문</h2><h3>OBS에 스크롤 티커를 추가하려면?</h3><p>WebM 또는 MOV 티커를 내보내고, OBS에서 미디어 소스를 추가해 파일을 선택한 뒤 반복을 켭니다. 브라우저 소스, 웹 서버, 플러그인은 필요 없습니다.</p><h3>vMix에서 로어 서드를 사용하려면?</h3><p>내보낸 MOV를 비디오 입력으로 추가하고 Loop를 켠 다음, 프로그램 위의 오버레이 채널에 올립니다.</p><h3>어떤 형식이 투명도를 유지하나요?</h3><p>WebM VP9와 MOV(PNG 또는 ProRes 4444)는 알파 채널을 유지합니다. MP4 H.264는 투명도가 없습니다.</p><h3>Kyron Studio는 인터넷이 필요한가요?</h3><p>아니요. 오프라인으로 영상을 만들며, 내보낸 파일도 네트워크 없이 재생됩니다.</p><h3>구독형인가요?</h3><p>아니요. 공식 Windows·Mac 설치 파일은 $5 일회성 결제이며 워터마크가 없습니다.</p></section>
-    <section><h2>구매 후 안내</h2><p>GitHub Sponsors에서 구매했다면 아래 단계를 따르세요. itch.io 또는 Gumroad에서 구매했다면 영수증에 있는 다운로드 링크를 이용하세요.</p><ol><li>같은 계정으로 GitHub 초대를 수락하세요. 전달까지 시간이 걸릴 수 있습니다.</li><li>설치 파일을 열고 Windows 10/11 x64 또는 Apple Silicon Mac을 선택하세요.</li></ol><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">다운로드 지원</a></p></section>
-    <section><h2>라이브 행사 연출자가 직접 만든 앱</h2><p>저는 라이브 행사 연출자 <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>입니다. 제작팀이 행사 전에 인터넷 연결 없이 투명 배경의 하단 자막을 만들 수 있도록 Kyron Studio를 개발했습니다.</p></section>
-  </main>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="bar wrap"><a class="brand" href="./"><img src="../icon.png" width="28" height="28" alt="">Kyron Studio</a><nav aria-label="언어"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>한국어</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="../sr/">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="./" aria-current="page">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
+<main id="main">
+<section class="open wrap" aria-labelledby="intro">
+  <h1 id="intro">OBS·vMix용 뉴스 티커 및 로어 서드 제작 도구</h1>
+  <p class="lead">문구를 입력하고 디자인을 골라 배경이 투명한 반복 영상으로 저장하세요. OBS나 vMix에서 카메라 화면 위에 올리면 됩니다. 모든 작업은 행사 전에 내 컴퓨터에서 끝납니다.</p>
+  <div class="checkout">
+    <a class="button solid" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312">GitHub Sponsors · $5 일시불</a>
+    <a class="button" href="https://srdjankotarlic.itch.io/kyron-studio?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=kyron&amp;utm_content=kyron_studio_index_1">itch.io · $5+ · 결제 후 즉시 다운로드</a>
+    <a class="button" href="https://kotagimna.gumroad.com/l/kyron-studio">Gumroad</a>
+  </div>
+  <p class="note">GitHub Sponsors에서는 개인 GitHub 계정으로 결제하세요. 다운로드 초대장이 도착하기까지 시간이 걸릴 수 있습니다.</p>
+  <figure><img src="../demo/kyron-studio-interface-1600.webp" srcset="../demo/kyron-studio-interface-1600.webp 1600w, ../demo/kyron-studio-interface-3200.webp 3200w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1600" height="1000" fetchpriority="high" alt="텍스트 설정과 실시간 미리보기 속 여객선 사진 위의 LIVE 티커가 보이는 Kyron Studio 편집기"><figcaption>텍스트, 글꼴, 디자인을 조절하는 데스크톱 편집기.</figcaption></figure>
+</section>
+<section class="part wrap" id="demo" aria-labelledby="demo-title">
+  <figure><video id="loop" controls muted loop playsinline preload="none" width="1920" height="1080" poster="../demo/kyron-ticker-still-1600.webp" aria-label="항구를 떠나는 여객선 위로 흐르는 LIVE 티커"><source src="../demo/kyron-ticker-demo.mp4" type="video/mp4"><a href="../demo/kyron-ticker-demo.mp4">미리보기 영상 내려받기</a></video></figure>
+  <div class="say"><h2 id="demo-title">Kyron Studio 실제 작동 보기</h2><div>
+    <p>Kyron Studio에서 투명 MOV로 저장한 LIVE 티커를 항구를 떠나는 여객선 영상 위에 올린 모습입니다. 라벨은 그대로 있고, 문구는 끊김 없이 다시 이어집니다.</p>
+    <p><a href="../demo/kyron-transparent-sample.mov" download>투명 MOV 샘플 사용해 보기</a> · <a href="https://github.com/srdjankotarlic/kyron-studio/blob/main/docs/VMIX.md">vMix 설정 가이드(영어)</a></p>
+    <p>샘플은 960 × 540, 12 FPS입니다. 실제 제작용 내보내기는 원하는 크기와 더 높은 프레임 레이트를 지원합니다. MOV는 투명도를 유지합니다. 방송 전에 사용하는 vMix에서 재생과 알파 채널 지원을 확인하세요.</p>
+  </div></div>
+</section>
+<section class="part wrap">
+  <figure><video controls playsinline preload="none" width="1920" height="1080" poster="../demo/kyron-studio-demo.jpg" aria-label="문구 입력부터 완성된 티커까지 보여 주는 Kyron Studio"><source src="../demo/kyron-studio-demo-1080p.mp4" type="video/mp4"></video></figure>
+  <div class="say"><h2>텍스트에서 영상까지</h2><div>
+    <p>세 줄을 입력하고, 디자인을 고르고, 영상을 저장한 뒤 실제 영상 위에 올린 결과까지. 30초, 소리 없음.</p>
+    <ul><li>흐르는 티커나 고정 하단 자막을 만드세요.</li><li>15가지 스타일 중에서 고르거나 직접 가진 로고, 그래픽, 글꼴을 사용하세요.</li><li>투명 WebM·MOV 또는 용량이 작은 MP4로 내보내세요.</li></ul>
+  </div></div>
+</section>
+<section class="part wrap">
+  <div class="pair"><figure><img src="../demo/kyron-sports-ticker-1600.webp" width="1600" height="900" loading="lazy" alt="요트 경기 영상 위에 올린 Sports 디자인의 REGATTA 티커"></figure><figure><img src="../demo/kyron-lower-third-1600.webp" width="1600" height="900" loading="lazy" alt="컨퍼런스 무대 위에 올린 발표자 이름, 장소, 시간 로어 서드"></figure></div>
+  <div class="say"><h2>Kyron Studio로 만드는 것</h2><div><ul><li><strong>라이브 방송 뉴스 티커:</strong> OBS나 vMix 방송 화면 하단을 흐르는 헤드라인 또는 스폰서 문구.</li><li><strong>투명 로어 서드:</strong> 컨퍼런스, 예배, 팟캐스트, 웨비나용 발표자 이름과 직함. 로고도 넣을 수 있습니다.</li><li><strong>속보 및 스포츠 바:</strong> 바로 쓸 수 있는 편집 가능한 Breaking, News, Sports, Business 디자인.</li><li><strong>행사장 및 LED 스크린:</strong> 로비, 무대, 행사 사이니지용 반복 텍스트.</li><li><strong>영상 편집:</strong> Premiere Pro, DaVinci Resolve, Final Cut Pro용 투명 MOV 오버레이.</li></ul></div></div>
+</section>
+<section class="part wrap">
+  <figure class="crop"><img src="../demo/kyron-designs-1540.webp" srcset="../demo/kyron-designs-1540.webp 1540w, ../demo/kyron-designs-3080.webp 3080w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1540" height="1282" loading="lazy" alt="같은 문구를 Kyron Studio의 15가지 티커 디자인으로 모두 보여 주는 이미지"></figure>
+  <div class="say"><h2>기능</h2><div><ul><li>편집 가능한 15가지 디자인: Text only, Studio, Live, News, Breaking, Sports, Business, Rounded, Glass, Outline, Gradient, Diagonal, Double stripe, Neon, Minimal.</li><li>왼쪽 또는 오른쪽 스크롤, 또는 고정 텍스트. 전체 텍스트 한 바퀴를 실시간 미리보기로 확인할 수 있습니다.</li><li>PNG, JPG, WebP, SVG 로고와 고객 아트워크를 가져와 최대 12개의 이미지 레이어로 사용.</li><li>TTF, OTF, WOFF, WOFF2 글꼴을 직접 가져올 수 있습니다.</li><li>텍스트 전용 모드: 완전히 투명한 배경 위에 글자만 표시.</li><li>720p, 1080p, 1440p, 4K 또는 사용자 지정 크기, 25/30/50/60 FPS.</li><li>프로젝트와 최대 12개의 나만의 디자인을 저장하고 Windows나 Mac에서 열 수 있습니다.</li><li>오프라인으로 작동합니다. 워터마크도 구독도 없습니다.</li></ul></div></div>
+</section>
+<section class="part wrap">
+  <figure class="crop"><img src="../demo/kyron-export-1600.webp" srcset="../demo/kyron-export-1600.webp 1600w, ../demo/kyron-export-3200.webp 3200w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1600" height="1080" loading="lazy" alt="형식, 프레임 크기, 프레임 레이트와 MP4·MOV·WebM 버튼이 있는 Kyron Studio 내보내기 패널"></figure>
+  <div class="say"><h2>내보내기 형식</h2><div><ul><li><strong>알파 포함 WebM VP9:</strong> OBS Studio용 가벼운 투명 오버레이.</li><li><strong>알파 포함 MOV PNG:</strong> vMix와 영상 편집기용 무손실 그래픽.</li><li><strong>알파 포함 MOV ProRes 4444:</strong> ProRes가 필요한 편집 워크플로.</li><li><strong>MP4 H.264:</strong> 불투명한 배경의 가벼운 영상.</li></ul></div></div>
+</section>
+<section class="row wrap"><h2>OBS Studio에 티커 추가하기</h2><div><ol><li>소스를 열고 +를 클릭한 다음 미디어 소스를 선택합니다.</li><li>로컬 파일을 켜고 내보낸 WebM 또는 MOV를 선택합니다.</li><li>반복을 켭니다.</li><li>소스를 카메라보다 위에 두고 화면 하단에 배치합니다.</li></ol><p>브라우저 소스, 웹 서버, 플러그인은 필요 없습니다.</p></div></section>
+<section class="row wrap"><h2>vMix에 로어 서드 추가하기</h2><div><ol><li>Add Input을 클릭하고 Video를 선택한 뒤 내보낸 MOV를 고릅니다.</li><li>입력 설정에서 Loop를 켭니다.</li><li>입력을 프로그램 위의 오버레이 채널에 올립니다.</li></ol></div></section>
+<section class="row wrap"><h2>시스템 요구 사항</h2><div><ul><li>Windows 10 또는 11, 64비트.</li><li>Apple Silicon Mac의 macOS 13 이상.</li><li>비디오 엔진이 포함되어 있습니다. 영상을 만들 때 인터넷 연결이 필요 없습니다.</li></ul></div></section>
+<section class="row wrap"><h2>자주 묻는 질문</h2><div><h3>OBS에 스크롤 티커를 추가하려면?</h3><p>WebM 또는 MOV 티커를 내보내고, OBS에서 미디어 소스를 추가해 파일을 선택한 뒤 반복을 켭니다. 브라우저 소스, 웹 서버, 플러그인은 필요 없습니다.</p><h3>vMix에서 로어 서드를 사용하려면?</h3><p>내보낸 MOV를 비디오 입력으로 추가하고 Loop를 켠 다음, 프로그램 위의 오버레이 채널에 올립니다.</p><h3>어떤 형식이 투명도를 유지하나요?</h3><p>WebM VP9와 MOV(PNG 또는 ProRes 4444)는 알파 채널을 유지합니다. MP4 H.264는 투명도가 없습니다.</p><h3>Kyron Studio는 인터넷이 필요한가요?</h3><p>아니요. 오프라인으로 영상을 만들며, 내보낸 파일도 네트워크 없이 재생됩니다.</p><h3>구독형인가요?</h3><p>아니요. 공식 Windows·Mac 설치 파일은 $5 일회성 결제이며 워터마크가 없습니다.</p></div></section>
+<section class="row wrap"><h2>구매 후 안내</h2><div><p>GitHub Sponsors에서 구매했다면 아래 단계를 따르세요. itch.io 또는 Gumroad에서 구매했다면 영수증에 있는 다운로드 링크를 이용하세요.</p><ol><li>같은 계정으로 GitHub 초대를 수락하세요. 전달까지 시간이 걸릴 수 있습니다.</li><li>설치 파일을 열고 Windows 10/11 x64 또는 Apple Silicon Mac을 선택하세요.</li></ol><p>Windows와 Mac용 Kyron Studio 공식 설치 파일.</p><p><a href="https://github.com/protimer-downloads/kyron-installers/releases/tag/kyron-v2.0.2">Kyron Studio 다운로드 열기</a> · <a href="https://github.com/protimer-downloads/installers/releases/tag/kyron-v2.0.2">이전 구매 열기</a></p><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">다운로드 지원</a></p></div></section>
+<section class="row wrap"><h2>라이브 행사 연출자가 직접 만든 앱</h2><div><p>저는 라이브 행사 연출자 <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>입니다. 제작팀이 행사 전에 인터넷 연결 없이 투명 배경의 하단 자막을 만들 수 있도록 Kyron Studio를 개발했습니다.</p><p>발표자 슬라이드용 <a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a>, 카메라 앞에서 원고를 읽기 위한 <a href="https://srdjankotarlic.github.io/prompterdeck/">PrompterDeck</a>, 무대 시계용 <a href="https://srdjankotarlic.github.io/protimer/ko/">ProTimer</a>도 만들고 있습니다.</p><p><a href="https://www.producthunt.com/posts/kyron-studio?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-kyron-studio"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1346241&amp;theme=dark" alt="Kyron Studio on Product Hunt" width="250" height="54" loading="lazy"></a></p></div></section>
+</main>
+<footer class="foot"><div class="wrap"><p>이미지는 Kyron Studio의 실제 화면과 내보낸 결과입니다. 그 안의 문구는 지어낸 것입니다. 영상: <a href="https://www.pexels.com/license/">Pexels</a>의 Nick Hawkes, Boris Hamer, Henri Mathieu-Saint-Laurent.</p></div></footer>
+<script>
+// The ticker starts when it is on screen, without the player bar that would cover it. A click or the Tab key brings the bar back.
+(function(v){if(!v||!window.IntersectionObserver||matchMedia('(prefers-reduced-motion:reduce)').matches)return;v.controls=false;v.tabIndex=0;v.onclick=v.onfocus=function(){v.controls=true};
+new IntersectionObserver(function(e){e[0].isIntersecting?v.play().catch(function(){v.controls=true}):v.pause()},{threshold:.35}).observe(v)})(document.getElementById('loop'));
+</script>
 </body>
 </html>
