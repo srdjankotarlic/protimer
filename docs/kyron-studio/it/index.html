@@ -12,7 +12,7 @@
   <meta property="og:title" content="Kyron Studio: crea ticker di notizie e sottopancia per OBS e vMix">
   <meta property="og:description" content="Crea ticker di notizie scorrevoli e sottopancia trasparenti offline su Windows e Mac. Esporta WebM o MOV con alfa, oppure MP4, da 720p a 4K.">
   <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png">
-  <meta property="og:image:alt" content="Editor di Kyron Studio con controlli del testo, anteprima trasparente dal vivo e design dei ticker">
+  <meta property="og:image:alt" content="Editor di Kyron Studio con i controlli del testo e un ticker LIVE sull’immagine di un traghetto nell’anteprima dal vivo">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@SKotarlic">
   <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/kyron-studio/it/">
@@ -51,6 +51,15 @@
         "priceCurrency": "USD",
         "url": "https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312"
       }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Kyron Studio: from three lines of text to a ticker over live footage",
+      "description": "Si scrivono tre righe in Kyron Studio, si sceglie un design e si salva il video. Poi le grafiche esportate scorrono sulle riprese di un traghetto, di una regata e del palco di una conferenza.",
+      "thumbnailUrl": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-demo.jpg",
+      "uploadDate": "2026-12-24T12:00:00+01:00",
+      "duration": "PT30S",
+      "contentUrl": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-demo-1080p.mp4"
     },
     {
       "@type": "FAQPage",
@@ -100,6 +109,7 @@
   ]
 }
 </script>
+  <link rel="icon" type="image/png" href="../icon.png">
   <link rel="stylesheet" href=".././style.css">
 <!-- i18n:style -->
 <style>
@@ -116,36 +126,59 @@
 <script defer src="https://srdjankotarlic.github.io/measure.js" data-site="85478251-37a9-4b6a-b9f1-23c482b2c2d3"></script>
 </head>
 <body>
-  <main>
-    <header><strong>Kyron Studio</strong><nav aria-label="Lingua"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Italiano</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="../sr/">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="./" aria-current="page">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
-    <h1>Crea ticker di notizie e sottopancia per OBS e vMix</h1>
-    <p class="lead">Aggiungi il tuo testo, il tuo marchio e la grafica del cliente. Esporta un video pronto per il tuo show dal vivo, uno schermo o il montaggio.</p>
-    <div class="checkout">
-      <a class="button" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312">GitHub Sponsors · $5 una tantum</a>
-      <a href="https://srdjankotarlic.itch.io/kyron-studio?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=kyron&amp;utm_content=kyron_studio_index_1">itch.io · $5+ · Download immediato dopo il pagamento</a>
-      <a href="https://kotagimna.gumroad.com/l/kyron-studio">Gumroad</a>
-    </div>
-    <p>Per GitHub Sponsors usa un account GitHub personale. L’invito per il download potrebbe richiedere un po’ di tempo.</p>
-    <p>Installer ufficiali di Kyron Studio per Windows e Mac.</p>
-    <p><a href="https://github.com/protimer-downloads/kyron-installers/releases/tag/kyron-v2.0.2">Apri i download di Kyron Studio</a> · <a href="https://github.com/protimer-downloads/installers/releases/tag/kyron-v2.0.2">Apri gli acquisti precedenti</a></p>
-    <p><a href="https://www.producthunt.com/posts/kyron-studio?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-kyron-studio"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1346241&amp;theme=dark" alt="Kyron Studio on Product Hunt" width="250" height="54"></a></p>
-    <section id="demo" aria-labelledby="demo-title">
-      <h2 id="demo-title">Kyron Studio in azione</h2>
-      <figure><img src="../demo/kyron-studio-interface.png" width="1600" alt="Editor di Kyron Studio con controlli di testo, anteprima trasparente dal vivo e modelli di crawl" loading="lazy"><figcaption>L’editor desktop con i controlli di testo, font e design.</figcaption></figure>
-      <figure><video controls playsinline preload="metadata" width="960" height="540" poster="../demo/kyron-ticker-demo.gif"><source src="../demo/kyron-ticker-demo.mp4" type="video/mp4"><a href="../demo/kyron-ticker-demo.mp4">Scarica l’anteprima video</a></video><figcaption>Un crawl LIVE scorrevole su uno sfondo di esempio, renderizzato con Kyron Studio.</figcaption></figure>
-      <p><a href="../demo/kyron-transparent-sample.mov" download>Prova l’esempio MOV trasparente</a> · <a href="https://github.com/srdjankotarlic/kyron-studio/blob/main/docs/VMIX.md">Guida alla configurazione di vMix (in inglese)</a></p>
-      <p>L’esempio è 960 × 540 a 12 FPS. Le esportazioni di produzione supportano dimensioni personalizzate e frame rate più alti. Il MOV mantiene la trasparenza. Verifica la riproduzione e il supporto del canale alfa nella tua installazione di vMix prima di andare in onda.</p>
-    </section>
-    <section><h2>Dal testo al video</h2><ul><li>Crea un crawl scorrevole o un sottopancia statico.</li><li>Scegli tra 15 stili o usa i tuoi loghi, grafiche e font.</li><li>Esporta WebM e MOV trasparenti o MP4 compatto.</li></ul></section>
-    <section><h2>Cosa si crea con Kyron Studio</h2><ul><li><strong>Ticker di notizie per le dirette:</strong> una riga di titoli o sponsor che scorre in basso in uno stream OBS o vMix.</li><li><strong>Sottopancia trasparenti:</strong> nomi e ruoli dei relatori per conferenze, funzioni religiose, podcast e webinar, con il tuo logo.</li><li><strong>Barre per ultime notizie e sport:</strong> design modificabili già pronti Breaking, News, Sports e Business.</li><li><strong>Schermi di sala e LED:</strong> un testo scorrevole in loop per hall, palchi e segnaletica di eventi.</li><li><strong>Montaggio video:</strong> una sovrapposizione MOV trasparente per Premiere Pro, DaVinci Resolve o Final Cut Pro.</li></ul></section>
-    <section><h2>Funzioni</h2><ul><li>15 design modificabili: Text only, Studio, Live, News, Breaking, Sports, Business, Rounded, Glass, Outline, Gradient, Diagonal, Double stripe, Neon e Minimal.</li><li>Scorrimento a sinistra o a destra, oppure testo fisso, con anteprima dal vivo dell'intero ciclo.</li><li>Importa loghi e grafiche dei clienti in PNG, JPG, WebP e SVG, con fino a 12 livelli immagine.</li><li>Importa i tuoi font TTF, OTF, WOFF e WOFF2.</li><li>Modalità solo testo: lettere su uno sfondo completamente trasparente.</li><li>720p, 1080p, 1440p, 4K o dimensioni personalizzate a 25, 30, 50 o 60 FPS.</li><li>Salva progetti e fino a 12 design personali, e aprili su Windows o Mac.</li><li>Funziona offline. Nessuna filigrana e nessun abbonamento.</li></ul></section>
-    <section><h2>Formati di esportazione</h2><ul><li><strong>WebM VP9 con alfa:</strong> overlay trasparenti leggeri per OBS Studio.</li><li><strong>MOV PNG con alfa:</strong> grafiche senza perdita per vMix e programmi di montaggio.</li><li><strong>MOV ProRes 4444 con alfa:</strong> flussi di montaggio che richiedono ProRes.</li><li><strong>MP4 H.264:</strong> un video leggero con sfondo opaco.</li></ul></section>
-    <section><h2>Aggiungere un ticker in OBS Studio</h2><ol><li>Apri Fonti, fai clic su + e scegli Sorgente multimediale.</li><li>Attiva File locale e seleziona il WebM o MOV esportato.</li><li>Attiva Ripeti.</li><li>Posiziona la sorgente sopra le telecamere, nella parte bassa della scena.</li></ol><p>Non servono sorgente browser, server web o plugin.</p></section>
-    <section><h2>Aggiungere un sottopancia in vMix</h2><ol><li>Fai clic su Add Input, scegli Video e seleziona il MOV esportato.</li><li>Attiva Loop nelle impostazioni dell'input.</li><li>Metti l'input su un canale overlay sopra il programma.</li></ol></section>
-    <section><h2>Requisiti di sistema</h2><ul><li>Windows 10 o 11, 64 bit.</li><li>macOS 13 o successivo su un Mac con Apple Silicon.</li><li>Il motore video è incluso. Non serve una connessione internet per creare i video.</li></ul></section>
-    <section><h2>Domande frequenti</h2><h3>Come aggiungo un ticker scorrevole in OBS?</h3><p>Esporta un ticker WebM o MOV, aggiungi una Sorgente multimediale in OBS, scegli il file e attiva Ripeti. Non servono sorgente browser, server web o plugin.</p><h3>Come uso un sottopancia in vMix?</h3><p>Aggiungi il MOV esportato come input video, attiva Loop e mettilo su un canale overlay sopra il programma.</p><h3>Quale formato mantiene la trasparenza?</h3><p>WebM VP9 e MOV (PNG o ProRes 4444) mantengono il canale alfa. MP4 H.264 non ha trasparenza.</p><h3>Kyron Studio ha bisogno di internet?</h3><p>No. Crea i video offline, e il file esportato si riproduce senza rete.</p><h3>È un abbonamento?</h3><p>No. Gli installer ufficiali per Windows e Mac costano $5 una tantum, senza filigrana.</p></section>
-    <section><h2>Dopo l’acquisto</h2><p>Se hai pagato tramite GitHub Sponsors, segui i passaggi qui sotto. Per itch.io o Gumroad usa il link per il download nella ricevuta.</p><ol><li>Accetta l’invito di GitHub con lo stesso account. La consegna può richiedere un po’ di tempo.</li><li>Apri i tuoi installer e scegli Windows 10/11 x64 o Mac con Apple Silicon.</li></ol><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">Assistenza per il download</a></p></section>
-    <section><h2>Creato da un regista di eventi dal vivo</h2><p>Sono <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, regista di eventi dal vivo. Ho creato Kyron Studio perché la regia possa preparare i sottopancia trasparenti offline prima della diretta.</p></section>
-  </main>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="bar wrap"><a class="brand" href="./"><img src="../icon.png" width="28" height="28" alt="">Kyron Studio</a><nav aria-label="Lingua"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Italiano</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="../sr/">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="./" aria-current="page">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
+<main id="main">
+<section class="open wrap" aria-labelledby="intro">
+  <h1 id="intro">Crea ticker di notizie e sottopancia per OBS e vMix</h1>
+  <p class="lead">Scrivi le tue righe, scegli un design e salva un video in loop con lo sfondo trasparente. Mettilo sopra le tue telecamere in OBS o vMix. Si fa tutto sul tuo computer, prima dell’evento.</p>
+  <div class="checkout">
+    <a class="button solid" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312">GitHub Sponsors · $5 una tantum</a>
+    <a class="button" href="https://srdjankotarlic.itch.io/kyron-studio?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=kyron&amp;utm_content=kyron_studio_index_1">itch.io · $5+ · Download immediato dopo il pagamento</a>
+    <a class="button" href="https://kotagimna.gumroad.com/l/kyron-studio">Gumroad</a>
+  </div>
+  <p class="note">Per GitHub Sponsors usa un account GitHub personale. L’invito per il download potrebbe richiedere un po’ di tempo.</p>
+  <figure><img src="../demo/kyron-studio-interface-1600.webp" srcset="../demo/kyron-studio-interface-1600.webp 1600w, ../demo/kyron-studio-interface-3200.webp 3200w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1600" height="1000" fetchpriority="high" alt="Editor di Kyron Studio con i controlli del testo e un ticker LIVE sull’immagine di un traghetto nell’anteprima dal vivo"><figcaption>L’editor desktop con i controlli di testo, font e design.</figcaption></figure>
+</section>
+<section class="part wrap" id="demo" aria-labelledby="demo-title">
+  <figure><video id="loop" controls muted loop playsinline preload="none" width="1920" height="1080" poster="../demo/kyron-ticker-still-1600.webp" aria-label="Un ticker LIVE che scorre su un traghetto in uscita dal porto"><source src="../demo/kyron-ticker-demo.mp4" type="video/mp4"><a href="../demo/kyron-ticker-demo.mp4">Scarica l’anteprima video</a></video></figure>
+  <div class="say"><h2 id="demo-title">Kyron Studio in azione</h2><div>
+    <p>Un ticker LIVE salvato da Kyron Studio come MOV trasparente e messo sopra le riprese di un traghetto che lascia il porto. L’etichetta resta ferma e il testo ricomincia senza scatti.</p>
+    <p><a href="../demo/kyron-transparent-sample.mov" download>Prova l’esempio MOV trasparente</a> · <a href="https://github.com/srdjankotarlic/kyron-studio/blob/main/docs/VMIX.md">Guida alla configurazione di vMix (in inglese)</a></p>
+    <p>L’esempio è 960 × 540 a 12 FPS. Le esportazioni di produzione supportano dimensioni personalizzate e frame rate più alti. Il MOV mantiene la trasparenza. Verifica la riproduzione e il supporto del canale alfa nella tua installazione di vMix prima di andare in onda.</p>
+  </div></div>
+</section>
+<section class="part wrap">
+  <figure><video controls playsinline preload="none" width="1920" height="1080" poster="../demo/kyron-studio-demo.jpg" aria-label="Kyron Studio, dalla scrittura del testo al ticker finito"><source src="../demo/kyron-studio-demo-1080p.mp4" type="video/mp4"></video></figure>
+  <div class="say"><h2>Dal testo al video</h2><div>
+    <p>Tre righe scritte, un design scelto, il video salvato e il risultato su riprese reali. 30 secondi, senza audio.</p>
+    <ul><li>Crea un crawl scorrevole o un sottopancia statico.</li><li>Scegli tra 15 stili o usa i tuoi loghi, grafiche e font.</li><li>Esporta WebM e MOV trasparenti o MP4 compatto.</li></ul>
+  </div></div>
+</section>
+<section class="part wrap">
+  <div class="pair"><figure><img src="../demo/kyron-sports-ticker-1600.webp" width="1600" height="900" loading="lazy" alt="Un ticker REGATTA con il design Sports sopra barche a vela in regata"></figure><figure><img src="../demo/kyron-lower-third-1600.webp" width="1600" height="900" loading="lazy" alt="Un sottopancia con nome, sala e orario sul palco di una conferenza"></figure></div>
+  <div class="say"><h2>Cosa si crea con Kyron Studio</h2><div><ul><li><strong>Ticker di notizie per le dirette:</strong> una riga di titoli o sponsor che scorre in basso in uno stream OBS o vMix.</li><li><strong>Sottopancia trasparenti:</strong> nomi e ruoli dei relatori per conferenze, funzioni religiose, podcast e webinar, con il tuo logo.</li><li><strong>Barre per ultime notizie e sport:</strong> design modificabili già pronti Breaking, News, Sports e Business.</li><li><strong>Schermi di sala e LED:</strong> un testo scorrevole in loop per hall, palchi e segnaletica di eventi.</li><li><strong>Montaggio video:</strong> una sovrapposizione MOV trasparente per Premiere Pro, DaVinci Resolve o Final Cut Pro.</li></ul></div></div>
+</section>
+<section class="part wrap">
+  <figure class="crop"><img src="../demo/kyron-designs-1540.webp" srcset="../demo/kyron-designs-1540.webp 1540w, ../demo/kyron-designs-3080.webp 3080w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1540" height="1282" loading="lazy" alt="La stessa riga di testo in tutti i 15 design di ticker di Kyron Studio"></figure>
+  <div class="say"><h2>Funzioni</h2><div><ul><li>15 design modificabili: Text only, Studio, Live, News, Breaking, Sports, Business, Rounded, Glass, Outline, Gradient, Diagonal, Double stripe, Neon e Minimal.</li><li>Scorrimento a sinistra o a destra, oppure testo fisso, con anteprima dal vivo dell'intero ciclo.</li><li>Importa loghi e grafiche dei clienti in PNG, JPG, WebP e SVG, con fino a 12 livelli immagine.</li><li>Importa i tuoi font TTF, OTF, WOFF e WOFF2.</li><li>Modalità solo testo: lettere su uno sfondo completamente trasparente.</li><li>720p, 1080p, 1440p, 4K o dimensioni personalizzate a 25, 30, 50 o 60 FPS.</li><li>Salva progetti e fino a 12 design personali, e aprili su Windows o Mac.</li><li>Funziona offline. Nessuna filigrana e nessun abbonamento.</li></ul></div></div>
+</section>
+<section class="part wrap">
+  <figure class="crop"><img src="../demo/kyron-export-1600.webp" srcset="../demo/kyron-export-1600.webp 1600w, ../demo/kyron-export-3200.webp 3200w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1600" height="1080" loading="lazy" alt="Il pannello di esportazione di Kyron Studio con formato, dimensioni, frame rate e i pulsanti MP4, MOV e WebM"></figure>
+  <div class="say"><h2>Formati di esportazione</h2><div><ul><li><strong>WebM VP9 con alfa:</strong> overlay trasparenti leggeri per OBS Studio.</li><li><strong>MOV PNG con alfa:</strong> grafiche senza perdita per vMix e programmi di montaggio.</li><li><strong>MOV ProRes 4444 con alfa:</strong> flussi di montaggio che richiedono ProRes.</li><li><strong>MP4 H.264:</strong> un video leggero con sfondo opaco.</li></ul></div></div>
+</section>
+<section class="row wrap"><h2>Aggiungere un ticker in OBS Studio</h2><div><ol><li>Apri Fonti, fai clic su + e scegli Sorgente multimediale.</li><li>Attiva File locale e seleziona il WebM o MOV esportato.</li><li>Attiva Ripeti.</li><li>Posiziona la sorgente sopra le telecamere, nella parte bassa della scena.</li></ol><p>Non servono sorgente browser, server web o plugin.</p></div></section>
+<section class="row wrap"><h2>Aggiungere un sottopancia in vMix</h2><div><ol><li>Fai clic su Add Input, scegli Video e seleziona il MOV esportato.</li><li>Attiva Loop nelle impostazioni dell'input.</li><li>Metti l'input su un canale overlay sopra il programma.</li></ol></div></section>
+<section class="row wrap"><h2>Requisiti di sistema</h2><div><ul><li>Windows 10 o 11, 64 bit.</li><li>macOS 13 o successivo su un Mac con Apple Silicon.</li><li>Il motore video è incluso. Non serve una connessione internet per creare i video.</li></ul></div></section>
+<section class="row wrap"><h2>Domande frequenti</h2><div><h3>Come aggiungo un ticker scorrevole in OBS?</h3><p>Esporta un ticker WebM o MOV, aggiungi una Sorgente multimediale in OBS, scegli il file e attiva Ripeti. Non servono sorgente browser, server web o plugin.</p><h3>Come uso un sottopancia in vMix?</h3><p>Aggiungi il MOV esportato come input video, attiva Loop e mettilo su un canale overlay sopra il programma.</p><h3>Quale formato mantiene la trasparenza?</h3><p>WebM VP9 e MOV (PNG o ProRes 4444) mantengono il canale alfa. MP4 H.264 non ha trasparenza.</p><h3>Kyron Studio ha bisogno di internet?</h3><p>No. Crea i video offline, e il file esportato si riproduce senza rete.</p><h3>È un abbonamento?</h3><p>No. Gli installer ufficiali per Windows e Mac costano $5 una tantum, senza filigrana.</p></div></section>
+<section class="row wrap"><h2>Dopo l’acquisto</h2><div><p>Se hai pagato tramite GitHub Sponsors, segui i passaggi qui sotto. Per itch.io o Gumroad usa il link per il download nella ricevuta.</p><ol><li>Accetta l’invito di GitHub con lo stesso account. La consegna può richiedere un po’ di tempo.</li><li>Apri i tuoi installer e scegli Windows 10/11 x64 o Mac con Apple Silicon.</li></ol><p>Installer ufficiali di Kyron Studio per Windows e Mac.</p><p><a href="https://github.com/protimer-downloads/kyron-installers/releases/tag/kyron-v2.0.2">Apri i download di Kyron Studio</a> · <a href="https://github.com/protimer-downloads/installers/releases/tag/kyron-v2.0.2">Apri gli acquisti precedenti</a></p><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">Assistenza per il download</a></p></div></section>
+<section class="row wrap"><h2>Creato da un regista di eventi dal vivo</h2><div><p>Sono <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, regista di eventi dal vivo. Ho creato Kyron Studio perché la regia possa preparare i sottopancia trasparenti offline prima della diretta.</p><p>Ho creato anche <a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a> per le slide dei relatori, <a href="https://srdjankotarlic.github.io/prompterdeck/">PrompterDeck</a> per leggere un testo davanti alla telecamera e <a href="https://srdjankotarlic.github.io/protimer/it/">ProTimer</a> per l’orologio di palco.</p><p><a href="https://www.producthunt.com/posts/kyron-studio?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-kyron-studio"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1346241&amp;theme=dark" alt="Kyron Studio on Product Hunt" width="250" height="54" loading="lazy"></a></p></div></section>
+</main>
+<footer class="foot"><div class="wrap"><p>Le immagini mostrano le schermate e le esportazioni di Kyron Studio. I testi sono inventati. Riprese: Nick Hawkes, Boris Hamer e Henri Mathieu-Saint-Laurent su <a href="https://www.pexels.com/license/">Pexels</a>.</p></div></footer>
+<script>
+// The ticker starts when it is on screen, without the player bar that would cover it. A click or the Tab key brings the bar back.
+(function(v){if(!v||!window.IntersectionObserver||matchMedia('(prefers-reduced-motion:reduce)').matches)return;v.controls=false;v.tabIndex=0;v.onclick=v.onfocus=function(){v.controls=true};
+new IntersectionObserver(function(e){e[0].isIntersecting?v.play().catch(function(){v.controls=true}):v.pause()},{threshold:.35}).observe(v)})(document.getElementById('loop'));
+</script>
 </body>
 </html>

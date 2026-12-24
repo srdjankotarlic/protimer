@@ -27,7 +27,8 @@
       "manual": {
         "sr": "docs/kyron-studio/sr/index.html"
       },
-      "switcher": "nav"
+      "switcher": "nav",
+      "lastmod": "2026-12-24"
     },
     {
       "id": "free-stage-timer",

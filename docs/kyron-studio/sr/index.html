@@ -11,6 +11,7 @@
   <meta property="og:title" content="Kyron Studio: pravljenje kajrona i natpisa za OBS i vMix">
   <meta property="og:description" content="Pokretni kajron i prozirni natpisi bez interneta na Windows i Mac računaru. WebM ili MOV sa providnošću, ili MP4, od 720p do 4K.">
   <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png">
+  <meta property="og:image:alt" content="Kyron Studio sa podešavanjima teksta i LIVE kajronom preko slike trajekta u pregledu uživo">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://srdjankotarlic.github.io/protimer/kyron-studio/sr/">
   <!-- i18n:hreflang -->
@@ -25,6 +26,89 @@
   <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/protimer/kyron-studio/ko/">
   <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/protimer/kyron-studio/">
   <!-- /i18n:hreflang -->
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Kyron Studio",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Windows 10/11 x64, macOS 13+ on Apple Silicon",
+   "url": "https://srdjankotarlic.github.io/protimer/kyron-studio/sr/",
+   "image": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-interface.png",
+   "description": "Program koji bez interneta pravi pokretne kajrone i prozirne natpise u WebM ili MOV formatu sa providnošću, ili MP4, od 720p do 4K.",
+   "inLanguage": "sr-Latn",
+   "author": {
+    "@type": "Person",
+    "name": "Srdjan Kotarlic",
+    "url": "https://github.com/srdjankotarlic"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "5",
+    "priceCurrency": "USD",
+    "url": "https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Kyron Studio: od tri reda teksta do kajrona preko snimka",
+   "description": "U Kyron Studiju se ukucaju tri reda, izabere se izgled i sačuva video. Zatim izvezena grafika ide preko snimaka trajekta, regate i bine na konferenciji.",
+   "thumbnailUrl": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-demo.jpg",
+   "uploadDate": "2026-12-24T12:00:00+01:00",
+   "duration": "PT30S",
+   "contentUrl": "https://srdjankotarlic.github.io/protimer/kyron-studio/demo/kyron-studio-demo-1080p.mp4"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Kako da dodam kajron u OBS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Izvezi WebM ili MOV, dodaj Media Source u OBS-u, izaberi fajl i uključi Loop. Ne treba ti Browser Source, veb server ni dodatak."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kako da koristim natpis u vMixu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dodaj izvezeni MOV kao video ulaz, uključi Loop i stavi ga na overlay kanal iznad programa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Koji format čuva providnost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "WebM VP9 i MOV (PNG ili ProRes 4444) čuvaju alfa kanal. MP4 H.264 nema providnost."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Da li Kyron Studiju treba internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ne. Video se pravi bez interneta, a izvezeni fajl se pušta bez mreže."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Da li je pretplata?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ne. Zvanični instaleri za Windows i Mac koštaju $5 jednom, bez vodenog žiga."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <link rel="icon" type="image/png" href="../icon.png">
   <link rel="stylesheet" href="../style.css">
 <!-- i18n:style -->
 <style>
@@ -41,36 +125,59 @@
 <script defer src="https://srdjankotarlic.github.io/measure.js" data-site="85478251-37a9-4b6a-b9f1-23c482b2c2d3"></script>
 </head>
 <body>
-  <main>
-    <header><strong>Kyron Studio</strong><nav aria-label="Izbor jezika"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Srpski</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="./" aria-current="page">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
-    <h1>Pravljenje kajrona i natpisa za OBS i vMix</h1>
-    <p class="lead">Dodaj tekst, logotip i klijentovu grafiku. Izvezi gotov video za prenos, ekran ili montažu.</p>
-    <div class="checkout">
-      <a class="button" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312">GitHub Sponsors · 5 USD jednokratno</a>
-      <a href="https://srdjankotarlic.itch.io/kyron-studio?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=kyron_sr&amp;utm_content=kyron_studio_sr_index_1">itch.io · $5+ · Preuzmi odmah nakon uplate</a>
-      <a href="https://kotagimna.gumroad.com/l/kyron-studio">Gumroad</a>
+<a class="skip" href="#main">Pređi na sadržaj</a>
+<header class="bar wrap"><a class="brand" href="./"><img src="../icon.png" width="28" height="28" alt="">Kyron Studio</a><nav aria-label="Izbor jezika"><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Srpski</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="sr" lang="sr" href="./" aria-current="page">Srpski</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher --></nav></header>
+<main id="main">
+<section class="open wrap" aria-labelledby="intro">
+  <h1 id="intro">Pravljenje kajrona i natpisa za OBS i vMix</h1>
+  <p class="lead">Ukucaj tekst, izaberi izgled i sačuvaj video koji se vrti u krug, sa prozirnom pozadinom. Stavi ga preko kamera u OBS-u ili vMixu. Sve se pravi na tvom računaru, pre početka programa.</p>
+  <div class="checkout">
+      <a class="button solid" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=697312">GitHub Sponsors · 5 USD jednokratno</a>
+      <a class="button" href="https://srdjankotarlic.itch.io/kyron-studio?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=kyron_sr&amp;utm_content=kyron_studio_sr_index_1">itch.io · $5+ · Preuzmi odmah nakon uplate</a>
+      <a class="button" href="https://kotagimna.gumroad.com/l/kyron-studio">Gumroad</a>
     </div>
-    <p>Za GitHub Sponsors koristi lični GitHub nalog. Pozivnica za preuzimanje može da kasni.</p>
-    <p>Kupovina obuhvata Kyron Studio instalere za Windows i Mac.</p>
-    <p><a href="https://github.com/protimer-downloads/kyron-installers/releases/tag/kyron-v2.0.2">Preuzimanje Kyron Studioa</a> · <a href="https://github.com/protimer-downloads/installers/releases/tag/kyron-v2.0.2">Otvori ranije kupljene instalere</a></p>
-    <p><a href="https://www.producthunt.com/posts/kyron-studio?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-kyron-studio"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1346241&amp;theme=dark" alt="Kyron Studio na Product Huntu" width="250" height="54"></a></p>
-    <section id="demo" aria-labelledby="demo-title">
-      <h2 id="demo-title">Pogledaj kako radi Kyron Studio</h2>
-      <figure><img src="../demo/kyron-studio-interface.png" width="1600" alt="Kyron Studio sa kontrolama teksta, prozirnim pregledom i izborom izgleda" loading="lazy"><figcaption>Desktop editor sa podešavanjima teksta, fonta i izgleda.</figcaption></figure>
-      <figure><video controls playsinline preload="metadata" width="960" height="540" poster="../demo/kyron-ticker-demo.gif"><source src="../demo/kyron-ticker-demo.mp4" type="video/mp4"><a href="../demo/kyron-ticker-demo.mp4">Preuzmi video-primer</a></video><figcaption>Pokretni LIVE kajron preko probne pozadine, iz aplikacijinog renderera.</figcaption></figure>
-      <p><a href="../demo/kyron-transparent-sample.mov" download>Isprobaj prozirni MOV primer</a> · <a href="https://github.com/srdjankotarlic/kyron-studio/blob/main/docs/VMIX.md">Uputstvo za vMix na engleskom</a></p>
-      <p>Primer je 960 × 540 sa 12 frejmova u sekundi. Za produkciju izaberi rezoluciju i brzinu frejmova projekta. MOV čuva prozirnost. Pre prenosa proveri reprodukciju i alpha podršku u svojoj vMix instalaciji.</p>
-    </section>
-    <section><h2>Od teksta do videa</h2><ul><li>Napravi pokretni kajron ili statični natpis.</li><li>Izaberi jedan od 15 stilova ili ubaci svoje logotipe, grafiku i fontove.</li><li>Izvezi prozirni WebM ili MOV, ili manji MP4.</li></ul></section>
-    <section><h2>Za šta se koristi Kyron Studio</h2><ul><li><strong>Kajron za prenos uživo:</strong> naslovi ili sponzori koji teku dnom OBS ili vMix prenosa.</li><li><strong>Prozirni natpisi:</strong> ime i funkcija govornika za konferencije, bogosluženja, podkaste i vebinare, sa tvojim logotipom.</li><li><strong>Trake za vesti i sport:</strong> gotovi Breaking, News, Sports i Business dizajni koje možeš menjati.</li><li><strong>Ekrani u sali i LED zidovi:</strong> tekst koji se vrti u petlji za holove, bine i oznake na događajima.</li><li><strong>Montaža:</strong> prozirni MOV preko snimka u programima Premiere Pro, DaVinci Resolve ili Final Cut Pro.</li></ul></section>
-    <section><h2>Mogućnosti</h2><ul><li>15 dizajna koje možeš menjati: Text only, Studio, Live, News, Breaking, Sports, Business, Rounded, Glass, Outline, Gradient, Diagonal, Double stripe, Neon i Minimal.</li><li>Tekst ide ulevo ili udesno, ili stoji, uz pregled celog kruga teksta uživo.</li><li>Uvoz PNG, JPG, WebP i SVG logotipa i grafike klijenta, do 12 slojeva sa slikama.</li><li>Uvoz sopstvenih TTF, OTF, WOFF i WOFF2 fontova.</li><li>Režim samo tekst: slova preko potpuno providne pozadine.</li><li>720p, 1080p, 1440p, 4K ili proizvoljna veličina, 25, 30, 50 ili 60 FPS.</li><li>Čuvanje projekata i do 12 svojih dizajna, koji se otvaraju i na Windowsu i na Macu.</li><li>Radi bez interneta. Bez vodenog žiga i bez pretplate.</li></ul></section>
-    <section><h2>Formati za izvoz</h2><ul><li><strong>WebM VP9 sa providnošću:</strong> mali prozirni slojevi za OBS Studio.</li><li><strong>MOV PNG sa providnošću:</strong> grafika bez gubitka kvaliteta za vMix i montažu.</li><li><strong>MOV ProRes 4444 sa providnošću:</strong> za montažu kojoj treba ProRes.</li><li><strong>MP4 H.264:</strong> mali video sa punom pozadinom.</li></ul></section>
-    <section><h2>Kajron u OBS Studiju</h2><ol><li>Otvori Sources, klikni + i izaberi Media Source.</li><li>Uključi Local File i izaberi izvezeni WebM ili MOV.</li><li>Uključi Loop.</li><li>Postavi izvor iznad kamera, na dno slike.</li></ol><p>Ne treba ti Browser Source, veb server ni dodatak.</p></section>
-    <section><h2>Natpis u vMixu</h2><ol><li>Klikni Add Input, izaberi Video i izvezeni MOV.</li><li>U podešavanjima ulaza uključi Loop.</li><li>Stavi ulaz na overlay kanal iznad programa.</li></ol></section>
-    <section><h2>Sistemski zahtevi</h2><ul><li>Windows 10 ili 11, 64-bitni.</li><li>macOS 13 ili noviji na Macu sa Apple Silicon procesorom.</li><li>Video mašina je uključena. Za izvoz nije potreban internet.</li></ul></section>
-    <section><h2>Česta pitanja</h2><h3>Kako da dodam kajron u OBS?</h3><p>Izvezi WebM ili MOV, dodaj Media Source u OBS-u, izaberi fajl i uključi Loop. Ne treba ti Browser Source, veb server ni dodatak.</p><h3>Kako da koristim natpis u vMixu?</h3><p>Dodaj izvezeni MOV kao video ulaz, uključi Loop i stavi ga na overlay kanal iznad programa.</p><h3>Koji format čuva providnost?</h3><p>WebM VP9 i MOV (PNG ili ProRes 4444) čuvaju alfa kanal. MP4 H.264 nema providnost.</p><h3>Da li Kyron Studiju treba internet?</h3><p>Ne. Video se pravi bez interneta, a izvezeni fajl se pušta bez mreže.</p><h3>Da li je pretplata?</h3><p>Ne. Zvanični instaleri za Windows i Mac koštaju $5 jednom, bez vodenog žiga.</p></section>
-    <section><h2>Posle kupovine</h2><p>Za kupovinu preko GitHub Sponsors prati korake u nastavku. Ako si platio preko itch.io ili Gumroad-a, koristi link za preuzimanje iz potvrde o kupovini.</p><ol><li>Prihvati GitHub pozivnicu sa istog naloga. Može proći neko vreme pre nego što stigne.</li><li>Otvori instalere i izaberi Windows 10/11 x64 ili Mac sa Apple Silicon procesorom.</li></ol><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">Pomoć pri preuzimanju</a></p></section>
-    <section><h2>Autor je reditelj događaja uživo</h2><p>Ja sam <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, režiram događaje uživo i napravio sam Kyron Studio da ekipa pre početka programa može da pripremi providne kajrone bez interneta.</p></section>
-  </main>
+  <p class="note">Za GitHub Sponsors koristi lični GitHub nalog. Pozivnica za preuzimanje može da kasni.</p>
+  <figure><img src="../demo/kyron-studio-interface-1600.webp" srcset="../demo/kyron-studio-interface-1600.webp 1600w, ../demo/kyron-studio-interface-3200.webp 3200w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1600" height="1000" fetchpriority="high" alt="Kyron Studio sa podešavanjima teksta i LIVE kajronom preko slike trajekta u pregledu uživo"><figcaption>Desktop editor sa podešavanjima teksta, fonta i izgleda.</figcaption></figure>
+</section>
+<section class="part wrap" id="demo" aria-labelledby="demo-title">
+  <figure><video id="loop" controls muted loop playsinline preload="none" width="1920" height="1080" poster="../demo/kyron-ticker-still-1600.webp" aria-label="LIVE kajron ide preko snimka trajekta koji izlazi iz luke"><source src="../demo/kyron-ticker-demo.mp4" type="video/mp4"><a href="../demo/kyron-ticker-demo.mp4">Preuzmi video-primer</a></video></figure>
+  <div class="say"><h2 id="demo-title">Pogledaj kako radi Kyron Studio</h2><div>
+    <p>LIVE kajron sačuvan iz Kyron Studija kao prozirni MOV i postavljen preko snimka trajekta koji izlazi iz luke. Oznaka stoji, a tekst kreće ispočetka bez skoka.</p>
+    <p><a href="../demo/kyron-transparent-sample.mov" download>Isprobaj prozirni MOV primer</a> · <a href="https://github.com/srdjankotarlic/kyron-studio/blob/main/docs/VMIX.md">Uputstvo za vMix na engleskom</a></p>
+    <p>Primer je 960 × 540 sa 12 frejmova u sekundi. Za produkciju izaberi rezoluciju i brzinu frejmova projekta. MOV čuva prozirnost. Pre prenosa proveri reprodukciju i alpha podršku u svojoj vMix instalaciji.</p>
+  </div></div>
+</section>
+<section class="part wrap">
+  <figure><video controls playsinline preload="none" width="1920" height="1080" poster="../demo/kyron-studio-demo.jpg" aria-label="Kyron Studio od kucanja teksta do gotovog kajrona"><source src="../demo/kyron-studio-demo-1080p.mp4" type="video/mp4"></video></figure>
+  <div class="say"><h2>Od teksta do videa</h2><div>
+    <p>Ukucana tri reda, izabran izgled, sačuvan video i rezultat preko pravih snimaka. 30 sekundi, bez zvuka.</p>
+    <ul><li>Napravi pokretni kajron ili statični natpis.</li><li>Izaberi jedan od 15 stilova ili ubaci svoje logotipe, grafiku i fontove.</li><li>Izvezi prozirni WebM ili MOV, ili manji MP4.</li></ul>
+  </div></div>
+</section>
+<section class="part wrap">
+  <div class="pair"><figure><img src="../demo/kyron-sports-ticker-1600.webp" width="1600" height="900" loading="lazy" alt="REGATTA kajron u dizajnu Sports preko jedrilica na regati"></figure><figure><img src="../demo/kyron-lower-third-1600.webp" width="1600" height="900" loading="lazy" alt="Natpis sa imenom, salom i vremenom preko bine na konferenciji"></figure></div>
+  <div class="say"><h2>Za šta se koristi Kyron Studio</h2><div><ul><li><strong>Kajron za prenos uživo:</strong> naslovi ili sponzori koji teku dnom OBS ili vMix prenosa.</li><li><strong>Prozirni natpisi:</strong> ime i funkcija govornika za konferencije, bogosluženja, podkaste i vebinare, sa tvojim logotipom.</li><li><strong>Trake za vesti i sport:</strong> gotovi Breaking, News, Sports i Business dizajni koje možeš menjati.</li><li><strong>Ekrani u sali i LED zidovi:</strong> tekst koji se vrti u petlji za holove, bine i oznake na događajima.</li><li><strong>Montaža:</strong> prozirni MOV preko snimka u programima Premiere Pro, DaVinci Resolve ili Final Cut Pro.</li></ul></div></div>
+</section>
+<section class="part wrap">
+  <figure class="crop"><img src="../demo/kyron-designs-1540.webp" srcset="../demo/kyron-designs-1540.webp 1540w, ../demo/kyron-designs-3080.webp 3080w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1540" height="1282" loading="lazy" alt="Isti red teksta u svih 15 dizajna Kyron Studija"></figure>
+  <div class="say"><h2>Mogućnosti</h2><div><ul><li>15 dizajna koje možeš menjati: Text only, Studio, Live, News, Breaking, Sports, Business, Rounded, Glass, Outline, Gradient, Diagonal, Double stripe, Neon i Minimal.</li><li>Tekst ide ulevo ili udesno, ili stoji, uz pregled celog kruga teksta uživo.</li><li>Uvoz PNG, JPG, WebP i SVG logotipa i grafike klijenta, do 12 slojeva sa slikama.</li><li>Uvoz sopstvenih TTF, OTF, WOFF i WOFF2 fontova.</li><li>Režim samo tekst: slova preko potpuno providne pozadine.</li><li>720p, 1080p, 1440p, 4K ili proizvoljna veličina, 25, 30, 50 ili 60 FPS.</li><li>Čuvanje projekata i do 12 svojih dizajna, koji se otvaraju i na Windowsu i na Macu.</li><li>Radi bez interneta. Bez vodenog žiga i bez pretplate.</li></ul></div></div>
+</section>
+<section class="part wrap">
+  <figure class="crop"><img src="../demo/kyron-export-1600.webp" srcset="../demo/kyron-export-1600.webp 1600w, ../demo/kyron-export-3200.webp 3200w" sizes="(max-width:860px) 640px, min(1320px, 95vw)" width="1600" height="1080" loading="lazy" alt="Panel za izvoz u Kyron Studiju sa formatom, veličinom slike, brojem frejmova i dugmadima za MP4, MOV i WebM"></figure>
+  <div class="say"><h2>Formati za izvoz</h2><div><ul><li><strong>WebM VP9 sa providnošću:</strong> mali prozirni slojevi za OBS Studio.</li><li><strong>MOV PNG sa providnošću:</strong> grafika bez gubitka kvaliteta za vMix i montažu.</li><li><strong>MOV ProRes 4444 sa providnošću:</strong> za montažu kojoj treba ProRes.</li><li><strong>MP4 H.264:</strong> mali video sa punom pozadinom.</li></ul></div></div>
+</section>
+<section class="row wrap"><h2>Kajron u OBS Studiju</h2><div><ol><li>Otvori Sources, klikni + i izaberi Media Source.</li><li>Uključi Local File i izaberi izvezeni WebM ili MOV.</li><li>Uključi Loop.</li><li>Postavi izvor iznad kamera, na dno slike.</li></ol><p>Ne treba ti Browser Source, veb server ni dodatak.</p></div></section>
+<section class="row wrap"><h2>Natpis u vMixu</h2><div><ol><li>Klikni Add Input, izaberi Video i izvezeni MOV.</li><li>U podešavanjima ulaza uključi Loop.</li><li>Stavi ulaz na overlay kanal iznad programa.</li></ol></div></section>
+<section class="row wrap"><h2>Sistemski zahtevi</h2><div><ul><li>Windows 10 ili 11, 64-bitni.</li><li>macOS 13 ili noviji na Macu sa Apple Silicon procesorom.</li><li>Video mašina je uključena. Za izvoz nije potreban internet.</li></ul></div></section>
+<section class="row wrap"><h2>Česta pitanja</h2><div><h3>Kako da dodam kajron u OBS?</h3><p>Izvezi WebM ili MOV, dodaj Media Source u OBS-u, izaberi fajl i uključi Loop. Ne treba ti Browser Source, veb server ni dodatak.</p><h3>Kako da koristim natpis u vMixu?</h3><p>Dodaj izvezeni MOV kao video ulaz, uključi Loop i stavi ga na overlay kanal iznad programa.</p><h3>Koji format čuva providnost?</h3><p>WebM VP9 i MOV (PNG ili ProRes 4444) čuvaju alfa kanal. MP4 H.264 nema providnost.</p><h3>Da li Kyron Studiju treba internet?</h3><p>Ne. Video se pravi bez interneta, a izvezeni fajl se pušta bez mreže.</p><h3>Da li je pretplata?</h3><p>Ne. Zvanični instaleri za Windows i Mac koštaju $5 jednom, bez vodenog žiga.</p></div></section>
+<section class="row wrap"><h2>Posle kupovine</h2><div><p>Za kupovinu preko GitHub Sponsors prati korake u nastavku. Ako si platio preko itch.io ili Gumroad-a, koristi link za preuzimanje iz potvrde o kupovini.</p><ol><li>Prihvati GitHub pozivnicu sa istog naloga. Može proći neko vreme pre nego što stigne.</li><li>Otvori instalere i izaberi Windows 10/11 x64 ili Mac sa Apple Silicon procesorom.</li></ol><p>Kupovina obuhvata Kyron Studio instalere za Windows i Mac.</p><p><a href="https://github.com/protimer-downloads/kyron-installers/releases/tag/kyron-v2.0.2">Preuzimanje Kyron Studioa</a> · <a href="https://github.com/protimer-downloads/installers/releases/tag/kyron-v2.0.2">Otvori ranije kupljene instalere</a></p><p><a href="mailto:kotagimna@gmail.com?subject=Kyron%20Studio">Pomoć pri preuzimanju</a></p></div></section>
+<section class="row wrap"><h2>Autor je reditelj događaja uživo</h2><div><p>Ja sam <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, režiram događaje uživo i napravio sam Kyron Studio da ekipa pre početka programa može da pripremi providne kajrone bez interneta.</p><p>Pravim i <a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a> za slajdove govornika, <a href="https://srdjankotarlic.github.io/prompterdeck/">PrompterDeck</a> za čitanje teksta pred kamerom i <a href="https://srdjankotarlic.github.io/protimer/">ProTimer</a> za sat na bini.</p><p><a href="https://www.producthunt.com/posts/kyron-studio?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-kyron-studio"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1346241&amp;theme=dark" alt="Kyron Studio na Product Huntu" width="250" height="54" loading="lazy"></a></p></div></section>
+</main>
+<footer class="foot"><div class="wrap"><p>Slike prikazuju ekrane i izvezene fajlove iz Kyron Studija. Tekstovi na njima su izmišljeni. Snimci: Nick Hawkes, Boris Hamer i Henri Mathieu-Saint-Laurent, <a href="https://www.pexels.com/license/">Pexels</a>.</p></div></footer>
+<script>
+// The ticker starts when it is on screen, without the player bar that would cover it. A click or the Tab key brings the bar back.
+(function(v){if(!v||!window.IntersectionObserver||matchMedia('(prefers-reduced-motion:reduce)').matches)return;v.controls=false;v.tabIndex=0;v.onclick=v.onfocus=function(){v.controls=true};
+new IntersectionObserver(function(e){e[0].isIntersecting?v.play().catch(function(){v.controls=true}):v.pause()},{threshold:.35}).observe(v)})(document.getElementById('loop'));
+</script>
 </body>
 </html>
