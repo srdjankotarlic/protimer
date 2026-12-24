@@ -14,21 +14,17 @@
   <meta property="og:image" content="https://srdjankotarlic.github.io/protimer/og-banner.jpg" />
   <style>
     .demo { margin: 26px 0; padding: 0; border: 0; min-width: 0; }
-    .demo legend { margin-bottom: 8px; font-weight: 700; }
+    .demo legend { margin-bottom: 10px; font-weight: 500; }
     .demo input { position: absolute; opacity: 0; }
-    .demo label { display: inline-block; margin: 0 4px 8px 0; padding: 9px 13px;
-      color: var(--dim); border: 1px solid var(--border); border-radius: 8px; cursor: pointer; }
-    .demo input:focus-visible + label, a:focus-visible { outline: 3px solid var(--accent2); outline-offset: 3px; }
-    .demo input:checked + label { background: var(--panel2); color: var(--text); border-color: var(--green); }
-    .sample { display: grid; place-items: center; height: 138px; border-radius: 8px;
-      background: linear-gradient(90deg, #e0e5ea 14%, #e5cb59 14% 28%, #46c7d1 28% 42%,
-        #54c087 42% 56%, #bd75cc 56% 70%, #d95d67 70% 84%, #4168bc 84%); }
-    .sample b { color: #fff; text-shadow: 0 2px 5px #090d14; -webkit-text-stroke: 1.5px #090d14;
-      font: 800 54px/1.2 ui-monospace, monospace; }
+    .demo label { display: inline-block; margin: 0 8px 12px 0; padding: 10px 16px; color: var(--sub); border: 1px solid #6e6e73; cursor: pointer; }
+    .demo input:focus-visible + label { outline: 3px solid #fff; outline-offset: 3px; }
+    .demo input:checked + label { background: #f5f5f7; color: #111; border-color: #f5f5f7; }
+    .sample { display: grid; place-items: center; aspect-ratio: 16/9; background: url(../screens/lake-1600.webp) center/cover; }
+    .sample b { color: #fff; font: 700 clamp(64px,14vw,120px)/1.2 ui-monospace, Menlo, monospace; }
     .next h2 { margin-top: 0; }
-    .demo p { font-size: 15px; color: var(--dim); margin: 8px 0 0; }
+    .demo p { font-size: 16px; color: var(--sub); margin: 12px 0 0; }
     #keep:checked ~ .sample b, #black:checked ~ .sample b { visibility: hidden; }
-    #black:checked ~ .sample { background: black; box-shadow: inset 0 0 0 1px var(--border); }
+    #black:checked ~ .sample { background: black; box-shadow: inset 0 0 0 1px var(--line); }
     .demo span { display: none; }
     #visible:checked ~ p .visible, #keep:checked ~ p .keep, #black:checked ~ p .black { display: inline; }
     @media (max-width: 500px) { .demo label { display: block; margin-right: 0; } }
@@ -40,7 +36,7 @@
 </head>
 <body>
 <header class="site-header"><div class="wrap">
-  <img src="../favicon.png" alt="" /><a class="brand" href="../">ProTimer</a>
+  <img src="../logo.svg" alt="" width="36" height="36"><a class="brand" href="../">ProTimer</a>
   <nav aria-label="ProTimer"><a href="../obs-stage-timer/">OBS setup</a><a href="./">Guides</a></nav>
 </div></header>
 <main><article class="wrap">

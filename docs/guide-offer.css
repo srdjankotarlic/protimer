@@ -1,68 +1,8 @@
-/* A compact, in-page preview so the reader can stay in the guide. */
-.guide-offer {
-  max-width: 820px;
-  margin: 20px auto 26px;
-  padding: 16px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--panel);
-  font-size: 15px;
-  line-height: 1.45;
-  text-align: left;
-  overflow-wrap: anywhere;
-}
-.guide-offer details { scroll-margin-top: 85px; }
-.guide-offer summary {
-  color: var(--text);
-  cursor: pointer;
-  font-weight: 700;
-}
-.guide-offer video {
-  display: block;
-  width: 100%;
-  max-width: 580px;
-  height: auto;
-  margin: 12px auto;
-  border-radius: 8px;
-}
-.guide-offer .routes {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 12px 0 8px;
-}
-.guide-offer .routes a {
-  display: grid;
-  place-items: center;
-  padding: 9px 12px;
-  min-height: 44px;
-  border-radius: 9px;
-  color: var(--text);
-  text-align: center;
-  background: #1a2739;
-  font-weight: 650;
-}
-.guide-offer .routes a:nth-child(-n+2) {
-  background: #1a7033;
-  color: #fff;
-}
-.guide-offer .routes a:hover, .guide-offer summary:hover {
-  text-decoration: underline;
-}
-.guide-offer p {
-  margin: 0;
-  font-size: 14px;
-  color: var(--dim);
-}
-.guide-offer p.platforms { margin-top: 8px; }
-.i18n-lang-menu { max-height: 70vh; overflow: auto; }
-@media (max-width: 680px) {
-  .nav .nav-links, .site-header nav { gap: 9px; }
-  .nav .nav-links .i18n-lang > summary { font-size: 0; gap: 0; padding: 10px; }
-  .nav .nav-links .i18n-lang-menu { position: fixed; top: 70px; right: 14px; }
-  .wrap { overflow-wrap: anywhere; }
-  .hero { padding-top: 32px; }
-}
-@media (max-width: 580px) {
-  .guide-offer .routes a { width: 100%; }
-}
+/* the walkthrough and the download links that every guide carries */
+.guide-offer{margin:34px 0;padding:22px 0;border-block:1px solid var(--line);text-align:left;font-size:16px;overflow-wrap:anywhere}
+.guide-offer summary{cursor:pointer;font-weight:500}.guide-offer video{width:100%;margin:16px 0 6px}
+.guide-offer p{color:var(--sub)}.guide-offer .platforms{margin-top:14px}
+.guide-offer .routes{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}
+.guide-offer .routes a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border:1px solid #6e6e73;text-decoration:none;font-weight:500;text-align:center}.guide-offer .routes a:hover{border-color:#fff}
+.guide-offer .routes a:nth-child(-n+2){background:#f5f5f7;border-color:#f5f5f7;color:#111}.guide-offer .routes a:nth-child(-n+2):hover{background:#fff}
+@media(max-width:680px){.nav .i18n-lang>summary,.site-header .i18n-lang>summary{font-size:0;gap:0;padding:10px}.guide-offer .routes a{width:100%}}
