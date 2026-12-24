@@ -154,8 +154,6 @@
   "7c43a06d6d": "ProTimer ist kostenlos für Windows und Mac · Stream-Deck-Plugin enthalten",
   "d36dad2033": "Hauptnavigation",
   "7788dcba5b": "ProTimer-Startseite",
-  "f3b218b5b6": "PRO",
-  "55af73239a": "TIMER",
   "b342f02031": "Schnellstart",
   "b2e89eb744": "Neu in {{0}}",
   "fc338f87a0": "Funktionen",
@@ -174,10 +172,6 @@
   "942ee31615": "Hilfe beim ersten Start unsignierter Builds",
   "ac62cb8e8d": "ProTimer auf AlternativeTo",
   "5f1559699b": "ProTimer-Bühnenbildschirm: Countdown, der erst gelb und dann rot wird, mit JETZT-/NÄCHSTES-Leiste",
-  "8510a1b731": "BILDSCHIRM-ROUTING",
-  "b479d19b76": "HDMI-KEYING",
-  "263809f498": "ZIFFERN-SCHRIFTEN",
-  "0c9137cf55": "STREAM DECK INKLUSIVE",
   "9d9cec22f3": "Timer",
   "e7905f3b1b": "OBS",
   "77064d5265": "Smartphone",
@@ -220,5 +214,10 @@
   "d41a314b8e": "Companion-Anleitung",
   "f32d5a3b17": "Support",
   "1268d8430d": "MIT-Lizenz",
-  "873bb4d32d": "ProTimer – Bühnentimer für Live-Produktion, OBS und Live-Events. © 2026"
+  "873bb4d32d": "ProTimer – Bühnentimer für Live-Produktion, OBS und Live-Events. © 2026",
+  "f879b79cc3": "Bildschirm-Routing",
+  "39c837647b": "HDMI-Keying",
+  "461d3f4a9a": "Ziffern-Schriften",
+  "30e46c73bd": "Stream Deck inklusive",
+  "db4b17b8d3": "ProTimer"
 }

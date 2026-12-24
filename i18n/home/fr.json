@@ -154,8 +154,6 @@
   "7c43a06d6d": "ProTimer est gratuit pour Windows et Mac · Plugin Stream Deck inclus",
   "d36dad2033": "Navigation principale",
   "7788dcba5b": "Accueil ProTimer",
-  "f3b218b5b6": "PRO",
-  "55af73239a": "TIMER",
   "b342f02031": "Démarrage rapide",
   "b2e89eb744": "Nouveautés {{0}}",
   "fc338f87a0": "Fonctions",
@@ -174,10 +172,6 @@
   "942ee31615": "Aide au premier lancement des versions non signées",
   "ac62cb8e8d": "ProTimer sur AlternativeTo",
   "5f1559699b": "Écran de scène ProTimer avec un compte à rebours qui passe au jaune puis au rouge, et une barre EN COURS / SUIVANT",
-  "8510a1b731": "ROUTAGE DES ÉCRANS",
-  "b479d19b76": "INCRUSTATION HDMI",
-  "263809f498": "POLICES DES CHIFFRES",
-  "0c9137cf55": "STREAM DECK INCLUS",
   "9d9cec22f3": "Minuteur",
   "e7905f3b1b": "OBS",
   "77064d5265": "Smartphone",
@@ -220,5 +214,10 @@
   "d41a314b8e": "Guide Companion",
   "f32d5a3b17": "Assistance",
   "1268d8430d": "Licence MIT",
-  "873bb4d32d": "ProTimer, minuteur de scène pour la production en direct, OBS et les événements en direct. © 2026"
+  "873bb4d32d": "ProTimer, minuteur de scène pour la production en direct, OBS et les événements en direct. © 2026",
+  "f879b79cc3": "Routage des écrans",
+  "39c837647b": "Incrustation HDMI",
+  "461d3f4a9a": "Polices des chiffres",
+  "30e46c73bd": "Stream Deck inclus",
+  "db4b17b8d3": "ProTimer"
 }

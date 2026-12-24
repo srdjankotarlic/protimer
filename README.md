@@ -1,7 +1,7 @@
 # ProTimer: stage timer and speaker countdown for live events, OBS and Stream Deck
 
 <p align="center">
-  <img src="docs/icon.png" width="112" alt="ProTimer stage timer icon">
+  <img src="docs/icon.png" width="176" alt="ProTimer stage timer icon">
 </p>
 
 **ProTimer is a stage timer app for Windows and Mac. Run up to three countdown timers, stopwatches or clocks and send them to a speaker confidence monitor, a projector, a venue screen or a transparent OBS overlay. Control the show from one window, a Stream Deck XL, Bitfocus Companion, OSC or your phone. It runs locally on your network, with no account and no subscription.**

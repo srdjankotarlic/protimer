@@ -154,8 +154,6 @@
   "7c43a06d6d": "ProTimer es gratis para Windows y Mac · Incluye plugin para Stream Deck",
   "d36dad2033": "Navegación principal",
   "7788dcba5b": "Inicio de ProTimer",
-  "f3b218b5b6": "PRO",
-  "55af73239a": "TIMER",
   "b342f02031": "Inicio rápido",
   "b2e89eb744": "Novedades de {{0}}",
   "fc338f87a0": "Funciones",
@@ -174,10 +172,6 @@
   "942ee31615": "Ayuda para el primer inicio de versiones sin firmar",
   "ac62cb8e8d": "ProTimer en AlternativeTo",
   "5f1559699b": "Pantalla de escenario de ProTimer con cuenta regresiva que pasa a amarillo y luego a rojo, con barra de AHORA / SIGUIENTE",
-  "8510a1b731": "ASIGNACIÓN DE PANTALLAS",
-  "b479d19b76": "KEYING HDMI",
-  "263809f498": "FUENTES DE NÚMEROS",
-  "0c9137cf55": "STREAM DECK INCLUIDO",
   "9d9cec22f3": "Temporizador",
   "e7905f3b1b": "OBS",
   "77064d5265": "Móvil",
@@ -220,5 +214,10 @@
   "d41a314b8e": "Guía de Companion",
   "f32d5a3b17": "Soporte",
   "1268d8430d": "Licencia MIT",
-  "873bb4d32d": "ProTimer: temporizador de escenario para producciones en vivo, OBS y eventos en vivo. © 2026"
+  "873bb4d32d": "ProTimer: temporizador de escenario para producciones en vivo, OBS y eventos en vivo. © 2026",
+  "f879b79cc3": "Asignación de pantallas",
+  "39c837647b": "Keying HDMI",
+  "461d3f4a9a": "Fuentes de números",
+  "30e46c73bd": "Stream Deck incluido",
+  "db4b17b8d3": "ProTimer"
 }

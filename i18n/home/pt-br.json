@@ -154,8 +154,6 @@
   "7c43a06d6d": "ProTimer é grátis para Windows e Mac · Plugin do Stream Deck incluído",
   "d36dad2033": "Navegação principal",
   "7788dcba5b": "Página inicial do ProTimer",
-  "f3b218b5b6": "PRO",
-  "55af73239a": "TIMER",
   "b342f02031": "Início rápido",
   "b2e89eb744": "Novidades da {{0}}",
   "fc338f87a0": "Recursos",
@@ -174,10 +172,6 @@
   "942ee31615": "Ajuda na primeira abertura de versões não assinadas",
   "ac62cb8e8d": "ProTimer no AlternativeTo",
   "5f1559699b": "Tela de palco do ProTimer com contagem regressiva que fica amarela e depois vermelha, com barra de AGORA / PRÓXIMO",
-  "8510a1b731": "ROTEAMENTO DE TELAS",
-  "b479d19b76": "KEYING HDMI",
-  "263809f498": "FONTES DOS NÚMEROS",
-  "0c9137cf55": "STREAM DECK INCLUÍDO",
   "9d9cec22f3": "Cronômetro",
   "e7905f3b1b": "OBS",
   "77064d5265": "Celular",
@@ -220,5 +214,10 @@
   "d41a314b8e": "Guia do Companion",
   "f32d5a3b17": "Suporte",
   "1268d8430d": "Licença MIT",
-  "873bb4d32d": "ProTimer: cronômetro de palco para produção ao vivo, OBS e eventos ao vivo. © 2026"
+  "873bb4d32d": "ProTimer: cronômetro de palco para produção ao vivo, OBS e eventos ao vivo. © 2026",
+  "f879b79cc3": "Roteamento de telas",
+  "39c837647b": "Keying HDMI",
+  "461d3f4a9a": "Fontes dos números",
+  "30e46c73bd": "Stream Deck incluído",
+  "db4b17b8d3": "ProTimer"
 }

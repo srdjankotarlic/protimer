@@ -154,8 +154,6 @@
   "7c43a06d6d": "ProTimer è gratis per Windows e Mac · Plugin Stream Deck incluso",
   "d36dad2033": "Navigazione principale",
   "7788dcba5b": "Home di ProTimer",
-  "f3b218b5b6": "PRO",
-  "55af73239a": "TIMER",
   "b342f02031": "Avvio rapido",
   "b2e89eb744": "Novità {{0}}",
   "fc338f87a0": "Funzioni",
@@ -174,10 +172,6 @@
   "942ee31615": "Aiuto al primo avvio delle build non firmate",
   "ac62cb8e8d": "ProTimer su AlternativeTo",
   "5f1559699b": "Schermo di palco di ProTimer con un countdown che diventa giallo e poi rosso, con barra ORA / PROSSIMO",
-  "8510a1b731": "INSTRADAMENTO SCHERMI",
-  "b479d19b76": "KEYING HDMI",
-  "263809f498": "FONT DELLE CIFRE",
-  "0c9137cf55": "STREAM DECK INCLUSO",
   "9d9cec22f3": "Timer",
   "e7905f3b1b": "OBS",
   "77064d5265": "Smartphone",
@@ -220,5 +214,10 @@
   "d41a314b8e": "Guida Companion",
   "f32d5a3b17": "Assistenza",
   "1268d8430d": "Licenza MIT",
-  "873bb4d32d": "ProTimer, timer da palco per produzioni dal vivo, OBS ed eventi dal vivo. © 2026"
+  "873bb4d32d": "ProTimer, timer da palco per produzioni dal vivo, OBS ed eventi dal vivo. © 2026",
+  "f879b79cc3": "Instradamento schermi",
+  "39c837647b": "Keying HDMI",
+  "461d3f4a9a": "Font delle cifre",
+  "30e46c73bd": "Stream Deck incluso",
+  "db4b17b8d3": "ProTimer"
 }
