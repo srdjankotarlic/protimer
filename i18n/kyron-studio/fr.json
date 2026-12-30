@@ -94,5 +94,6 @@
   "5c7fe759fb": "Un bandeau REGATTA avec le modèle Sports sur des voiliers en régate",
   "4a8b5e9df2": "Un tiers inférieur avec un nom, une salle et une heure sur une scène de conférence",
   "af2c8a05a6": "La même ligne de texte dans les 15 modèles de bandeaux de Kyron Studio",
-  "2044604fd3": "Le panneau d’export de Kyron Studio avec le format, la taille, la fréquence d’images et les boutons MP4, MOV et WebM"
+  "2044604fd3": "Le panneau d’export de Kyron Studio avec le format, la taille, la fréquence d’images et les boutons MP4, MOV et WebM",
+  "c38ece61de": "<a href=\"{{0}}\">Voir le tutoriel sur YouTube</a> (2:10, en anglais) : texte, modèle, label, vitesse, export et ajout du bandeau dans OBS."
 }

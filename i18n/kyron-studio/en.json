@@ -26,6 +26,7 @@
   "dc20f82ea8": "The sample is 960 × 540 at 12 FPS. Production exports support custom sizes and higher frame rates. The MOV preserves transparency. Check playback and alpha support in your vMix installation before going live.",
   "fb895d3a03": "From text to video",
   "6704acf82e": "Three lines typed, a design chosen, the video saved, and the result over real footage. 30 seconds, no sound.",
+  "c38ece61de": "<a href=\"{{0}}\">Watch the tutorial on YouTube</a> (2:10): text, design, label, speed, rendering and adding the ticker to OBS.",
   "c02cf219e2": "Make a scrolling ticker or a static lower third.",
   "4d41b957e8": "Choose from 15 styles or use your own logos, artwork and fonts.",
   "6ed45232ca": "Export transparent WebM and MOV or compact MP4.",

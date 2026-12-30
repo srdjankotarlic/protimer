@@ -94,5 +94,6 @@
   "5c7fe759fb": "Un rótulo REGATTA con el diseño Sports sobre veleros en una regata",
   "4a8b5e9df2": "Un rótulo inferior con nombre, sala y hora sobre el escenario de una conferencia",
   "af2c8a05a6": "La misma línea de texto en los 15 diseños de rótulos de Kyron Studio",
-  "2044604fd3": "El panel de exportación de Kyron Studio con el formato, el tamaño, los fotogramas por segundo y los botones MP4, MOV y WebM"
+  "2044604fd3": "El panel de exportación de Kyron Studio con el formato, el tamaño, los fotogramas por segundo y los botones MP4, MOV y WebM",
+  "c38ece61de": "<a href=\"{{0}}\">Ver el tutorial en YouTube</a> (2:10, en inglés): texto, diseño, etiqueta, velocidad, exportación y cómo añadir el rótulo a OBS."
 }
